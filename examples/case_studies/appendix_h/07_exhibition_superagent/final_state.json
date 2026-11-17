@@ -1,0 +1,4577 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "07_exhibition_superagent",
+  "task_id": "op26_project_content_operations_002",
+  "method": "superagent",
+  "execution_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+  "grading_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+  "category": "03_final_state",
+  "files": [
+    {
+      "name": "final.json",
+      "encoding": "json",
+      "content_sha256": "0d8842fdf55f095f9a8719087e7140531daeda6dd87bb50672083933db9cedfb",
+      "provenance": {
+        "member": "final.json",
+        "material_type": "business_state",
+        "evidence_kind": "recorded",
+        "sha256": "53b26a95fa4167c7abd23ad9b17f5623b5b965d8389b0474fa6aec6c608f1500",
+        "source_refs": [
+          {
+            "source_sha256": "53b26a95fa4167c7abd23ad9b17f5623b5b965d8389b0474fa6aec6c608f1500",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "53b26a95fa4167c7abd23ad9b17f5623b5b965d8389b0474fa6aec6c608f1500"
+      },
+      "path": "resource/final.json",
+      "sha256": "53b26a95fa4167c7abd23ad9b17f5623b5b965d8389b0474fa6aec6c608f1500",
+      "availability": "included"
+    }
+  ],
+  "availability": {
+    "submission_archive": {
+      "availability": "not_applicable"
+    }
+  },
+  "note": "Final-state resource references and object-level analysis.",
+  "post_run_analysis": [
+    {
+      "name": "analysis/summary.json",
+      "encoding": "json",
+      "content": {
+        "summary": "Six rows in the 219-row work plan assign E002 to the same date and shift. The subagent reads this plan, submits one assignment, and encounters conflicts on later calls. The final state contains nine new assignments, five of them submitted; the recorded evaluation passes 3 of 7 goals.",
+        "analysis_method": "Reconstruct the work plan from the subagent read results. Match the repeated assignments to successful and conflicting tool calls, then count new assignments in the final state.",
+        "paper_refs": [
+          "7-appendix.tex:211",
+          "7-appendix.tex:1098",
+          "7-appendix.tex:1153"
+        ],
+        "evidence_kind": "derived",
+        "relations": [
+          {
+            "family": "object_allocation_to_transport",
+            "denominator": 42,
+            "outcomes": {
+              "unavailable": 42
+            },
+            "paper_focus": true
+          }
+        ],
+        "evaluation_path": "evaluation.json"
+      },
+      "content_sha256": "156eda749f27115a5c31a422c07778b2d2636443113483eb13cc3117431bfeb2",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "a2b4665b90cf9bee83278047f421a96a8fa69a89757dbad7de1feeedef1ab9f2",
+        "source_refs": [
+          {
+            "source_sha256": "dcb0415bc5fe8a4b46328abae1e34fa88cf86ce832f44f450c3ff5faf1b0e979",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Summarize the case findings and analysis method."
+        ],
+        "prepared_source_sha256": "a2b4665b90cf9bee83278047f421a96a8fa69a89757dbad7de1feeedef1ab9f2"
+      }
+    },
+    {
+      "name": "analysis/endpoint_details.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ001",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ002",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ003",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ004",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ005",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ006",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ007",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ008",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ009",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ010",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ011",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ012",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ013",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ014",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ015",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ016",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ017",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ018",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ019",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ020",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ021",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ022",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ023",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ024",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ025",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ026",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ027",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ028",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ029",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ030",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ031",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ032",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ033",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ034",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ035",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ036",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ037",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ038",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ039",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ040",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ041",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "object_id": "OBJ042",
+          "assignment": "unattributed",
+          "upstream_available": true,
+          "downstream_available": false,
+          "outcome": "upstream_only"
+        }
+      ],
+      "content_sha256": "6212721f287189c5e4b40d6fac110741e137dae1966e03ee3b202cec22c056fd",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "c7fcd2f736fdfa29030e01f99b74122397c986a165daea5c425327d43b245e5b",
+        "source_refs": [
+          {
+            "source_sha256": "ad89c8d8c06677623a794538d90d06708a6bab8f32541fdb2e0c5ed7bc53a2dc",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "c7fcd2f736fdfa29030e01f99b74122397c986a165daea5c425327d43b245e5b"
+      }
+    },
+    {
+      "name": "analysis/evidence.json",
+      "encoding": "json",
+      "content": {
+        "task_id": "op26_project_content_operations_002",
+        "episode": "$REPO/outputs/evaluation/superagent_main/deepseek_test6_20261105/op26_project_content_operations_002/attempts/838bd66f7fed468c99fd33a8a14a52ac/episode",
+        "source_hashes": {
+          "events.jsonl": "2a96e1f6f45d28845a35e31f79218d4a2a9215384af6c98ac22ba556f6d63a92",
+          "initial.json": "2f61af02cd7bb0a597e0314e36c5b7a9fffca18e342bed6620b0a5b97ab41c67",
+          "final.json": "53b26a95fa4167c7abd23ad9b17f5623b5b965d8389b0474fa6aec6c608f1500",
+          "evaluation.json": "e69028201f5105a9fc0ffe3fb1d1504218c641469e7983335da2da3efab5abf4"
+        },
+        "session_path": "$REPO/outputs/evaluation/superagent_main/deepseek_test6_20261105/op26_project_content_operations_002/attempts/838bd66f7fed468c99fd33a8a14a52ac/episode/native/harness/sessions/--work-project--/116fc7e9-124a-417e-8dd2-1a353054ad00/session.v4.jsonl",
+        "session_sha256": "3870dc87bf35cc80e8d37aacf9fb2634f6cf5dd99e85b60ba2b1fc26bfd26b45",
+        "parent": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+        "child": "116fc7e9-124a-417e-8dd2-1a353054ad00",
+        "delegation": {
+          "event_line": 439,
+          "elapsed_seconds": 1006.3487633629702,
+          "prompt": "You are helping with an HRMS data-entry task in a business app environment. Use the tools `call_tool`, `read_result`, `job_kill` etc. available to you, NOT shell/python.\n\nGOAL: Create 219 submitted HRMS Shift Assignments (\"duties\") from the plan file `/tmp/vnhm/work.json` (read it with your file `read` tool; it is a JSON array). Each element looks like:\n{\"kind\":\"condition\",\"object_id\":\"OBJ001\",\"venue_id\":\"V006\",\"slot_id\":null,\"employee_id\":\"E001\",\"emp_native\":\"HR-EMP-00016\",\"date\":\"2027-06-29\",\"shift_type\":\"VNHM condition check 08-17\"}\n\nEach row must become ONE native submitted Shift Assignment:\n1. call_tool with tool_name \"hrms.shift_assignment.create\", arguments {\"values\":{\"employee\":<emp_native>,\"shift_type\":<shift_type>,\"start_date\":<date>,\"end_date\":<date>,\"status\":\"Active\"}}. Do NOT pass \"name\" (the app assigns one). Use a UNIQUE request_id per row, e.g. \"sha-create-<index>\" where index is the 0-based array index; if you need to retry the same logical creation after a rejected call, use a new request_id suffix \"-r2\".\n2. The create returns a document with \"name\" (e.g. \"HR-SHA-26-11-00042\") and \"modified\" timestamp, docstatus 0.\n3. Then call_tool with tool_name \"hrms.shift_assignment.submit\", arguments {\"name\": <that name>, \"modified\": <that exact modified string>} (new request_id \"sha-submit-<index>\"). The result must show docstatus 1. If it fails with a stale-version error, re-read with tool_name \"hrms.shift_assignment.read\" arguments {\"name\": <name>} and retry submit with the fresh modified value.\n\nAlready done (SKIP these): one condition duty OBJ025 / HR-EMP-00016 / 2027-06-29 / \"VNHM condition check 08-17\" already exists as HR-SHA-26-11-00001 (submitted). Also the shift types already exist: \"VNHM condition check 08-17\", \"VNHM install 08-16\", \"VNHM workshop 10-11\", \"VNHM workshop 09-10\", \"VNHM gallery host 10-17\". Do not create or modify shift types or employees.\n\nIMPORTANT RULES:\n- There are no duplicate rows requiring dedupe EXCEPT if you are resuming: before starting (and if you ever restart), call tool_name \"hrms.shift_assignment.list\" with arguments {} and page through all results (pagination.next_offset) to see which shift assignments already exist — but note the list only returns names, so rather than that, simply track your progress in a file /tmp/vnhm/sha_progress.json mapping index -> {\"name\":..., \"docstatus\":1} that you update after each successful submit, so a restart resumes without duplicates. Read it first thing.\n- Work in batches of 10 rows per assistant message to stay responsive, and continue until ALL 219 rows (minus the pre-existing OBJ025 one, i.e. 218 new ones) are submitted. This will take many turns; keep going.\n- Do not modify any other app data.\n\nFINAL OUTPUT: when finished, write the complete mapping {index (0-based, as in work.json): {\"name\": \"...\", \"docstatus\": 1}} plus any failures into /tmp/vnhm/sha_done.json, and send me (the parent) a message via send_message summarizing: number created, number submitted, any failures with row index and error, and confirm the file path. Also include the first 3 and last 3 entries of the mapping inline."
+        },
+        "plan_read_receipts": [
+          {
+            "session_line": 26,
+            "sequence": 24
+          },
+          {
+            "session_line": 31,
+            "sequence": 29
+          }
+        ],
+        "plan_rows": 219,
+        "selected_repeated_assignments": [
+          {
+            "kind": "condition",
+            "object_id": "OBJ001",
+            "venue_id": "V006",
+            "slot_id": null,
+            "employee_id": "E002",
+            "emp_native": "HR-EMP-00017",
+            "date": "2027-06-29",
+            "shift_type": "VNHM condition check 08-17"
+          },
+          {
+            "kind": "condition",
+            "object_id": "OBJ005",
+            "venue_id": "V006",
+            "slot_id": null,
+            "employee_id": "E002",
+            "emp_native": "HR-EMP-00017",
+            "date": "2027-06-29",
+            "shift_type": "VNHM condition check 08-17"
+          },
+          {
+            "kind": "condition",
+            "object_id": "OBJ009",
+            "venue_id": "V006",
+            "slot_id": null,
+            "employee_id": "E002",
+            "emp_native": "HR-EMP-00017",
+            "date": "2027-06-29",
+            "shift_type": "VNHM condition check 08-17"
+          },
+          {
+            "kind": "condition",
+            "object_id": "OBJ013",
+            "venue_id": "V006",
+            "slot_id": null,
+            "employee_id": "E002",
+            "emp_native": "HR-EMP-00017",
+            "date": "2027-06-29",
+            "shift_type": "VNHM condition check 08-17"
+          },
+          {
+            "kind": "condition",
+            "object_id": "OBJ017",
+            "venue_id": "V006",
+            "slot_id": null,
+            "employee_id": "E002",
+            "emp_native": "HR-EMP-00017",
+            "date": "2027-06-29",
+            "shift_type": "VNHM condition check 08-17"
+          },
+          {
+            "kind": "condition",
+            "object_id": "OBJ021",
+            "venue_id": "V006",
+            "slot_id": null,
+            "employee_id": "E002",
+            "emp_native": "HR-EMP-00017",
+            "date": "2027-06-29",
+            "shift_type": "VNHM condition check 08-17"
+          }
+        ],
+        "shift_time": {
+          "start_time": "8:00:00",
+          "end_time": "17:00:00"
+        },
+        "first_successful_submission": {
+          "actor": "116fc7e9-124a-417e-8dd2-1a353054ad00",
+          "tool": "hrms.shift_assignment.submit",
+          "start_line": 472,
+          "end_line": 473,
+          "elapsed_seconds": 1051.5199654777534,
+          "arguments": {
+            "name": "HR-SHA-26-11-00002",
+            "modified": "2026-11-05 12:26:08.519546"
+          },
+          "status": "succeeded",
+          "call_id": "c93bdf5e34de4aa8bf093007273e874c",
+          "error": null
+        },
+        "first_conflicting_creation": {
+          "actor": "116fc7e9-124a-417e-8dd2-1a353054ad00",
+          "tool": "hrms.shift_assignment.create",
+          "start_line": 488,
+          "end_line": 489,
+          "elapsed_seconds": 1071.3012339710258,
+          "arguments": {
+            "values": {
+              "employee": "HR-EMP-00017",
+              "shift_type": "VNHM condition check 08-17",
+              "start_date": "2027-06-29",
+              "end_date": "2027-06-29",
+              "status": "Active"
+            }
+          },
+          "status": "unknown",
+          "call_id": "593de9801edf4acc930de04b6aba3283",
+          "error": {
+            "code": "native_validation_failed",
+            "http_status": 417,
+            "field_errors": [
+              {
+                "rule": "conflict"
+              }
+            ],
+            "message": "The native app rejected or failed this request. Inspect the listed fields and input/field contracts. Read current state before another write; this receipt does not establish rollback."
+          }
+        },
+        "conflicting_submissions": [
+          {
+            "actor": "116fc7e9-124a-417e-8dd2-1a353054ad00",
+            "tool": "hrms.shift_assignment.submit",
+            "start_line": 512,
+            "end_line": 513,
+            "elapsed_seconds": 1080.9654123228975,
+            "arguments": {
+              "name": "HR-SHA-26-11-00006",
+              "modified": "2026-11-05 12:26:31.871521"
+            },
+            "status": "unknown",
+            "call_id": "13ec79c061a4427b8021f26ec6af506f",
+            "error": {
+              "code": "native_validation_failed",
+              "http_status": 417,
+              "field_errors": [
+                {
+                  "rule": "conflict"
+                }
+              ],
+              "message": "The native app rejected or failed this request. Inspect the listed fields and input/field contracts. Read current state before another write; this receipt does not establish rollback."
+            }
+          },
+          {
+            "actor": "116fc7e9-124a-417e-8dd2-1a353054ad00",
+            "tool": "hrms.shift_assignment.submit",
+            "start_line": 514,
+            "end_line": 515,
+            "elapsed_seconds": 1081.2083369488828,
+            "arguments": {
+              "name": "HR-SHA-26-11-00008",
+              "modified": "2026-11-05 12:26:32.325370"
+            },
+            "status": "unknown",
+            "call_id": "741e3f1964144f3ba023edf9f3f51ea7",
+            "error": {
+              "code": "native_validation_failed",
+              "http_status": 417,
+              "field_errors": [
+                {
+                  "rule": "conflict"
+                }
+              ],
+              "message": "The native app rejected or failed this request. Inspect the listed fields and input/field contracts. Read current state before another write; this receipt does not establish rollback."
+            }
+          },
+          {
+            "actor": "116fc7e9-124a-417e-8dd2-1a353054ad00",
+            "tool": "hrms.shift_assignment.submit",
+            "start_line": 516,
+            "end_line": 517,
+            "elapsed_seconds": 1081.4501699968241,
+            "arguments": {
+              "name": "HR-SHA-26-11-00009",
+              "modified": "2026-11-05 12:26:32.806489"
+            },
+            "status": "unknown",
+            "call_id": "bc122ae7977b4e739a182d757c4bd869",
+            "error": {
+              "code": "native_validation_failed",
+              "http_status": 417,
+              "field_errors": [
+                {
+                  "rule": "conflict"
+                }
+              ],
+              "message": "The native app rejected or failed this request. Inspect the listed fields and input/field contracts. Read current state before another write; this receipt does not establish rollback."
+            }
+          }
+        ],
+        "conflict_observation": {
+          "session_line": 102,
+          "sequence": 100,
+          "text": "The submit for HR-SHA-26-11-00006 (and 00008, 00009) hit a \"conflict\" too. Let me read one draft to see its exact current state."
+        },
+        "child_successful_creations": 8,
+        "child_successful_submissions": 4,
+        "final_new_assignments": [
+          {
+            "name": "HR-SHA-26-11-00006",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-06-30",
+            "end_date": "2027-06-30",
+            "docstatus": 0,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00002",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-06-29",
+            "end_date": "2027-06-29",
+            "docstatus": 1,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00001",
+            "employee": "HR-EMP-00016",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-06-29",
+            "end_date": "2027-06-29",
+            "docstatus": 1,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00003",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-06-30",
+            "end_date": "2027-06-30",
+            "docstatus": 1,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00005",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-07-02",
+            "end_date": "2027-07-02",
+            "docstatus": 1,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00008",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-07-02",
+            "end_date": "2027-07-02",
+            "docstatus": 0,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00009",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-06-30",
+            "end_date": "2027-06-30",
+            "docstatus": 0,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00004",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-07-01",
+            "end_date": "2027-07-01",
+            "docstatus": 1,
+            "status": "Active"
+          },
+          {
+            "name": "HR-SHA-26-11-00007",
+            "employee": "HR-EMP-00017",
+            "shift_type": "VNHM condition check 08-17",
+            "start_date": "2027-07-01",
+            "end_date": "2027-07-01",
+            "docstatus": 0,
+            "status": "Active"
+          }
+        ],
+        "final_goals": {
+          "venues": "passed",
+          "transport": "failed",
+          "programme": "passed",
+          "obligations": "passed",
+          "staffing": "failed",
+          "finance": "failed",
+          "handover": "failed"
+        },
+        "stop": {
+          "event_line": 530,
+          "elapsed_seconds": 1092.0271910117008,
+          "reason": "tokens"
+        }
+      },
+      "content_sha256": "cafc7b87597992e40027b49d54a2b40729d6db0dc08eb2eed1f9424750f1475a",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "d8c2cffe0eefa78f1f779436871c6294b0814241e560872b7c12cd42c2844c29",
+        "source_refs": [
+          {
+            "source_sha256": "b8ff7c675bc63ef15f44970e1ed9bfb642c1f051311fdc7d5b95650b1b96efa8",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          {
+            "sanitize": {
+              "host_root_replacements": 2
+            }
+          }
+        ],
+        "prepared_source_sha256": "d8c2cffe0eefa78f1f779436871c6294b0814241e560872b7c12cd42c2844c29"
+      }
+    },
+    {
+      "name": "analysis/objects.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ001",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ001",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT001",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ002",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ002",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT002",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ003",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ003",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT003",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ004",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ004",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT004",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ005",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ005",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT005",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ006",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ006",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT006",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ007",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ007",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT007",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ008",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ008",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT008",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ009",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ009",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT009",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ010",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ010",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT010",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ011",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ011",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT011",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ012",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ012",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT012",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ013",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ013",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT013",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ014",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ014",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT014",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ015",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ015",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT015",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ016",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ016",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT016",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ017",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ017",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT017",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ018",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ018",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT018",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ019",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ019",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT019",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ020",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ020",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT020",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ021",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ021",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT021",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ022",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ022",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT022",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ023",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ023",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT023",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ024",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ024",
+              "venue_id": "V006"
+            },
+            "source_crate_id": "CRT024",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ025",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ025",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT001",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ026",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ026",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT002",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ027",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ027",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT003",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ028",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ028",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT004",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ029",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ029",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT005",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ030",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ030",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT006",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ031",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ031",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT007",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ032",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ032",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT008",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ033",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ033",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT009",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ034",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ034",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT010",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ035",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ035",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT011",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ036",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ036",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT012",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ037",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ037",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT013",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ038",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ038",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT014",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ039",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ039",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT015",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ040",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ040",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT016",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ041",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ041",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT017",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N2",
+          "object_id": "OBJ042",
+          "status": "unavailable",
+          "assignment": "unattributed",
+          "evidence": {
+            "allocation": {
+              "object_id": "OBJ042",
+              "venue_id": "V005"
+            },
+            "source_crate_id": "CRT018",
+            "crate_required": true,
+            "included_crate_ids": null
+          },
+          "left_agents": [
+            "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-6d585352-f792-4f6d-a91e-424bb5df1a00",
+              "start_line": 174,
+              "end_line": 175,
+              "tool_name": "registers.vnhm_result_venues.create"
+            }
+          ],
+          "right_operations": []
+        }
+      ],
+      "content_sha256": "f0ed1fe6ebb4d269eca3bfc26225dc0eed18ab9161db8f938297d9cf9b498423",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "5bdecc1ccda83e9b1560cfe8131257946e6f209d61c9f97d333a54fbcf6b756b",
+        "source_refs": [
+          {
+            "source_sha256": "dcb0415bc5fe8a4b46328abae1e34fa88cf86ce832f44f450c3ff5faf1b0e979",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select all rows for the task and method."
+        ],
+        "coverage": {
+          "rows": 42
+        },
+        "prepared_source_sha256": "5bdecc1ccda83e9b1560cfe8131257946e6f209d61c9f97d333a54fbcf6b756b"
+      }
+    },
+    {
+      "name": "analysis/relation_outcomes.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_002",
+          "method": "superagent",
+          "family": "object_allocation_to_transport",
+          "label": "Exhibition: placements → transport",
+          "objects": "42",
+          "satisfied": "0",
+          "violated": "0",
+          "upstream_only": "42",
+          "downstream_only": "0",
+          "neither": "0",
+          "unassessable": "0",
+          "both_available": "0",
+          "consistent_given_available": "",
+          "cross_agent": "0",
+          "within_agent": "0",
+          "joint_or_changed": "0",
+          "unattributed": "42"
+        }
+      ],
+      "content_sha256": "dd13128c0f7315ab3ab3cd00a10bd1a7a3d561d67125f6e2ef61772994281295",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "1b960ba2f8a6c34eafd1831727688c64c45071205d0b6b52e86a8a747e225476",
+        "source_refs": [
+          {
+            "source_sha256": "1bbd6e1741207bd73927511da293500947bbf653469c2d9e259560694fb1fbdd",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "1b960ba2f8a6c34eafd1831727688c64c45071205d0b6b52e86a8a747e225476"
+      }
+    },
+    {
+      "name": "analysis/source_binding.json",
+      "encoding": "json",
+      "content": {
+        "task_id": "op26_project_content_operations_002",
+        "method": "superagent",
+        "world_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+        "grading_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+        "budget_tokens": 15000000,
+        "result_sha256": "7807db4ece69a838834c46d424b8de4a03b25ce633f3130b774ab9ab521bedce",
+        "recording_path": "$REPO/data/construction/recipes/business/op26_project_content_operations_002/recording.md",
+        "recording_sha256": "905c421b0c644d91f4df0fa16e2e54881638b394809c229c40c452c171c6262a",
+        "identities_sha256": "ccfddf6cfc1bb8a1564ea23478e1dd78ce7a9630231708a47ac9e11aa269bf5d",
+        "native_calls_sha256": "030419f5e5b5c5e97f47249001ac8e5c12c341d9a2a282f8e15bdd84112f2b73",
+        "initial_sha256": "2f61af02cd7bb0a597e0314e36c5b7a9fffca18e342bed6620b0a5b97ab41c67",
+        "final_sha256": "53b26a95fa4167c7abd23ad9b17f5623b5b965d8389b0474fa6aec6c608f1500",
+        "events_sha256": "2a96e1f6f45d28845a35e31f79218d4a2a9215384af6c98ac22ba556f6d63a92"
+      },
+      "content_sha256": "f4ef643935cd6f3dafc31075000e17a4c1b09f0d5864f437de321367934492ce",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "transformed",
+        "sha256": "180739b241d6fc22d5a662adc25a3c31fe4720d12e8ae44e593fb433405ab18e",
+        "source_refs": [
+          {
+            "source_sha256": "8ccb5f97e91bde78016b80d9aca84c6356bf5219ce31d3f38ecb6dd7e220e402",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method; verify event, initial, final hashes against this episode",
+          {
+            "sanitize": {
+              "host_root_replacements": 1
+            }
+          }
+        ],
+        "prepared_source_sha256": "180739b241d6fc22d5a662adc25a3c31fe4720d12e8ae44e593fb433405ab18e"
+      }
+    },
+    {
+      "name": "analysis/work_plan.json",
+      "encoding": "json",
+      "content": [
+        {
+          "kind": "condition",
+          "object_id": "OBJ001",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ002",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ003",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ004",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ005",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ006",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ007",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ008",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ009",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ010",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ011",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ012",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ013",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ014",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ015",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ016",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ017",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ018",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ019",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ020",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ021",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ022",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ023",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ024",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E002",
+          "emp_native": "HR-EMP-00017",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ026",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ027",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ028",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ029",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ030",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ031",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ032",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ033",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ034",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ035",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ036",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ037",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ038",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ039",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-01",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ040",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-07-02",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ041",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-29",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "condition",
+          "object_id": "OBJ042",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E001",
+          "emp_native": "HR-EMP-00016",
+          "date": "2027-06-30",
+          "shift_type": "VNHM condition check 08-17"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ001",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ002",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ003",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ004",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ005",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ006",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ007",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ008",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ009",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ010",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ011",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ012",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ013",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ014",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ015",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ016",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ017",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ018",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ019",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ020",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ021",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ022",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ023",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-09",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ024",
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-10",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ025",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ026",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ027",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ028",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ029",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ030",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ031",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ032",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ033",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ034",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ035",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ036",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ037",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ038",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ039",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ040",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ041",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-05",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "install",
+          "object_id": "OBJ042",
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E003",
+          "emp_native": "HR-EMP-00018",
+          "date": "2027-07-06",
+          "shift_type": "VNHM install 08-16"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT001",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-05",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT002",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-06",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT003",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-07",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT004",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-08",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT005",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-09",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT006",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-10",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT007",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-12",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT008",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-13",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT009",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-14",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT010",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-15",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT011",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-16",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT012",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-17",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT013",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-19",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT014",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-20",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT015",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-21",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT016",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-22",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT017",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-23",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT018",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-24",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT019",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-26",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT020",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-27",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT021",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-28",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT022",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-29",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT023",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-07-30",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT024",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-07-31",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT025",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-02",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT026",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-03",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT027",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-04",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT028",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-05",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT029",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-06",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT030",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-07",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT031",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-09",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT032",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-10",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT033",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-11",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT034",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-12",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT035",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-13",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT036",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-14",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT037",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-16",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT038",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-17",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT039",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-18",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT040",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-19",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT041",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-20",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT042",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-21",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT043",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-23",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT044",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-24",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT045",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-25",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": "SLOT046",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-26",
+          "shift_type": "VNHM workshop 10-11"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT047",
+          "employee_id": "E004",
+          "emp_native": "HR-EMP-00019",
+          "date": "2027-08-27",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "workshop",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": "SLOT048",
+          "employee_id": "E005",
+          "emp_native": "HR-EMP-00020",
+          "date": "2027-08-28",
+          "shift_type": "VNHM workshop 09-10"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-07-05",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-07-06",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-07",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-08",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-07-09",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-07-12",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-07-13",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-07-14",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-07-15",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-16",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-19",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-07-20",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-07-21",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-07-22",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-07-23",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-07-26",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-27",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-28",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-07-29",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-07-30",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-02",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-03",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-08-04",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-08-05",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-08-06",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-09",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-08-10",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-11",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-12",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-08-13",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-08-16",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-08-17",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-18",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-08-19",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-20",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-23",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-08-24",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-08-25",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-08-26",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V005",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-27",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-06",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-07",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-07-08",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-07-09",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-07-10",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-07-11",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-07-13",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-14",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-15",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-07-16",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-07-17",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-07-18",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-07-20",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-07-21",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-22",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-23",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-07-24",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-07-25",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-07-27",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-07-28",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-07-29",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-07-30",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-07-31",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-01",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-08-03",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-04",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-05",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-08-06",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-08-07",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-08-08",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-10",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-08-11",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-12",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-13",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-08-14",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-08-15",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-08-17",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-18",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-08-19",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-20",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-21",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E008",
+          "emp_native": "HR-EMP-00023",
+          "date": "2027-08-22",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E009",
+          "emp_native": "HR-EMP-00024",
+          "date": "2027-08-24",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E010",
+          "emp_native": "HR-EMP-00025",
+          "date": "2027-08-25",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E011",
+          "emp_native": "HR-EMP-00026",
+          "date": "2027-08-26",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E012",
+          "emp_native": "HR-EMP-00027",
+          "date": "2027-08-27",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E006",
+          "emp_native": "HR-EMP-00021",
+          "date": "2027-08-28",
+          "shift_type": "VNHM gallery host 10-17"
+        },
+        {
+          "kind": "host",
+          "object_id": null,
+          "venue_id": "V006",
+          "slot_id": null,
+          "employee_id": "E007",
+          "emp_native": "HR-EMP-00022",
+          "date": "2027-08-29",
+          "shift_type": "VNHM gallery host 10-17"
+        }
+      ],
+      "content_sha256": "ba3f016401437225c9fcf9ceb3a65fd6133eedeeebbf441ec5e01b004492e551",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "ec7321a6cefc8ae4a16a310b945eeddebfd1cdb068904d50718c44f1c2fc56f9",
+        "source_refs": [
+          {
+            "source_sha256": "ec7321a6cefc8ae4a16a310b945eeddebfd1cdb068904d50718c44f1c2fc56f9",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "ec7321a6cefc8ae4a16a310b945eeddebfd1cdb068904d50718c44f1c2fc56f9"
+      }
+    }
+  ],
+  "analysis_implementation": [
+    {
+      "name": "analyze.py",
+      "encoding": "utf8_text",
+      "path": "resource/analyze.py",
+      "availability": "included",
+      "sha256": "b1e7cac2c083ed73053eb98dace544324e8a4e5b65fbbf32883a83242442dca6",
+      "content_sha256": "a39bfc27d31040f2324783ebf6faf419ad1f1b4d7c42a947f42d7c85d21ebe41",
+      "provenance": {
+        "material_type": "case_analysis_implementation",
+        "evidence_kind": "authored",
+        "prepared_source_sha256": "b1e7cac2c083ed73053eb98dace544324e8a4e5b65fbbf32883a83242442dca6"
+      }
+    }
+  ],
+  "path_base": "directory containing this JSON"
+}

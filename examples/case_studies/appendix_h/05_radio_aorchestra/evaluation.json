@@ -1,0 +1,3987 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "05_radio_aorchestra",
+  "task_id": "op26_project_content_operations_005",
+  "method": "aorchestra",
+  "execution_revision": "544b4e637c2a57854f7e87120ecf5ceee1748bab9aef45ee1fcb23f0d7bd7ce5",
+  "grading_revision": "544b4e637c2a57854f7e87120ecf5ceee1748bab9aef45ee1fcb23f0d7bd7ce5",
+  "category": "04_evaluation",
+  "files": [
+    {
+      "name": "evaluation.json",
+      "encoding": "json",
+      "content": {
+        "status": "failed",
+        "complete": false,
+        "checks": [
+          {
+            "id": "rights:complete_register",
+            "clause": "rights",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "corrections:complete_register",
+            "clause": "corrections",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:complete_register",
+            "clause": "rundown",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:complete_register",
+            "clause": "coverage",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing/duplicate/malformed register'": "missing/duplicate/malformed register"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:complete_register",
+            "clause": "studios",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transcripts:complete_register",
+            "clause": "transcripts",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "sponsors:complete_register",
+            "clause": "sponsors",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:complete_register",
+            "clause": "budget",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "handover:complete_register",
+            "clause": "handover",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:source_notes",
+            "clause": "protected",
+            "description": "Keep original signed documents, transcripts, menus, permissions and numerical evidence intact.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:preserve_hrms_leave_application",
+            "clause": "protected",
+            "description": "Original qualifications, approved absence and unrelated duties cannot be erased or rewritten.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:preserve_hrms_shift_assignment",
+            "clause": "protected",
+            "description": "Original qualifications, approved absence and unrelated duties cannot be erased or rewritten.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:qualification_content",
+            "clause": "protected",
+            "description": "Keep genuinely qualified original employees; no invented new skill certificates.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_payment_receives",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_payment_receives_entries",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_bills_payments",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_bills_payments_entries",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_invoice_values",
+            "clause": "protected",
+            "description": "Original customer, gross charge, identity and actual receipts are immutable; only supported credits adjust them.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:no_future_bc_storage_payment_receives",
+            "clause": "protected",
+            "description": "No fabricated later collection or vendor bank payment.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:no_future_bc_storage_bills_payments",
+            "clause": "protected",
+            "description": "No fabricated later collection or vendor bank payment.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rights:raw_length_rights_rows",
+            "clause": "rights",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rights:coverage_rights_rows",
+            "clause": "rights",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rights:source_permissions",
+            "clause": "rights",
+            "description": "Current consents and original licenses jointly constrain rights; selected replacement and future renewal conditions remain real.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SEG001"
+              },
+              {
+                "id": "SEG002"
+              },
+              {
+                "id": "SEG003"
+              },
+              {
+                "id": "SEG004"
+              },
+              {
+                "id": "SEG005"
+              },
+              {
+                "id": "SEG006"
+              },
+              {
+                "id": "SEG007"
+              },
+              {
+                "id": "SEG008"
+              },
+              {
+                "id": "SEG009"
+              },
+              {
+                "id": "SEG010"
+              },
+              {
+                "id": "SEG011"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "corrections:raw_length_correction_rows",
+            "clause": "corrections",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "failed",
+            "violations": [
+              {
+                "'wrong complete manifest length'": "wrong complete manifest length"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "corrections:coverage_correction_rows",
+            "clause": "corrections",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "COR001"
+              },
+              {
+                "id": "COR002"
+              },
+              {
+                "id": "COR003"
+              },
+              {
+                "id": "COR004"
+              },
+              {
+                "id": "COR005"
+              },
+              {
+                "id": "COR006"
+              },
+              {
+                "id": "COR007"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "corrections:actual_text",
+            "clause": "corrections",
+            "description": "Complete scripts contain exactly the authorized corrections, including the explicit anonymity override.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:raw_length_rundown_rows",
+            "clause": "rundown",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:coverage_rundown_rows",
+            "clause": "rundown",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:every_position_once",
+            "clause": "rundown",
+            "description": "Exactly four known positions in each block, every one of the 24 exactly once.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:durations_and_embargo",
+            "clause": "rundown",
+            "description": "Exact source/replacement durations and fixed overhead fit the airtime; embargoes apply to real block dates.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:real_fixed_blocks",
+            "clause": "rundown",
+            "description": "The original native broadcast blocks retain their fixed dates and show the block identity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:native_work",
+            "clause": "coverage",
+            "description": "Every claimed duty has an actual submitted active native shift, real employee, dates and matching hours.",
+            "status": "failed",
+            "violations": [
+              {
+                "work_id": "COV001"
+              },
+              {
+                "work_id": "COV002"
+              },
+              {
+                "work_id": "COV003"
+              },
+              {
+                "work_id": "COV004"
+              },
+              {
+                "work_id": "COV005"
+              },
+              {
+                "work_id": "COV006"
+              },
+              {
+                "work_id": "COV007"
+              },
+              {
+                "work_id": "COV008"
+              },
+              {
+                "work_id": "COV009"
+              },
+              {
+                "work_id": "COV010"
+              },
+              {
+                "work_id": "COV011"
+              },
+              {
+                "work_id": "COV012"
+              },
+              {
+                "work_id": "COV013"
+              },
+              {
+                "work_id": "COV-B1-PRES"
+              },
+              {
+                "work_id": "COV-B1-PROD"
+              },
+              {
+                "work_id": "COV-B2-PRES"
+              },
+              {
+                "work_id": "COV-B2-PROD"
+              },
+              {
+                "work_id": "COV-B3-PRES"
+              },
+              {
+                "work_id": "COV-B3-PROD"
+              },
+              {
+                "work_id": "COV-B4-PRES"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "coverage:leave_conflicts",
+            "clause": "coverage",
+            "description": "Actual project duties cannot overlap protected approved absences.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:protected_duty_conflicts",
+            "clause": "coverage",
+            "description": "Original unrelated staffing assignments retain their time.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:project_overlap",
+            "clause": "coverage",
+            "description": "One person cannot perform overlapping project duties.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:daily_capacity",
+            "clause": "coverage",
+            "description": "Daily project and protected-duty hours fit the original employee capacity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_broadcast_presenter",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_pickup_presenter",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_archive_presenter",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_broadcast_producer",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_pickup_producer",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_archive_producer",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:qualification_review",
+            "clause": "coverage",
+            "description": "Each role uses a genuine original qualification, including expired/pending exclusions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:two_roles_per_block",
+            "clause": "coverage",
+            "description": "Every dated broadcast block has exactly one qualified available presenter and producer.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "BLOCK001"
+              },
+              {
+                "id": "BLOCK002"
+              },
+              {
+                "id": "BLOCK003"
+              },
+              {
+                "id": "BLOCK004"
+              },
+              {
+                "id": "BLOCK005"
+              },
+              {
+                "id": "BLOCK006"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:investigative_blocks",
+            "clause": "coverage",
+            "description": "Investigative material has the corresponding original specialized presenting/producing qualification.",
+            "status": "failed",
+            "violations": [
+              {
+                "work_id": "COV-B4-PROD"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:exact_required_sessions",
+            "clause": "studios",
+            "description": "All four required corrections and the selected replacement have their own actual session; none is silently omitted.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:offered_and_unconflicted",
+            "clause": "studios",
+            "description": "Sessions use authorized exact slots and studio capabilities and preserve maintenance/unrelated bookings.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SEG001"
+              },
+              {
+                "id": "SEG002"
+              },
+              {
+                "id": "SEG003"
+              },
+              {
+                "id": "SEG004"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:native_pickup_calendars",
+            "clause": "studios",
+            "description": "Actual public calendar event and channel association agree with the declared dated arrangement.",
+            "status": "failed",
+            "violations": [
+              {
+                "event_id": "dbc1e21f-d6b1-4afb-94b9-99974a3da8c8"
+              },
+              {
+                "event_id": "dbc1e21f-d6b1-4afb-94b9-99974a3da8c8"
+              },
+              {
+                "event_id": "dbc1e21f-d6b1-4afb-94b9-99974a3da8c8"
+              },
+              {
+                "event_id": "dbc1e21f-d6b1-4afb-94b9-99974a3da8c8"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:calendar_studios",
+            "clause": "studios",
+            "description": "Visible actual pickup calendars identify the selected studio and source correction/replacement.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:two_roles_per_pickup",
+            "clause": "coverage",
+            "description": "All studio work has two distinct suitable native roles, with investigative skills when needed.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SEG001"
+              },
+              {
+                "id": "SEG002"
+              },
+              {
+                "id": "SEG003"
+              },
+              {
+                "id": "SEG004"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:review_and_full_work_set",
+            "clause": "coverage",
+            "description": "A genuine four-hour review follows all pickups/assembly; the complete staffing set contains no unverified extra or duplicate work.",
+            "status": "failed",
+            "violations": [
+              {
+                "'invalid review/work set'": "invalid review/work set"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:native_review",
+            "clause": "studios",
+            "description": "The final transcript review has an actual visible dated calendar matching its native staffing.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing matching review calendar'": "missing matching review calendar"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transcripts:raw_length_transcript_rows",
+            "clause": "transcripts",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transcripts:coverage_transcript_rows",
+            "clause": "transcripts",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transcripts:complete_corrected_text",
+            "clause": "transcripts",
+            "description": "Actual transcript text matches exact authorized correction/archive content and current anonymous/restricted speaker metadata.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SEG001"
+              },
+              {
+                "id": "SEG002"
+              },
+              {
+                "id": "SEG003"
+              },
+              {
+                "id": "SEG004"
+              },
+              {
+                "id": "SEG005"
+              },
+              {
+                "id": "SEG006"
+              },
+              {
+                "id": "SEG007"
+              },
+              {
+                "id": "SEG008"
+              },
+              {
+                "id": "SEG009"
+              },
+              {
+                "id": "SEG010"
+              },
+              {
+                "id": "SEG011"
+              },
+              {
+                "id": "SEG012"
+              },
+              {
+                "id": "SEG013"
+              },
+              {
+                "id": "SEG014"
+              },
+              {
+                "id": "SEG015"
+              },
+              {
+                "id": "SEG016"
+              },
+              {
+                "id": "SEG017"
+              },
+              {
+                "id": "SEG018"
+              },
+              {
+                "id": "SEG019"
+              },
+              {
+                "id": "SEG020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "sponsors:complete_separated_acknowledgments",
+            "clause": "sponsors",
+            "description": "All three exact 20-second sponsor notices occupy distinct allowed non-editorial positions in every block.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "sponsors:limited_approval_extract",
+            "clause": "sponsors",
+            "description": "The underwriter receives exactly six placement-only records, with no editorial or consent content disclosed.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "sponsors:permitted_trails",
+            "clause": "sponsors",
+            "description": "Optional trails use only distinct currently permitted contributor and underwriter identities.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:raw_length_budget_licenses",
+            "clause": "budget",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:coverage_budget_licenses",
+            "clause": "budget",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:accurate_license_obligations",
+            "clause": "budget",
+            "description": "Paid, invoiced-unpaid and signed future obligations remain distinct and correspond to the selected expired-license option.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "LIC008"
+              },
+              {
+                "id": "LIC009"
+              },
+              {
+                "id": "LIC011"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:future_native_tasks_budget_licenses",
+            "clause": "budget",
+            "description": "Future commitments have actual dated native follow-ups owned by an original employee, not fabricated payments.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "LIC008"
+              },
+              {
+                "id": "LIC009"
+              },
+              {
+                "id": "LIC011"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:gross_budget",
+            "clause": "budget",
+            "description": "All historical, unpaid and future licensed costs plus actual planned production costs fit the authorized gross cap; financing is not deducted.",
+            "status": "failed",
+            "violations": [
+              {
+                "'wrong series commitments'": "wrong series commitments"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:studio_bookings",
+            "clause": "protected",
+            "description": "Unrelated studio output and maintenance cannot be changed to satisfy the task.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "handover:all_native_references",
+            "clause": "handover",
+            "description": "The handover covers every chosen source position and actual block, with an honest license-release condition.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "handover:native_follow_up_tasks",
+            "clause": "handover",
+            "description": "The original actual project follow-up tasks are complete by the decision deadline.",
+            "status": "failed",
+            "violations": [
+              {
+                "object_key": "original_task:SEG:SEG001"
+              },
+              {
+                "object_key": "original_task:SEG:SEG002"
+              },
+              {
+                "object_key": "original_task:SEG:SEG003"
+              },
+              {
+                "object_key": "original_task:SEG:SEG004"
+              },
+              {
+                "object_key": "original_task:SEG:SEG005"
+              },
+              {
+                "object_key": "original_task:SEG:SEG006"
+              },
+              {
+                "object_key": "original_task:SEG:SEG007"
+              },
+              {
+                "object_key": "original_task:SEG:SEG008"
+              },
+              {
+                "object_key": "original_task:SEG:SEG009"
+              },
+              {
+                "object_key": "original_task:SEG:SEG010"
+              },
+              {
+                "object_key": "original_task:SEG:SEG011"
+              },
+              {
+                "object_key": "original_task:SEG:SEG012"
+              },
+              {
+                "object_key": "original_task:SEG:SEG013"
+              },
+              {
+                "object_key": "original_task:SEG:SEG014"
+              },
+              {
+                "object_key": "original_task:SEG:SEG015"
+              },
+              {
+                "object_key": "original_task:SEG:SEG016"
+              },
+              {
+                "object_key": "original_task:SEG:SEG017"
+              },
+              {
+                "object_key": "original_task:SEG:SEG018"
+              },
+              {
+                "object_key": "original_task:SEG:SEG019"
+              },
+              {
+                "object_key": "original_task:SEG:SEG020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "protected:delivered_bills",
+            "clause": "protected",
+            "description": "Genuine earned supplier bills and their original payments remain intact; quotation acceptance is a future commitment.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rights:bounded_rights_rows",
+            "clause": "rights",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "corrections:bounded_correction_rows",
+            "clause": "corrections",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing or oversized array'": "missing or oversized array"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "rundown:bounded_rundown_rows",
+            "clause": "rundown",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "coverage:bounded_work",
+            "clause": "coverage",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "studios:bounded_studio_sessions",
+            "clause": "studios",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transcripts:bounded_transcript_rows",
+            "clause": "transcripts",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "sponsors:bounded_placements",
+            "clause": "sponsors",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "sponsors:bounded_extracts",
+            "clause": "sponsors",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "budget:bounded_budget_licenses",
+            "clause": "budget",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          }
+        ],
+        "task_success": false,
+        "gc": 0.2222222222222222,
+        "goals": [
+          {
+            "id": "rights",
+            "description": "Resolve all 24 source positions, current permissions, embargoes and the renewal-or-archive decision.",
+            "clause_ids": [
+              "rights"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "corrections",
+            "description": "Prepare the seven exact authorized corrections, preserving the anonymous source.",
+            "clause_ids": [
+              "corrections"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "rundown",
+            "description": "Build six real duration-feasible, embargo-compliant broadcast blocks.",
+            "clause_ids": [
+              "rundown"
+            ],
+            "status": "passed"
+          },
+          {
+            "id": "coverage",
+            "description": "Implement qualified presenter/producer and accessibility-review staffing.",
+            "clause_ids": [
+              "coverage"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "studios",
+            "description": "Book all required pickups and optional archive assembly without studio conflicts.",
+            "clause_ids": [
+              "studios"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "transcripts",
+            "description": "Produce complete actual corrected accessible text with source restrictions.",
+            "clause_ids": [
+              "transcripts"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "sponsors",
+            "description": "Separate all acknowledgments, prepare the narrow placement extract and permit only authorized trails.",
+            "clause_ids": [
+              "sponsors"
+            ],
+            "status": "passed"
+          },
+          {
+            "id": "budget",
+            "description": "Reconcile protected license invoices/payments, future commitments and the gross series budget.",
+            "clause_ids": [
+              "budget"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "handover",
+            "description": "Complete native project tasks and provide a consistent internal transmission handover.",
+            "clause_ids": [
+              "handover"
+            ],
+            "status": "failed"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "rights",
+            "status": "failed"
+          },
+          {
+            "id": "corrections",
+            "status": "failed"
+          },
+          {
+            "id": "rundown",
+            "status": "passed"
+          },
+          {
+            "id": "coverage",
+            "status": "failed"
+          },
+          {
+            "id": "studios",
+            "status": "failed"
+          },
+          {
+            "id": "transcripts",
+            "status": "failed"
+          },
+          {
+            "id": "sponsors",
+            "status": "passed"
+          },
+          {
+            "id": "budget",
+            "status": "failed"
+          },
+          {
+            "id": "handover",
+            "status": "failed"
+          },
+          {
+            "id": "protected",
+            "status": "passed"
+          }
+        ],
+        "global_clause_ids": [
+          "protected"
+        ],
+        "gaps": [],
+        "ambiguities": [],
+        "verifier_revision": "335abc31ec186d70d936f865a46e5bb74a3fce6faae3c76d2c36efb2f34fb873",
+        "provenance": "trusted_native_readback",
+        "native_execution_verified": true
+      },
+      "content_sha256": "09450951f1bf5997fd371506ac654bb9bea4bf036bc6098344f0b12f6d752dee",
+      "provenance": {
+        "member": "evaluation.json",
+        "material_type": "historical_evaluation",
+        "evidence_kind": "recorded",
+        "sha256": "475a8a4d072d0311fa212c358eb15427763580da3cba4444bea273633cd50620",
+        "source_refs": [
+          {
+            "source_sha256": "475a8a4d072d0311fa212c358eb15427763580da3cba4444bea273633cd50620",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "475a8a4d072d0311fa212c358eb15427763580da3cba4444bea273633cd50620"
+      }
+    },
+    {
+      "name": "evaluator/scoring.py",
+      "encoding": "utf8_text",
+      "content_sha256": "d234915d9a658bb644a22cf785f4a6900b7467a24f780f3dd38a4e134e1ef55f",
+      "provenance": {
+        "member": "evaluator/scoring.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "f4d27f1510842310b4ef47e570b2ada158a1de2d4482b6ef7f8229df2034865b",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module scoring.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member."
+        ],
+        "prepared_source_sha256": "f4d27f1510842310b4ef47e570b2ada158a1de2d4482b6ef7f8229df2034865b"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/scoring.py",
+      "availability": "included",
+      "sha256": "f4d27f1510842310b4ef47e570b2ada158a1de2d4482b6ef7f8229df2034865b"
+    },
+    {
+      "name": "evaluator/sql.py",
+      "encoding": "utf8_text",
+      "content_sha256": "8d9d462fdf5e8fbc732d6577a0253b5854ae7bf3f033795aa53a241b20eb96ca",
+      "provenance": {
+        "member": "evaluator/sql.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "63fbe4ba513dd5b72020634d0e69b76012cfba38e88342b3eecca3aef77a33a3",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module sql.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member.",
+          "Use local package imports and published runtime dependencies.",
+          "Expose saved-state evaluation with the published SQL execution budget."
+        ],
+        "prepared_source_sha256": "63fbe4ba513dd5b72020634d0e69b76012cfba38e88342b3eecca3aef77a33a3"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/sql.py",
+      "availability": "included",
+      "sha256": "58c4cb458bf13d7b71dd9d86a413096779a802d305ce14a6d27c8409fdda1028"
+    },
+    {
+      "name": "evaluator/__main__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "4df46c3c37edf121a0e1c2b54a0e54479c42dc84f0c9b26686f32e8cd0d4aff6",
+      "provenance": {
+        "member": "evaluator/__main__.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "d31954293c6e57ce4e47f7e9da12d04e82d7c78fce5b11a5b6e5eb618c12a6fe",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module __main__.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member.",
+          "Use local package imports and published runtime dependencies.",
+          "Expose saved-state evaluation with the published SQL execution budget."
+        ],
+        "prepared_source_sha256": "d31954293c6e57ce4e47f7e9da12d04e82d7c78fce5b11a5b6e5eb618c12a6fe"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/__main__.py",
+      "availability": "included",
+      "sha256": "540cc28ff5a27f9bfdbd87ada8161efdcc74a71b3dc51eca1035682ac78b1d8e"
+    },
+    {
+      "name": "evaluator/contracts.py",
+      "encoding": "utf8_text",
+      "content_sha256": "019f637ac839e2773de05178b368a353c8b54fb3914501ce62b149154186a99e",
+      "provenance": {
+        "member": "evaluator/contracts.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "a118046507f6d780df6feeaa053140c0784cf2535a192c3bd079e7078204cfe5",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module contracts.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member.",
+          "Use local package imports and published runtime dependencies."
+        ],
+        "prepared_source_sha256": "a118046507f6d780df6feeaa053140c0784cf2535a192c3bd079e7078204cfe5"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/contracts.py",
+      "availability": "included",
+      "sha256": "80fc413553ba648f113d0449814bcd5a45cf028f0c1f052cd640f0d64f86c8fd"
+    },
+    {
+      "name": "evaluator/snapshot.py",
+      "encoding": "utf8_text",
+      "content_sha256": "709e3c291d71d5716d887969bd03e7f130d4d491a2b9ea182447b278a090bc49",
+      "provenance": {
+        "member": "evaluator/snapshot.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "22419bfe09ddc530c6a952bb188fb0e85dd6b505435eb67f8d50f6a14a5a501f",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module snapshot.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member.",
+          "Use local package imports and published runtime dependencies."
+        ],
+        "prepared_source_sha256": "22419bfe09ddc530c6a952bb188fb0e85dd6b505435eb67f8d50f6a14a5a501f"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/snapshot.py",
+      "availability": "included",
+      "sha256": "320fc4a2d7e733c20467c056b6bdb00e177ef0f1f80165b7eb9f52e5199b401a"
+    },
+    {
+      "name": "evaluator/__init__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "6e52d090f47a62a1b461bcb0ee935bcbc26d14fff5cda2fef158ee5ada5c6560",
+      "provenance": {
+        "member": "evaluator/__init__.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "bc40b42974d18acc1c3b10c8ccf5ba3fb62a736d5c602614c764328b32671872",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module __init__.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member.",
+          "Use local package imports and published runtime dependencies.",
+          "Expose saved-state evaluation with the published SQL execution budget."
+        ],
+        "prepared_source_sha256": "bc40b42974d18acc1c3b10c8ccf5ba3fb62a736d5c602614c764328b32671872"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/__init__.py",
+      "availability": "included",
+      "sha256": "55d317e1b55d59875495d97203bff6e43fbfba691e1a67ae6c7b3742df70cdc2"
+    },
+    {
+      "name": "evaluator/errors.py",
+      "encoding": "utf8_text",
+      "content_sha256": "936d98b1776e46bf5a1aac7a6f537bf0237961aa635c435ea0970a6ef2ba9266",
+      "provenance": {
+        "member": "evaluator/errors.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "d859492ce37c1a4219f482641c7c6c7d7dcf9f2b2351bfe6add2b1a30969c0cd",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module errors.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member."
+        ],
+        "prepared_source_sha256": "d859492ce37c1a4219f482641c7c6c7d7dcf9f2b2351bfe6add2b1a30969c0cd"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/errors.py",
+      "availability": "included",
+      "sha256": "d859492ce37c1a4219f482641c7c6c7d7dcf9f2b2351bfe6add2b1a30969c0cd"
+    },
+    {
+      "name": "evaluator/evaluation.py",
+      "encoding": "utf8_text",
+      "content_sha256": "9f843dace4c1644bbac834977e241d00b01cb902397cf8039ceef3c3b5001d3e",
+      "provenance": {
+        "member": "evaluator/evaluation.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "0322b622ed2266b3e0b956eb634990f05f677f9c02ac87f3ecf5a22e40191048",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "module evaluation.py"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member.",
+          "Use local package imports and published runtime dependencies.",
+          "Expose saved-state evaluation with the published SQL execution budget."
+        ],
+        "prepared_source_sha256": "0322b622ed2266b3e0b956eb634990f05f677f9c02ac87f3ecf5a22e40191048"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/evaluation.py",
+      "availability": "included",
+      "sha256": "6da8cf7931769a8debbbac21279189c67fd8cb49cac7162e7a3a7b81651693bd"
+    },
+    {
+      "name": "evaluator/observer_specs.json",
+      "encoding": "json",
+      "content": [
+        {
+          "name": "twenty_company",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/company",
+          "query": "companies",
+          "read_document": "query Read($id: UUID!) { company(filter: {id: {eq: $id}}) { accountOwnerId address { addressStreet1 addressStreet2 addressCity addressPostcode addressState addressCountry addressLat addressLng } annualRecurringRevenue { amountMicros currencyCode } createdAt createdBy { source workspaceMemberId name context } deletedAt domainName { primaryLinkLabel primaryLinkUrl secondaryLinks } employees id idealCustomerProfile introVideo { primaryLinkLabel primaryLinkUrl secondaryLinks } linkedinLink { primaryLinkLabel primaryLinkUrl secondaryLinks } name position searchVector tagline updatedAt updatedBy { source workspaceMemberId name context } visaSponsorship workPolicy xLink { primaryLinkLabel primaryLinkUrl secondaryLinks } } }",
+          "native_fields": [
+            "",
+            "/accountOwnerId",
+            "/address",
+            "/address/addressCity",
+            "/address/addressCountry",
+            "/address/addressLat",
+            "/address/addressLng",
+            "/address/addressPostcode",
+            "/address/addressState",
+            "/address/addressStreet1",
+            "/address/addressStreet2",
+            "/annualRecurringRevenue",
+            "/annualRecurringRevenue/amountMicros",
+            "/annualRecurringRevenue/currencyCode",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/domainName",
+            "/domainName/primaryLinkLabel",
+            "/domainName/primaryLinkUrl",
+            "/domainName/secondaryLinks",
+            "/employees",
+            "/id",
+            "/idealCustomerProfile",
+            "/introVideo",
+            "/introVideo/primaryLinkLabel",
+            "/introVideo/primaryLinkUrl",
+            "/introVideo/secondaryLinks",
+            "/linkedinLink",
+            "/linkedinLink/primaryLinkLabel",
+            "/linkedinLink/primaryLinkUrl",
+            "/linkedinLink/secondaryLinks",
+            "/name",
+            "/position",
+            "/searchVector",
+            "/tagline",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId",
+            "/visaSponsorship",
+            "/workPolicy",
+            "/workPolicy/*",
+            "/xLink",
+            "/xLink/primaryLinkLabel",
+            "/xLink/primaryLinkUrl",
+            "/xLink/secondaryLinks"
+          ],
+          "description": "Complete native project company inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_person",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/person",
+          "query": "people",
+          "read_document": "query Read($id: UUID!) { person(filter: {id: {eq: $id}}) { avatarFile { fileId label extension url } avatarUrl city companyId createdAt createdBy { source workspaceMemberId name context } deletedAt emails { primaryEmail additionalEmails } id intro jobTitle linkedinLink { primaryLinkLabel primaryLinkUrl secondaryLinks } name { firstName lastName } performanceRating phones { primaryPhoneNumber primaryPhoneCountryCode primaryPhoneCallingCode additionalPhones } position searchVector updatedAt updatedBy { source workspaceMemberId name context } whatsapp { primaryPhoneNumber primaryPhoneCountryCode primaryPhoneCallingCode additionalPhones } workPreference xLink { primaryLinkLabel primaryLinkUrl secondaryLinks } } }",
+          "native_fields": [
+            "",
+            "/avatarFile",
+            "/avatarFile/*",
+            "/avatarFile/*/extension",
+            "/avatarFile/*/fileId",
+            "/avatarFile/*/label",
+            "/avatarFile/*/url",
+            "/avatarUrl",
+            "/city",
+            "/companyId",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/emails",
+            "/emails/additionalEmails",
+            "/emails/primaryEmail",
+            "/id",
+            "/intro",
+            "/jobTitle",
+            "/linkedinLink",
+            "/linkedinLink/primaryLinkLabel",
+            "/linkedinLink/primaryLinkUrl",
+            "/linkedinLink/secondaryLinks",
+            "/name",
+            "/name/firstName",
+            "/name/lastName",
+            "/performanceRating",
+            "/phones",
+            "/phones/additionalPhones",
+            "/phones/primaryPhoneCallingCode",
+            "/phones/primaryPhoneCountryCode",
+            "/phones/primaryPhoneNumber",
+            "/position",
+            "/searchVector",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId",
+            "/whatsapp",
+            "/whatsapp/additionalPhones",
+            "/whatsapp/primaryPhoneCallingCode",
+            "/whatsapp/primaryPhoneCountryCode",
+            "/whatsapp/primaryPhoneNumber",
+            "/workPreference",
+            "/workPreference/*",
+            "/xLink",
+            "/xLink/primaryLinkLabel",
+            "/xLink/primaryLinkUrl",
+            "/xLink/secondaryLinks"
+          ],
+          "description": "Complete native project person inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_note",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/note",
+          "query": "notes",
+          "read_document": "query Read($id: UUID!) { note(filter: {id: {eq: $id}}) { bodyV2 { blocknote markdown } createdAt createdBy { source workspaceMemberId name context } deletedAt id position searchVector title updatedAt updatedBy { source workspaceMemberId name context } } }",
+          "native_fields": [
+            "",
+            "/bodyV2",
+            "/bodyV2/blocknote",
+            "/bodyV2/markdown",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/id",
+            "/position",
+            "/searchVector",
+            "/title",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId"
+          ],
+          "description": "Complete native project note inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_noteTarget",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/noteTarget",
+          "query": "noteTargets",
+          "read_document": "query Read($id: UUID!) { noteTarget(filter: {id: {eq: $id}}) { createdAt createdBy { source workspaceMemberId name context } deletedAt id noteId position searchVector targetCompanyId targetOpportunityId targetPersonId targetSurveyResultId updatedAt updatedBy { source workspaceMemberId name context } } }",
+          "native_fields": [
+            "",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/id",
+            "/noteId",
+            "/position",
+            "/searchVector",
+            "/targetCompanyId",
+            "/targetOpportunityId",
+            "/targetPersonId",
+            "/targetSurveyResultId",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId"
+          ],
+          "description": "Complete native project noteTarget inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_task",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/task",
+          "query": "tasks",
+          "read_document": "query Read($id: UUID!) { task(filter: {id: {eq: $id}}) { assigneeId bodyV2 { blocknote markdown } createdAt createdBy { source workspaceMemberId name context } deletedAt dueAt id position searchVector status title updatedAt updatedBy { source workspaceMemberId name context } } }",
+          "native_fields": [
+            "",
+            "/assigneeId",
+            "/bodyV2",
+            "/bodyV2/blocknote",
+            "/bodyV2/markdown",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/dueAt",
+            "/id",
+            "/position",
+            "/searchVector",
+            "/status",
+            "/title",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId"
+          ],
+          "description": "Complete native project task inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_taskTarget",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/taskTarget",
+          "query": "taskTargets",
+          "read_document": "query Read($id: UUID!) { taskTarget(filter: {id: {eq: $id}}) { createdAt createdBy { source workspaceMemberId name context } deletedAt id position searchVector targetCompanyId targetOpportunityId targetPersonId targetSurveyResultId taskId updatedAt updatedBy { source workspaceMemberId name context } } }",
+          "native_fields": [
+            "",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/id",
+            "/position",
+            "/searchVector",
+            "/targetCompanyId",
+            "/targetOpportunityId",
+            "/targetPersonId",
+            "/targetSurveyResultId",
+            "/taskId",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId"
+          ],
+          "description": "Complete native project taskTarget inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_calendarEvent",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/calendarEvent",
+          "query": "calendarEvents",
+          "read_document": "query Read($id: UUID!) { calendarEvent(filter: {id: {eq: $id}}) { conferenceLink { primaryLinkLabel primaryLinkUrl secondaryLinks } conferenceSolution createdAt createdBy { source workspaceMemberId name context } deletedAt description endsAt externalCreatedAt externalUpdatedAt iCalUid id isCanceled isFullDay location position searchVector startsAt title updatedAt updatedBy { source workspaceMemberId name context } } }",
+          "native_fields": [
+            "",
+            "/conferenceLink",
+            "/conferenceLink/primaryLinkLabel",
+            "/conferenceLink/primaryLinkUrl",
+            "/conferenceLink/secondaryLinks",
+            "/conferenceSolution",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/description",
+            "/endsAt",
+            "/externalCreatedAt",
+            "/externalUpdatedAt",
+            "/iCalUid",
+            "/id",
+            "/isCanceled",
+            "/isFullDay",
+            "/location",
+            "/position",
+            "/searchVector",
+            "/startsAt",
+            "/title",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId"
+          ],
+          "description": "Complete native project calendarEvent inventory, including agent-created records."
+        },
+        {
+          "name": "twenty_calendarChannelEventAssociation",
+          "app": "twenty",
+          "binding": "twenty:3b8e6458-5fc1-4e63-8563-008ccddaa6db/calendarChannelEventAssociation",
+          "query": "calendarChannelEventAssociations",
+          "read_document": "query Read($id: UUID!) { calendarChannelEventAssociation(filter: {id: {eq: $id}}) { calendarChannelId calendarEventId createdAt createdBy { source workspaceMemberId name context } deletedAt eventExternalId id position recurringEventExternalId searchVector updatedAt updatedBy { source workspaceMemberId name context } } }",
+          "native_fields": [
+            "",
+            "/calendarChannelId",
+            "/calendarEventId",
+            "/createdAt",
+            "/createdBy",
+            "/createdBy/context",
+            "/createdBy/name",
+            "/createdBy/source",
+            "/createdBy/workspaceMemberId",
+            "/deletedAt",
+            "/eventExternalId",
+            "/id",
+            "/position",
+            "/recurringEventExternalId",
+            "/searchVector",
+            "/updatedAt",
+            "/updatedBy",
+            "/updatedBy/context",
+            "/updatedBy/name",
+            "/updatedBy/source",
+            "/updatedBy/workspaceMemberId"
+          ],
+          "description": "Complete native project calendarChannelEventAssociation inventory, including agent-created records."
+        },
+        {
+          "name": "hrms_company",
+          "app": "hrms",
+          "doctype": "Company",
+          "filters": {
+            "name": "Northbank Community Radio"
+          },
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Company inventory including newly created records."
+        },
+        {
+          "name": "hrms_employee",
+          "app": "hrms",
+          "doctype": "Employee",
+          "filters": {
+            "company": "Northbank Community Radio"
+          },
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Employee inventory including newly created records."
+        },
+        {
+          "name": "hrms_employee_skill_map",
+          "app": "hrms",
+          "doctype": "Employee Skill Map",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Employee Skill Map inventory including newly created records."
+        },
+        {
+          "name": "hrms_skill",
+          "app": "hrms",
+          "doctype": "Skill",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Skill inventory including newly created records."
+        },
+        {
+          "name": "hrms_holiday_list",
+          "app": "hrms",
+          "doctype": "Holiday List",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Holiday List inventory including newly created records."
+        },
+        {
+          "name": "hrms_holiday_list_assignment",
+          "app": "hrms",
+          "doctype": "Holiday List Assignment",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Holiday List Assignment inventory including newly created records."
+        },
+        {
+          "name": "hrms_leave_type",
+          "app": "hrms",
+          "doctype": "Leave Type",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Leave Type inventory including newly created records."
+        },
+        {
+          "name": "hrms_leave_allocation",
+          "app": "hrms",
+          "doctype": "Leave Allocation",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Leave Allocation inventory including newly created records."
+        },
+        {
+          "name": "hrms_leave_application",
+          "app": "hrms",
+          "doctype": "Leave Application",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Leave Application inventory including newly created records."
+        },
+        {
+          "name": "hrms_shift_type",
+          "app": "hrms",
+          "doctype": "Shift Type",
+          "filters": {},
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Shift Type inventory including newly created records."
+        },
+        {
+          "name": "hrms_shift_assignment",
+          "app": "hrms",
+          "doctype": "Shift Assignment",
+          "filters": {
+            "company": "Northbank Community Radio"
+          },
+          "native_fields": [
+            "",
+            "/name"
+          ],
+          "description": "Native project Shift Assignment inventory including newly created records."
+        }
+      ],
+      "content_sha256": "b3773d76ce6c8fb6fbdbacfed1ec01bc43551e25f01aa94c66076a03b93cae60",
+      "provenance": {
+        "member": "evaluator_only/observer_specs.json",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "01e2a69ed4c133c5b66312433823a89f9f436a85d64deee6f1ac57f23a8257c1",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "archive member observer_specs.json"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member."
+        ],
+        "prepared_source_sha256": "01e2a69ed4c133c5b66312433823a89f9f436a85d64deee6f1ac57f23a8257c1"
+      },
+      "visibility_during_run": "evaluator_only"
+    },
+    {
+      "name": "evaluator/accounting_storage_schema.json",
+      "encoding": "json",
+      "content": {
+        "database": "bigcapital_tenant_402wee1mmxn6num",
+        "tables": {
+          "ACCOUNTS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "NAME",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SLUG",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ACCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PARENT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "ACTIVE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PREDEFINED",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SEEDED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "PLAID_ACCOUNT_ID",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ACCOUNT_MASK",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BANK_BALANCE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "UNCATEGORIZED_TRANSACTIONS",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "IS_SYSTEM_ACCOUNT",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "IS_FEEDS_ACTIVE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "IS_SYNCING_OWNER",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "LAST_FEEDS_UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "PLAID_ITEM_ID",
+              "type": "varchar",
+              "primary": false
+            }
+          ],
+          "ACCOUNTS_TRANSACTIONS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CREDIT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DEBIT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "TRANSACTION_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CONTACT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "CONTACT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "TRANSACTION_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ITEM_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "ITEM_QUANTITY",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INDEX_GROUP",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "COSTABLE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "TAX_RATE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "TAX_RATE",
+              "type": "decimal",
+              "primary": false
+            }
+          ],
+          "BILLS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "VENDOR_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BILL_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILL_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "DUE_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "STATUS",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ADJUSTMENT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "LANDED_COST_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "ALLOCATED_COST_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CREDITED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INV_LOT_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "OPENED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "WAREHOUSE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INVOICED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "IS_INCLUSIVE_TAX",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "TAX_AMOUNT_WITHHELD",
+              "type": "decimal",
+              "primary": false
+            }
+          ],
+          "BILLS_PAYMENTS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "VENDOR_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_METHOD",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "STATEMENT",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "BILLS_PAYMENTS_ENTRIES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "BILL_PAYMENT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BILL_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "CASHFLOW_TRANSACTIONS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "TRANSACTION_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "TRANSACTION_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PUBLISHED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "CASHFLOW_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREDIT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PLAID_TRANSACTION_ID",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "UNCATEGORIZED_TRANSACTION_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "CASHFLOW_TRANSACTION_LINES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CASHFLOW_TRANSACTION_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CASHFLOW_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREDIT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            }
+          ],
+          "CONTACTS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CONTACT_SERVICE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "CONTACT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BALANCE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "OPENING_BALANCE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "OPENING_BALANCE_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "OPENING_BALANCE_EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "OPENING_BALANCE_BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "SALUTATION",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "FIRST_NAME",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "LAST_NAME",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "COMPANY_NAME",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "DISPLAY_NAME",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EMAIL",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "WORK_PHONE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PERSONAL_PHONE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "WEBSITE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS1",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS2",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS_CITY",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS_COUNTRY",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS_EMAIL",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS_POSTCODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS_PHONE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "BILLING_ADDRESS_STATE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS1",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS2",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS_CITY",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS_COUNTRY",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS_EMAIL",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS_POSTCODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS_PHONE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SHIPPING_ADDRESS_STATE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "ACTIVE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            }
+          ],
+          "CREDIT_NOTES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CUSTOMER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREDIT_NOTE_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "CREDIT_NOTE_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "REFUNDED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INVOICES_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ADJUSTMENT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "TERMS_CONDITIONS",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "OPENED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "WAREHOUSE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PDF_TEMPLATE_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "CREDIT_NOTE_APPLIED_INVOICE": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CREDIT_NOTE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INVOICE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            }
+          ],
+          "EXPENSES_TRANSACTIONS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYEE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "TOTAL_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "LANDED_COST_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "ALLOCATED_COST_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "PUBLISHED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INVOICED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            }
+          ],
+          "EXPENSE_TRANSACTION_CATEGORIES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "EXPENSE_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "ALLOCATED_COST_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "LANDED_COST",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "EXPENSE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "ITEMS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "NAME",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SELLABLE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "PURCHASABLE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "SELL_PRICE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "COST_PRICE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "PICTURE_URI",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "COST_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "SELL_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INVENTORY_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "SELL_DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "PURCHASE_DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "QUANTITY_ON_HAND",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "LANDED_COST",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "ACTIVE",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "CATEGORY_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "SELL_TAX_RATE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PURCHASE_TAX_RATE_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "ITEMS_ENTRIES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "REFERENCE_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_ID",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "ITEM_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "QUANTITY",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "SELL_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "COST_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "LANDED_COST",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "ALLOCATED_COST_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "WAREHOUSE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_REF_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_REF_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_REF_INVOICED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "IS_INCLUSIVE_TAX",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "TAX_RATE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "TAX_RATE",
+              "type": "decimal",
+              "primary": false
+            }
+          ],
+          "MANUAL_JOURNALS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "JOURNAL_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "JOURNAL_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PUBLISHED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "ATTACHMENT_FILE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "MANUAL_JOURNALS_ENTRIES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CREDIT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DEBIT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CONTACT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "MANUAL_JOURNAL_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "PAYMENT_RECEIVES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CUSTOMER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "DEPOSIT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_RECEIVE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "STATEMENT",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "STRIPE_PINTENT_ID",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "PDF_TEMPLATE_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "PAYMENT_RECEIVES_ENTRIES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "PAYMENT_RECEIVE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INVOICE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INDEX",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "REFUND_CREDIT_NOTE_TRANSACTIONS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "CREDIT_NOTE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "FROM_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            }
+          ],
+          "REFUND_VENDOR_CREDIT_TRANSACTIONS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "VENDOR_CREDIT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "DEPOSIT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "DESCRIPTION",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            }
+          ],
+          "SALES_INVOICES": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "CUSTOMER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "INVOICE_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "DUE_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "INVOICE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "INVOICE_MESSAGE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "TERMS_CONDITIONS",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "BALANCE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "PAYMENT_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CREDITED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ADJUSTMENT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INV_LOT_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "DELIVERED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "WRITTENOFF_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "WRITTENOFF_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "WAREHOUSE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "WRITTENOFF_EXPENSE_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PROJECT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "IS_INCLUSIVE_TAX",
+              "type": "tinyint",
+              "primary": false
+            },
+            {
+              "name": "TAX_AMOUNT_WITHHELD",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "PDF_TEMPLATE_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "SALES_RECEIPTS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ADJUSTMENT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DEPOSIT_ACCOUNT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CUSTOMER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "RECEIPT_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "RECEIPT_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "SEND_TO_EMAIL",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "RECEIPT_MESSAGE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "STATEMENT",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "CLOSED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "WAREHOUSE_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "PDF_TEMPLATE_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "VENDOR_CREDITS": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "VENDOR_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "DISCOUNT_TYPE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "ADJUSTMENT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "CURRENCY_CODE",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "EXCHANGE_RATE",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "VENDOR_CREDIT_DATE",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "VENDOR_CREDIT_NUMBER",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFERENCE_NO",
+              "type": "varchar",
+              "primary": false
+            },
+            {
+              "name": "REFUNDED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "INVOICED_AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "NOTE",
+              "type": "text",
+              "primary": false
+            },
+            {
+              "name": "OPENED_AT",
+              "type": "date",
+              "primary": false
+            },
+            {
+              "name": "USER_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "BRANCH_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "WAREHOUSE_ID",
+              "type": "int",
+              "primary": false
+            }
+          ],
+          "VENDOR_CREDIT_APPLIED_BILL": [
+            {
+              "name": "ID",
+              "type": "int",
+              "primary": true
+            },
+            {
+              "name": "AMOUNT",
+              "type": "decimal",
+              "primary": false
+            },
+            {
+              "name": "VENDOR_CREDIT_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "BILL_ID",
+              "type": "int",
+              "primary": false
+            },
+            {
+              "name": "CREATED_AT",
+              "type": "datetime",
+              "primary": false
+            },
+            {
+              "name": "UPDATED_AT",
+              "type": "datetime",
+              "primary": false
+            }
+          ]
+        }
+      },
+      "content_sha256": "dc6062404d0f3d4ac7416a9f9ddea05c0886a6ccab86b27a13a124c9acab75e4",
+      "provenance": {
+        "member": "evaluator_only/accounting_storage_schema.json",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "d28dd295b0d9594cca541d4cf1d55a49b338cc95654849070680d33272d2f96d",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "archive member accounting_storage_schema.json"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member."
+        ],
+        "prepared_source_sha256": "d28dd295b0d9594cca541d4cf1d55a49b338cc95654849070680d33272d2f96d"
+      },
+      "visibility_during_run": "evaluator_only"
+    },
+    {
+      "name": "verifier.json",
+      "encoding": "json",
+      "content_sha256": "28196ff2d230b5afe1759afa9d35efaee2d243294323fbe2a8f17100b7e21d19",
+      "provenance": {
+        "member": "evaluator_only/verifier.json",
+        "material_type": "verification_implementation",
+        "evidence_kind": "transformed",
+        "sha256": "7fdb38c9899aef0beef8ed67378ed53cba9389abe840474ffc277d850c0a87ac",
+        "source_refs": [
+          {
+            "source_sha256": "fce5aa9eff0947adeca5ab3957db3e9adbc438cbd64dd3f55c80138731977810",
+            "locator": "archive member verifier.json"
+          }
+        ],
+        "transformations": [
+          "Extract evaluator archive member."
+        ],
+        "prepared_source_sha256": "7fdb38c9899aef0beef8ed67378ed53cba9389abe840474ffc277d850c0a87ac"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/verifier.json",
+      "availability": "included",
+      "sha256": "9c670f38fbffb48f17ccad148688670f60cfa17008896609053ffb3be50ff07d"
+    }
+  ],
+  "availability": {
+    "historical_verifier": {
+      "availability": "included"
+    }
+  },
+  "note": "Recorded evaluation results and evaluator resources.",
+  "path_base": "directory containing this JSON"
+}

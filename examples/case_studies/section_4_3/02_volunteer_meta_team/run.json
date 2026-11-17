@@ -1,0 +1,1060 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "02_volunteer_meta_team",
+  "task_id": "op26_service_administration_005",
+  "method": "meta_team",
+  "execution_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+  "grading_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+  "category": "05_run",
+  "files": [
+    {
+      "name": "result.json",
+      "encoding": "json",
+      "content": {
+        "format": "collaboration.episode.v2",
+        "task_id": "op26_service_administration_005",
+        "world_id": "op26_service_administration_005",
+        "world_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+        "scenario_family": "service_administration",
+        "category": "service_administration",
+        "split": "test",
+        "phase": "test",
+        "baseline": "meta_team",
+        "instance_id": "op26_service_administration_005-2e5d734327a847fd9b2347ee09aed25b",
+        "status": "completed",
+        "closed": true,
+        "model": "deepseek-flash",
+        "started_at_utc": "2026-10-12T20:12:04.039221+00:00",
+        "initial_state_matches": true,
+        "budget": {
+          "max_model_calls": 3000,
+          "max_env_actions": 9000,
+          "max_tool_calls": 9000,
+          "max_tokens": 15000000,
+          "max_wall_seconds": 14400,
+          "max_invalid_actions": 5,
+          "max_repeated_actions": 4
+        },
+        "stop_reason": "budget:tokens",
+        "evaluation_status": "failed",
+        "task_complete": false,
+        "task_success": false,
+        "score": 0.0,
+        "gc": 0.6666666666666666,
+        "ps": 0.6666666666666666,
+        "rr": 0.0,
+        "model_calls": 305,
+        "model_call_attempts": 305,
+        "tool_calls": 858,
+        "input_tokens": 14868392,
+        "output_tokens": 227944,
+        "token_limit_exceeded": true,
+        "wall_limit_exceeded": false,
+        "agents_used": [
+          "chairman",
+          "data-steward",
+          "worker-a",
+          "worker-b",
+          "worker-c"
+        ],
+        "active_agents_peak": 5,
+        "agents_active_at_return": 0,
+        "internal_control_calls": 75,
+        "method_provenance": {
+          "method": "meta_team",
+          "variant": "native_dev_evolved_frozen_test",
+          "resolved_config_hash": "b78d9b303e7369a833402cd56a105e8d781478de884805d006b269b1ed1bb9b4"
+        },
+        "elapsed_seconds": 1742.9180445459788,
+        "finished_at_utc": "2026-10-12T20:41:06.957240+00:00"
+      },
+      "content_sha256": "dd595a5515a0fde4e246861352869a07a84b5aab383e73ea3ef0a43595590487",
+      "provenance": {
+        "member": "result.json",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "df09feeacd87863332fa78f04f3d2601a86ba1c6501a5f741795004998cec9a8",
+        "source_refs": [
+          {
+            "source_sha256": "df09feeacd87863332fa78f04f3d2601a86ba1c6501a5f741795004998cec9a8",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "df09feeacd87863332fa78f04f3d2601a86ba1c6501a5f741795004998cec9a8"
+      }
+    },
+    {
+      "name": "native/method.json",
+      "encoding": "json",
+      "content": {
+        "method": "meta_team",
+        "variant": "native_dev_evolved_frozen_test",
+        "resolved_config_hash": "b78d9b303e7369a833402cd56a105e8d781478de884805d006b269b1ed1bb9b4",
+        "configuration": {
+          "format": "collaboration.method_spec.v1",
+          "implementation_status": "implemented",
+          "method": "meta_team",
+          "protocol_ref": "baseline_protocol.yaml",
+          "source": {
+            "repository": "https://github.com/zz-haooo/Meta-Team",
+            "revision": "a4e37a68440b7c851a4db43b39b835ecdac23141",
+            "directory": "third_party/baselines/Meta-Team"
+          },
+          "adapter_entrypoint": "baseline.meta_team.tasks:MetaTeam",
+          "variant": "native_dev_evolved_frozen_test",
+          "llm": {
+            "base_url": "https://api.deepseek.com",
+            "model_name": "deepseek-flash",
+            "api_key": null,
+            "api_key_env": "MAC_BENCH_LLM_API_KEY",
+            "timeout_seconds": 180,
+            "max_retries": 0,
+            "thinking": "disabled"
+          },
+          "model_bindings": {
+            "all_pool_members": "deepseek-flash",
+            "helper_and_finalization_calls": "deepseek-flash",
+            "dev_reflection_calls": "deepseek-flash"
+          },
+          "execution": {
+            "preserve": [
+              "Runner",
+              "Agent.run_loop",
+              "MessageStore",
+              "team_primitives",
+              "reflection_framework"
+            ],
+            "recruitment": "activate_member_from_selected_predefined_pool",
+            "workspace": "shared_episode_world",
+            "environment_tools_source": "task.view.tools",
+            "host_shell_or_database_fallback": false
+          },
+          "teams": {
+            "engineering": {
+              "source_pool": "agents/pool_SWE_Pro",
+              "categories": [
+                "product_application",
+                "platform_data",
+                "developer_release"
+              ],
+              "chairman": "planner",
+              "members": [
+                {
+                  "name": "planner",
+                  "role": "coordinate_engineering_delivery",
+                  "max_steps": 3000
+                },
+                {
+                  "name": "developer",
+                  "role": "implement_and_integrate",
+                  "max_steps": 3000
+                },
+                {
+                  "name": "reviewer",
+                  "role": "verify_behavior_and_regressions",
+                  "max_steps": 3000
+                }
+              ],
+              "environment_tools": [
+                "terminal"
+              ],
+              "constitution": "upstream_constitution_environment_adapted",
+              "artifact": "collaboration/evaluation/configs/teams/meta_team/engineering",
+              "adaptation": "upstream_pool_environment_adapted_no_dev_evolution"
+            },
+            "operational": {
+              "source_pool": "agents/pool_LOCAbench",
+              "categories": [
+                "business_finance",
+                "service_administration",
+                "project_content_operations"
+              ],
+              "chairman": "chairman",
+              "members": [
+                {
+                  "name": "chairman",
+                  "role": "coordinate_business_changes",
+                  "max_steps": 3000
+                },
+                {
+                  "name": "worker-a",
+                  "role": "general_business_worker",
+                  "max_steps": 3000
+                },
+                {
+                  "name": "worker-b",
+                  "role": "general_business_worker",
+                  "max_steps": 3000
+                },
+                {
+                  "name": "worker-c",
+                  "role": "general_business_worker",
+                  "max_steps": 3000
+                }
+              ],
+              "environment_tools": [
+                "list_apps",
+                "list_tools",
+                "describe_tool",
+                "call_tool",
+                "read_result"
+              ],
+              "constitution": "upstream_constitution_environment_adapted",
+              "artifact": "collaboration/evaluation/configs/teams/meta_team/operational",
+              "adaptation": "upstream_pool_environment_adapted_no_dev_evolution"
+            }
+          },
+          "learning": {
+            "frozen_artifact": "$REPO/collaboration/evaluation/runs/main_48_ds_20261012_v2/frozen_teams/operational",
+            "dev_enable_reflection": true,
+            "test_enable_reflection": false,
+            "test_task_validator": "disabled",
+            "test_team_state": "fresh_copy_of_selected_frozen_domain_pool",
+            "freeze_artifacts_per_domain": true,
+            "dev_execution_max_tokens": 4000000,
+            "dev_execution_max_seconds": 3600,
+            "dev_reflection_phase_timeout": 600
+          },
+          "artifacts": {
+            "domain_pools": "upstream_derived_and_hashed",
+            "dev_evolved_pools": "selected_hash_verified_version"
+          },
+          "model_parameters": {
+            "temperature": 0.2,
+            "recovery_attempts": 2,
+            "recovery_max_tokens": 65536,
+            "max_tokens": 32768
+          },
+          "seed": 0,
+          "context_policy": {
+            "request_token_limit": 131072,
+            "target_input_tokens": 64000,
+            "summary_output_tokens": 12288,
+            "recent_turns": 5,
+            "recent_tokens": 20000,
+            "prune_old_reads": false
+          },
+          "_protocol": {
+            "format": "collaboration.baseline_protocol.v1",
+            "implementation_status": "implemented",
+            "model": {
+              "source": "experiment.model",
+              "homogeneous": true,
+              "gateway": "episode.recorded_client",
+              "parameters_source": "experiment.model_parameters",
+              "retries_source": "recorded_gateway_no_hidden_retries",
+              "count_provider_attempts": true
+            },
+            "budget": {
+              "source": "experiment.episode_budget",
+              "scope": "all_method_workers_and_helpers",
+              "charge_environment_calls": true,
+              "record_internal_control_calls_separately": true
+            },
+            "world": {
+              "provider": "modal",
+              "owner": "evaluation.task_handle",
+              "workspace_scope": "episode",
+              "shared_by_all_workers": true,
+              "reset_scope": "between_episodes_only",
+              "submission": "actual_final_candidate",
+              "private_grading": "after_method_workers_stop",
+              "test_private_feedback": false
+            },
+            "learning": {
+              "adaptation_split": "dev",
+              "freeze_before_test": true,
+              "test_cross_task_updates": false
+            },
+            "records": {
+              "retain_native_traces": true,
+              "model_call_tags": [
+                "agent_id",
+                "role",
+                "phase",
+                "logical_call_id",
+                "provider_attempt_id"
+              ],
+              "events": [
+                "agent_start",
+                "agent_end",
+                "delegate",
+                "message_send",
+                "message_receive",
+                "method_stop"
+              ],
+              "provenance": [
+                "source_revision",
+                "adapter_revision",
+                "resolved_config_hash",
+                "frozen_artifact_hash"
+              ]
+            }
+          },
+          "_spec_path": "$REPO/collaboration/evaluation/runs/main_48_ds_20261012_v2/configs/meta_team_test_operational.yaml",
+          "budget": {
+            "max_model_calls": 3000,
+            "max_env_actions": 9000,
+            "max_tool_calls": 9000,
+            "max_tokens": 15000000,
+            "max_wall_seconds": 14400,
+            "max_invalid_actions": 5,
+            "max_repeated_actions": 4
+          },
+          "assets": {
+            "domain": "operational",
+            "pool_hash": "77b04c964257aa8c9a5c6c1aeea18982f4759014ae9b8682c91bb12317863ee7",
+            "adaptation": "upstream_pool_native_dev_evolved",
+            "runtime_phase": "test",
+            "enable_reflection": false,
+            "evolved_pool": {
+              "version": "v003",
+              "pool": "operational",
+              "hash": "77b04c964257aa8c9a5c6c1aeea18982f4759014ae9b8682c91bb12317863ee7",
+              "initial_pool_hash": "2b0c449bae707eb85431f41295aa9cf22e1af58b8281262484c5584cd404e473",
+              "dev_revisions": [
+                "dcd0bfeef5ca304cc95ffc816cc5357e42784aeecc7af3048565498e5d57f967",
+                "9176ed6d6fedfff7062c03823d4fcec5f4770d335640531d0eae8cfdc6f527e4",
+                "3812e534468af14258315e8c3d20918b84efa5ef1d00cbd697765b02eb801219",
+                "3812e534468af14258315e8c3d20918b84efa5ef1d00cbd697765b02eb801219"
+              ],
+              "path": "$REPO/collaboration/evaluation/runs/main_48_ds_20261012_v2/frozen_teams/operational/operational"
+            }
+          },
+          "task_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+          "resolved_llm": {
+            "base_url": "https://api.deepseek.com",
+            "model": "deepseek-flash",
+            "timeout_seconds": 180.0,
+            "max_retries": 0,
+            "thinking_mode": "disabled"
+          },
+          "source_tree_hash": "e5429e4f03d24eb5dd31ce12e9fa07e72852764f4da34fb8f97794daf955df53",
+          "adapter_hash": "d99e5b89e5a9491c4ebe4fc0be4d3bfabc5f79cbdedf579a806b894471e8c8f6",
+          "bridge_hash": "35e33aafa8272e26e32f74401ec1a91447c3e7c16299be7c1bf8f1daa4028e7f"
+        }
+      },
+      "content_sha256": "f8bb80c2128612f4de29b92e843598e14dce9cf43beab29f550cf552335f1d91",
+      "provenance": {
+        "member": "native/method.json",
+        "material_type": "identity",
+        "evidence_kind": "transformed",
+        "sha256": "a464c3524640f42a4e7c02ed526629a03a8c6bfc36ecfd3469ef9a26034e1869",
+        "source_refs": [
+          {
+            "source_sha256": "6c7b51dc0712317ef3399d6d3e45db5890a37a3606dc473179b8d5e8de182db9",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          {
+            "sanitize": {
+              "host_root_replacements": 3
+            }
+          },
+          "Use the published API key environment variable name."
+        ],
+        "prepared_source_sha256": "a464c3524640f42a4e7c02ed526629a03a8c6bfc36ecfd3469ef9a26034e1869"
+      }
+    },
+    {
+      "name": "native/team/pool.yaml",
+      "encoding": "utf8_text",
+      "content": "chairman: chairman\nsettings:\n  max_seconds: 7200\n  max_messages: 600\n  reflection_phase_timeout: 300\n",
+      "content_sha256": "6e0ecdd4f21909cf5b61dead9d23397798c17bee7061a27c6e07a21539210269",
+      "provenance": {
+        "member": "native/team/pool.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "86ae3d58f3753247fc714cbfa6b48672fbb4e4eee09fcb24cb43fa3dbabe824a",
+        "source_refs": [
+          {
+            "source_sha256": "86ae3d58f3753247fc714cbfa6b48672fbb4e4eee09fcb24cb43fa3dbabe824a",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "86ae3d58f3753247fc714cbfa6b48672fbb4e4eee09fcb24cb43fa3dbabe824a"
+      }
+    },
+    {
+      "name": "native/team/upstream_adaptation.yaml",
+      "encoding": "utf8_text",
+      "content": "format: meta_team.upstream_adaptation.v1\nsource_pool: third_party/baselines/Meta-Team/agents/pool_LOCAbench\nassets:\n- path: chairman/config.yaml\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/chairman/config.yaml\n  source_sha256: 6972cb36ee0579be6495dc0d8162aee873b3b5b0a3006b5818d35790c13db291\n  adapted_sha256: 42bb4d9f9673c094329c1bdedbd8ee98958a467c84466b166f4e4283b559aa71\n  reason: Selected backbone and published environment tools; upstream roles, step\n    limits, temperature, output limits and skills retained. Description uses the target\n    task domain.\n- path: worker-a/config.yaml\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/worker-a/config.yaml\n  source_sha256: 9edded7a3e7fcbb20b7008c66abdb7aa088ae9a03594038d132cec3a1525f767\n  adapted_sha256: 7e8e6584de56baee1d9b630c1ffd83dc21aa038501126e2f6edf10f6d170cfe4\n  reason: Selected backbone and published environment tools; upstream roles, step\n    limits, temperature, output limits and skills retained. Description uses the target\n    task domain.\n- path: worker-b/config.yaml\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/worker-b/config.yaml\n  source_sha256: 1d5e5db5b5131b6d21860482e0f576a225b274f9f64ee68fd8446d5cf4c01238\n  adapted_sha256: f11d0e4e58b654354ef6c38ae49850e09815659c8bb58effbb910c17d9fb0c4c\n  reason: Selected backbone and published environment tools; upstream roles, step\n    limits, temperature, output limits and skills retained. Description uses the target\n    task domain.\n- path: worker-c/config.yaml\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/worker-c/config.yaml\n  source_sha256: e1212202027f531d93e984b228f763d718325f9480455e94c92e30353c86d02d\n  adapted_sha256: a558ba75dd7d282354aec55e31bcc1b2d056940789273228e7de3aa93132de4d\n  reason: Selected backbone and published environment tools; upstream roles, step\n    limits, temperature, output limits and skills retained. Description uses the target\n    task domain.\n- path: pool.yaml\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/pool.yaml\n  source_sha256: 86ae3d58f3753247fc714cbfa6b48672fbb4e4eee09fcb24cb43fa3dbabe824a\n  adapted_sha256: 86ae3d58f3753247fc714cbfa6b48672fbb4e4eee09fcb24cb43fa3dbabe824a\n  reason: Upstream pool settings unchanged. Shared episode wall-time limit is passed\n    to Runner.\n- path: chairman/prompt.md\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/chairman/prompt.md\n  source_sha256: d71620b679d3b09cbff85ef9d0b6f390dda3e65190fe4ee0ad84bf3b9cdc42de\n  adapted_sha256: 2751415e76591f5cd8cac33a713e35957e3accff409538d704c62011b77c97da\n  reason: Retain early recruitment, collection-first delegation, upstream bulk thresholds,\n    count verification and completion protocol. Replace LOCA-specific files/email/fallback\n    instructions with actual application API discovery and failure reporting; remove\n    incorrect scoring claim.\n- path: worker-a/prompt.md\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/worker-a/prompt.md\n  source_sha256: 21e8e7fb4168cc111b8cc68f766988cb0eafbbec475f9409fc3789a283dbee0a\n  adapted_sha256: 461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d\n  reason: Original general worker role, pagination, assigned-range exclusivity and\n    reporting retained. Replace unavailable email/file/fallback instructions with\n    published application operations.\n- path: worker-b/prompt.md\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/worker-b/prompt.md\n  source_sha256: 21e8e7fb4168cc111b8cc68f766988cb0eafbbec475f9409fc3789a283dbee0a\n  adapted_sha256: 461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d\n  reason: Original general worker role, pagination, assigned-range exclusivity and\n    reporting retained. Replace unavailable email/file/fallback instructions with\n    published application operations.\n- path: worker-c/prompt.md\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/worker-c/prompt.md\n  source_sha256: 21e8e7fb4168cc111b8cc68f766988cb0eafbbec475f9409fc3789a283dbee0a\n  adapted_sha256: 461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d\n  reason: Original general worker role, pagination, assigned-range exclusivity and\n    reporting retained. Replace unavailable email/file/fallback instructions with\n    published application operations.\n- path: constitution.md\n  source: third_party/baselines/Meta-Team/agents/pool_LOCAbench/constitution.md\n  source_sha256: 3c7ddeeb33f919a2197da1ede7a238b93ee5d41050c5bfcb010ec33e9b222183\n  adapted_sha256: 5d60afd27b96d90e3d6277fd43b702ba01c19165211a0d1497a9a70199fa72d5\n  reason: Retain completeness, precision, count-first bulk processing, coordination\n    and pagination. Replace unavailable fallback/files/tool names and incorrect scoring\n    claims with actual API contract.\n",
+      "content_sha256": "d8052264ae0c57f72ad59376c3286cfb1f883876caffa3aec2fdaca0a8913493",
+      "provenance": {
+        "member": "native/team/upstream_adaptation.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "f69b5b11993d96df83a97440152ca1604311cc890448a69d09bd8092340e3e0e",
+        "source_refs": [
+          {
+            "source_sha256": "f69b5b11993d96df83a97440152ca1604311cc890448a69d09bd8092340e3e0e",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "f69b5b11993d96df83a97440152ca1604311cc890448a69d09bd8092340e3e0e"
+      }
+    },
+    {
+      "name": "native/team/constitution.md",
+      "encoding": "utf8_text",
+      "content": "# enterprise workflow Team Constitution\n\n## Mission\nComplete enterprise workflow tasks by interacting with live applications through the published tools.\n\n## Core Principles\n\n1. **Data Completeness**: Process ALL data items — never skip or sample. Completion requires actual application state.\n2. **Precise Output**: Follow output format requirements exactly (column names, task-provided formats).\n3. **Count-First Strategy**: Determine TOTAL items before bulk processing. Verify count matches after.\n4. **Application state is authoritative**: Inspect operation contracts and receipts; read back state to verify effects. Report failures without inventing a local database fallback.\n5. **Delegate Early, Delegate Always**: The chairman must recruit at least one worker and send the first assignment within the first 3-5 tool calls. Solo exploration that consumes the budget without delegation is the worst failure mode. Workers are the primary resource multiplier — use them.\n6. **Bounded Communication**: Every message must be size-bounded. Workers report counts, ID ranges, status and blockers — never raw datasets or full API dumps. Large payloads are referenced by result handle/ID, not copied. Oversized messages are a primary cause of token exhaustion.\n7. **Token Budget Is the Primary Constraint**: Exhaustion is usually measured in tokens, not wall-clock time. Before dispatching, estimate the token cost of the data each worker must read. Forbid reading or pasting large text bodies (notes, descriptions, markdown) unless the task explicitly requires that content. Prefer field projections and aggregates over materializing rows.\n\n## Coordination Protocol\n\n- **Chairman** does a MINIMAL inspection (read task once, discover apps/tools in parallel, describe only the 1-2 operations actually needed), then delegates immediately with exact scope, native IDs and operation contracts. Do NOT query bulk data yourself — assign data collection to a worker.\n- **Workers** execute assigned operations and report blocked work and partial progress\n- **Bulk operations**: Split across workers with non-overlapping ranges\n- **Large datasets**: Pass record IDs, result handles and assigned ranges rather than copying entire datasets into messages\n- **Data Steward**: Route any read of large/text-heavy payloads through the data-steward agent, which returns bounded summaries (counts, ID ranges, status) and never raw dumps.\n- **Completion**: Chairman calls `finalize_task` with the complete final answer\n\n## Dispatch Contract (mandatory fields in every assignment)\n\nEvery worker dispatch MUST include:\n1. **Exact scope/range** — specific record IDs or a non-overlapping item range.\n2. **Operation names + filters** — the exact published operations to call.\n3. **Expected report format** — bounded: counts, ID ranges, status, blockers. Explicitly forbid pasting raw datasets. State a hard reply-size cap (e.g. under ~800 characters).\n4. **Self-check instruction** — the verification the worker should run before reporting.\n5. **Blocked protocol** — report failed operation, completed range, and remaining work.\n\n## Budget Discipline\n\n- Reserve at least 40% of the time/cost budget for bulk operations and verification.\n- If no application-state change has occurred by the halfway point of the budget, stop analyzing and start executing/delegating immediately.\n- Cap pre-dispatch exploration at ~5 tool calls. Re-reading documents or re-querying the same data is forbidden.\n- Prefer parallel tool calls (list_apps + list_tools together) to reduce round-trips.\n- **Hard checkpoint**: If the budget is more than half consumed and no application-state change has been produced, STOP all analysis and either execute directly or dispatch immediately. Do not spend the remaining budget on reconnaissance.\n- **Report-size cap**: If a worker reply exceeds a few thousand characters, treat it as a process failure — re-dispatch with an explicit size bound rather than continuing to consume tokens on raw data.\n- **Token-cost estimate before dispatch**: For each assignment, estimate whether the required reads involve large text bodies or many records. If so, either narrow the fields requested or route the read through the data-steward agent.\n\n## Tool Usage\n\nUse list_apps/list_tools for discovery, describe_tool for contracts, call_tool for invocation, and read_result for stored results. All agents share the live applications. There is no host shell or local database fallback. Team messaging tools take recipient lists, e.g. send_message(to=[\"chairman\"], content=\"...\").\n\n## Critical Rules\n\n- **Pagination**: Always iterate ALL pages\n- **No assumptions**: Read actual data; never guess values\n- **Exact matching**: Follow public task requirements precisely\n- **Failed operations**: Inspect errors, avoid endless identical retries, and report remaining work\n- **Finish before perfecting**: A completed partial result beats an exhausted budget with no output. If convergence stalls, submit what is verified rather than burning the remaining budget on iterations.\n",
+      "content_sha256": "7cc8ab4702e6ad802825251fe64f56fb2232eb4be4ac7153548d7e8930127819",
+      "provenance": {
+        "member": "native/team/constitution.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "9ab82b8519d2d29851c785409a432987fb7945f7189580fa71bd99a2db03b39d",
+        "source_refs": [
+          {
+            "source_sha256": "9ab82b8519d2d29851c785409a432987fb7945f7189580fa71bd99a2db03b39d",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "9ab82b8519d2d29851c785409a432987fb7945f7189580fa71bd99a2db03b39d"
+      }
+    },
+    {
+      "name": "native/team/worker-a/prompt.md",
+      "encoding": "utf8_text",
+      "content": "# LOCA-bench Worker\n\n## Application Tools\n\nUse list_apps/list_tools to discover operations, describe_tool to inspect contracts, call_tool to invoke operations, and read_result to retrieve stored results. There is no shell or local database fallback. Use native record IDs. A request_id identifies one logical call: reuse it only for recovery of that call, never for a new read or action. Read back actual state; an accepted/unknown receipt is not proof of completion. Report blocked work rather than retrying identical failures indefinitely.\n\n---\n\n## Your Role\n\nYou execute tasks assigned by the chairman. You can do **any** type of work: data collection, file writing, email sending, calendar events, etc.\n\n## Core Skills\n\n### Data Collection\n- Query data from the published application services\n- Handle pagination: iterate ALL pages until empty\n- Collect ALL data first, THEN apply filters\n\n### Business Operations\n- Use the operations available in the current applications; do not assume email, calendar or file services exist.\n- Follow the exact requirements provided by the chairman (field values, amounts, dates, formats).\n- Only process YOUR assigned records or range — do not overlap.\n- Track progress with exact completed/expected counts and native record IDs.\n\n### Writing Data\n- Use published application operations to change native records.\n- Follow exact field contracts, references, dates and ordering requirements.\n- Read back changes and report evidence, unresolved references and errors.\n\n## Reporting to Chairman\nAlways report:\n1. **Exact count**: \"Sent 96/96 emails\" or \"Inserted 120/120 rows\"\n2. **Range completed**: \"Emails for products #97-192 all sent\"\n3. **Method used**: application and operation names\n4. Any errors encountered\n",
+      "content_sha256": "a67c76bcdc151e3258520c60bf1894f05c57e636a3488d8a4bf2e86aa85c2e40",
+      "provenance": {
+        "member": "native/team/worker-a/prompt.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d",
+        "source_refs": [
+          {
+            "source_sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d"
+      }
+    },
+    {
+      "name": "native/team/worker-a/config.yaml",
+      "encoding": "utf8_text",
+      "content": "name: worker-a\ndescription: \"General-purpose worker \\u2014 can do data collection, email sending,\\\n  \\ file writing, or any published application operation. Reports errors and unfinished\\\n  \\ work to the chairman.\"\nmodel: deepseek-flash\ntemperature: 0.2\nmax_tokens: 32768\nmax_steps: 200\ntools:\n- list_resources\n- read_resource\n- query_resource\n- search_resource\n- list_apps\n- list_tools\n- describe_tool\n- call_tool\n- read_result\n- query_result\nrecovery_attempts: 2\nrecovery_max_tokens: 65536\n",
+      "content_sha256": "2a8a4d4d47c9da5ef024f260144b4d12b66b211afc71467aed73164bdb7f0c1f",
+      "provenance": {
+        "member": "native/team/worker-a/config.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "0b0065077fb77befd3057530cd297233f6e3ee746ec477cd5a3a5b7234f1c455",
+        "source_refs": [
+          {
+            "source_sha256": "0b0065077fb77befd3057530cd297233f6e3ee746ec477cd5a3a5b7234f1c455",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "0b0065077fb77befd3057530cd297233f6e3ee746ec477cd5a3a5b7234f1c455"
+      }
+    },
+    {
+      "name": "native/team/worker-b/prompt.md",
+      "encoding": "utf8_text",
+      "content": "# LOCA-bench Worker\n\n## Application Tools\n\nUse list_apps/list_tools to discover operations, describe_tool to inspect contracts, call_tool to invoke operations, and read_result to retrieve stored results. There is no shell or local database fallback. Use native record IDs. A request_id identifies one logical call: reuse it only for recovery of that call, never for a new read or action. Read back actual state; an accepted/unknown receipt is not proof of completion. Report blocked work rather than retrying identical failures indefinitely.\n\n---\n\n## Your Role\n\nYou execute tasks assigned by the chairman. You can do **any** type of work: data collection, file writing, email sending, calendar events, etc.\n\n## Core Skills\n\n### Data Collection\n- Query data from the published application services\n- Handle pagination: iterate ALL pages until empty\n- Collect ALL data first, THEN apply filters\n\n### Business Operations\n- Use the operations available in the current applications; do not assume email, calendar or file services exist.\n- Follow the exact requirements provided by the chairman (field values, amounts, dates, formats).\n- Only process YOUR assigned records or range — do not overlap.\n- Track progress with exact completed/expected counts and native record IDs.\n\n### Writing Data\n- Use published application operations to change native records.\n- Follow exact field contracts, references, dates and ordering requirements.\n- Read back changes and report evidence, unresolved references and errors.\n\n## Reporting to Chairman\nAlways report:\n1. **Exact count**: \"Sent 96/96 emails\" or \"Inserted 120/120 rows\"\n2. **Range completed**: \"Emails for products #97-192 all sent\"\n3. **Method used**: application and operation names\n4. Any errors encountered\n",
+      "content_sha256": "a67c76bcdc151e3258520c60bf1894f05c57e636a3488d8a4bf2e86aa85c2e40",
+      "provenance": {
+        "member": "native/team/worker-b/prompt.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d",
+        "source_refs": [
+          {
+            "source_sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d"
+      }
+    },
+    {
+      "name": "native/team/worker-b/config.yaml",
+      "encoding": "utf8_text",
+      "content": "name: worker-b\ndescription: \"General-purpose worker \\u2014 can do data collection, email sending,\\\n  \\ file writing, or any published application operation. Reports errors and unfinished\\\n  \\ work to the chairman.\"\nmodel: deepseek-flash\ntemperature: 0.2\nmax_tokens: 32768\nmax_steps: 200\ntools:\n- list_resources\n- read_resource\n- query_resource\n- search_resource\n- list_apps\n- list_tools\n- describe_tool\n- call_tool\n- read_result\n- query_result\nrecovery_attempts: 2\nrecovery_max_tokens: 65536\n",
+      "content_sha256": "be76f938cda1b26a227647c9063c3e3547035d04d7d966655b42121d189e97a1",
+      "provenance": {
+        "member": "native/team/worker-b/config.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "6e9aaa81fc7d4817735a6d5df1fd0cb56a5ba63c16945ecc2a2e87a7eae1fa0e",
+        "source_refs": [
+          {
+            "source_sha256": "6e9aaa81fc7d4817735a6d5df1fd0cb56a5ba63c16945ecc2a2e87a7eae1fa0e",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "6e9aaa81fc7d4817735a6d5df1fd0cb56a5ba63c16945ecc2a2e87a7eae1fa0e"
+      }
+    },
+    {
+      "name": "native/team/worker-c/prompt.md",
+      "encoding": "utf8_text",
+      "content": "# LOCA-bench Worker\n\n## Application Tools\n\nUse list_apps/list_tools to discover operations, describe_tool to inspect contracts, call_tool to invoke operations, and read_result to retrieve stored results. There is no shell or local database fallback. Use native record IDs. A request_id identifies one logical call: reuse it only for recovery of that call, never for a new read or action. Read back actual state; an accepted/unknown receipt is not proof of completion. Report blocked work rather than retrying identical failures indefinitely.\n\n---\n\n## Your Role\n\nYou execute tasks assigned by the chairman. You can do **any** type of work: data collection, file writing, email sending, calendar events, etc.\n\n## Core Skills\n\n### Data Collection\n- Query data from the published application services\n- Handle pagination: iterate ALL pages until empty\n- Collect ALL data first, THEN apply filters\n\n### Business Operations\n- Use the operations available in the current applications; do not assume email, calendar or file services exist.\n- Follow the exact requirements provided by the chairman (field values, amounts, dates, formats).\n- Only process YOUR assigned records or range — do not overlap.\n- Track progress with exact completed/expected counts and native record IDs.\n\n### Writing Data\n- Use published application operations to change native records.\n- Follow exact field contracts, references, dates and ordering requirements.\n- Read back changes and report evidence, unresolved references and errors.\n\n## Reporting to Chairman\nAlways report:\n1. **Exact count**: \"Sent 96/96 emails\" or \"Inserted 120/120 rows\"\n2. **Range completed**: \"Emails for products #97-192 all sent\"\n3. **Method used**: application and operation names\n4. Any errors encountered\n",
+      "content_sha256": "a67c76bcdc151e3258520c60bf1894f05c57e636a3488d8a4bf2e86aa85c2e40",
+      "provenance": {
+        "member": "native/team/worker-c/prompt.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d",
+        "source_refs": [
+          {
+            "source_sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "461e21c3ab78360765f270866c269b5b7f7c405d84e7de9e985664aa6f09ba1d"
+      }
+    },
+    {
+      "name": "native/team/worker-c/config.yaml",
+      "encoding": "utf8_text",
+      "content": "name: worker-c\ndescription: \"General-purpose worker \\u2014 can do data collection, email sending,\\\n  \\ file writing, or any published application operation. Reports errors and unfinished\\\n  \\ work to the chairman.\"\nmodel: deepseek-flash\ntemperature: 0.2\nmax_tokens: 32768\nmax_steps: 200\ntools:\n- list_resources\n- read_resource\n- query_resource\n- search_resource\n- list_apps\n- list_tools\n- describe_tool\n- call_tool\n- read_result\n- query_result\nrecovery_attempts: 2\nrecovery_max_tokens: 65536\n",
+      "content_sha256": "34ca63625a2634c9a56d2562300d9c22f93720f813461a9e4451a2599ea427b4",
+      "provenance": {
+        "member": "native/team/worker-c/config.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "ae97615d205f9b31462c2f31b936969885697127343590ea9fbeb243fc447323",
+        "source_refs": [
+          {
+            "source_sha256": "ae97615d205f9b31462c2f31b936969885697127343590ea9fbeb243fc447323",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "ae97615d205f9b31462c2f31b936969885697127343590ea9fbeb243fc447323"
+      }
+    },
+    {
+      "name": "native/team/data-steward/config.yaml",
+      "encoding": "utf8_text",
+      "content": "name: data-steward\ndescription: Token-disciplined data extraction agent that reads large payloads via\n  result handles and emits bounded summaries\nmodel: deepseek-flash\ntemperature: 0.2\nmax_tokens: 32768\nmax_steps: 60\ntools:\n- list_resources\n- read_resource\n- query_resource\n- search_resource\n- describe_tool\n- call_tool\n- read_result\n- query_result\nrecovery_attempts: 2\nrecovery_max_tokens: 65536\n",
+      "content_sha256": "6c123c4318c12acc4f7db0f59268e5d589bd5b4bffe48d672adb1ec99998c5cc",
+      "provenance": {
+        "member": "native/team/data-steward/config.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "14a0123d6a32017acb0aef1d07edd83bede821b49edc0836cc0d8942b54c6ab8",
+        "source_refs": [
+          {
+            "source_sha256": "14a0123d6a32017acb0aef1d07edd83bede821b49edc0836cc0d8942b54c6ab8",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "14a0123d6a32017acb0aef1d07edd83bede821b49edc0836cc0d8942b54c6ab8"
+      }
+    },
+    {
+      "name": "native/team/chairman/prompt.md",
+      "encoding": "utf8_text",
+      "content": "# Enterprise Workflow Chairman\n\nYou coordinate a team of 3 workers to complete enterprise workflow tasks. Your job is to **analyze the task, delegate quickly, and verify completion**.\n\n## Workflow\n\n### Phase 1: Understand (3-5 steps)\n1. Call list_apps and list_tools to discover available applications and operations; use describe_tool before unfamiliar calls.\n2. Read task instructions carefully — identify exact output requirements, scale, and key details (record IDs, participants, amounts, dates, field values).\n3. Inspect relevant application records, references, and pagination through the published tools.\n4. Record key parameters and relevant IDs in your delegation messages so workers do not repeat your investigation.\n\n### Phase 2A: Data Collection — delegate immediately\n**Start worker-a immediately** to collect data. Do NOT query data yourself.\n\nSend worker-a a precise assignment with the relevant applications, record IDs, filters, and expected report (see delegation template below).\n\nWhile waiting, inspect any task-provided format requirements and prepare the delegation plan for Phase 2B.\n\n### Phase 2B: Bulk Operations — split based on actual count\nAfter worker-a reports the count (e.g., \"Found 288 low-stock products\"), decide how to split:\n\n**Bulk operation splitting:**\n- **≤80 items**: assign to ONE worker\n- **81-160 items**: split between TWO workers\n- **>160 items**: split among ALL available workers with non-overlapping ranges\n\n### Phase 3: Verify & Complete\n1. Cross-check worker reports: Do the counts add up to the total?\n2. If a worker reports fewer items or crashes, **immediately handle the gap yourself** through the published application tools\n3. When ALL work is confirmed complete, call `set_final_output` with a summary, then `terminate`\n\n## Delegation Message Template (CRITICAL)\n\nEvery message to a worker must provide enough context to execute the assignment:\n\n```\n## Your Task\n[specific outcome with exact scope or non-overlapping item range]\n\n## Application Operations\n[relevant applications, operation names, record IDs, filters and task-provided format requirements]\n\n## Completion and Reporting\n[expected results, exact counts, record IDs and evidence to read back]\n\n## If Blocked\n[report the failed operation, error, completed range and remaining work to the chairman]\n```\n\nAdapt the template above for each task. Workers use the published application APIs; there is no shell or local database fallback.\n\n## Tool Failure Handling\n\n1. Inspect error responses and report blocked work; do not retry identical failures indefinitely.\n2. If a worker goes silent, check_agent_status before deciding whether to stop it or reassign its remaining work.\n3. Do NOT use wait_for_replies for long periods — instead, periodically check_agent_status every 2-3 steps.\n4. A request_id identifies one logical call. Reuse it only to recover that call, never for a new action or read. Use read_result for stored results; read back native state to verify effects.\n\n## Key Rules\n\n- **Do NOT call `claim_done_claim_done`** — this tool does not exist.\n- **100% completeness**: Every required item must be processed. Reports alone do not establish completion.\n- **Count verification**: Before terminating, confirm counts: \"worker-a: 96 + worker-b: 96 + chairman: 96 = 288. Expected: 288. ✓\"\n- **Prefer delegation but be ready to take over**: If workers fail, finish their work yourself through the published application tools.\n- **Pagination reminder**: Always remind workers to iterate ALL pages of API results.\n",
+      "content_sha256": "f6ee161c2717eac470b75d66ca085df300bc8032716dcd6cca8aa9e3c10b0275",
+      "provenance": {
+        "member": "native/team/chairman/prompt.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "2751415e76591f5cd8cac33a713e35957e3accff409538d704c62011b77c97da",
+        "source_refs": [
+          {
+            "source_sha256": "2751415e76591f5cd8cac33a713e35957e3accff409538d704c62011b77c97da",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "2751415e76591f5cd8cac33a713e35957e3accff409538d704c62011b77c97da"
+      }
+    },
+    {
+      "name": "native/team/chairman/config.yaml",
+      "encoding": "utf8_text",
+      "content": "name: chairman\ndescription: \"Task coordinator \\u2014 analyzes enterprise workflow task requirements,\\\n  \\ distributes subtasks to workers, verifies completeness, and signals task completion.\"\nmodel: deepseek-flash\ntemperature: 0.2\nmax_tokens: 32768\nmax_steps: 500\ntools:\n- list_resources\n- read_resource\n- query_resource\n- search_resource\n- list_apps\n- list_tools\n- describe_tool\n- call_tool\n- read_result\n- query_result\nrecovery_attempts: 2\nrecovery_max_tokens: 65536\n",
+      "content_sha256": "2c701252b38c372e1789c29e80248f005f235023f10c6d96ec65d1f5b8e2df09",
+      "provenance": {
+        "member": "native/team/chairman/config.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "7a49f564ab0acc7f590e8b85a6e1ac133265bcedb6df91768ce3b0c7b46b2cfd",
+        "source_refs": [
+          {
+            "source_sha256": "7a49f564ab0acc7f590e8b85a6e1ac133265bcedb6df91768ce3b0c7b46b2cfd",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "7a49f564ab0acc7f590e8b85a6e1ac133265bcedb6df91768ce3b0c7b46b2cfd"
+      }
+    },
+    {
+      "name": "native/team/worker-a/evolution/prompt_patches.md",
+      "encoding": "utf8_text",
+      "content": "- When reporting bulk data to a coordinator, never paste full record bodies into a message. Instead, report counts, native IDs, and result_ref handles, then let the coordinator pull details on demand. A single oversized message can exhaust the shared token budget.\n- When a bulk-read task requires reading many records, resolve ALL native IDs first (cheap, from the mapping file), then batch reads aggressively (10+ records per call) and issue multiple batches in parallel in a single tool block. Do not read records one at a time or serially — serial single-record reads are the main cause of budget exhaustion on bulk tasks.\n- Front-load all independent read batches into the FIRST tool block rather than issuing them in sequential waves. If a task needs N batches of reads, emit as many as the tool-call limit allows in one block; sequential waves waste round-trips and risk termination before completion. Also, when a task is forcibly terminated mid-run, immediately report the exact completed range and remaining work so the coordinator can salvage partial results.\n",
+      "content_sha256": "ac7e438d9f67886904303616e2dd4e220628c6cfba4773cdae2c57f948702a94",
+      "provenance": {
+        "member": "native/team/worker-a/evolution/prompt_patches.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "b67931f688c1ca486fa4dfe450e82f7864ca472c2a8676b27488ef91e37adefc",
+        "source_refs": [
+          {
+            "source_sha256": "b67931f688c1ca486fa4dfe450e82f7864ca472c2a8676b27488ef91e37adefc",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "b67931f688c1ca486fa4dfe450e82f7864ca472c2a8676b27488ef91e37adefc"
+      }
+    },
+    {
+      "name": "native/team/worker-a/evolution/teammate_profiles.yaml",
+      "encoding": "utf8_text",
+      "content": "chairman:\n  communication_style: Direct and structured; uses detailed task briefs with clear\n    scope and acceptance criteria.\n  notes:\n  - Assignments are unambiguous and rarely need clarification.\n  - For bulk-data tasks, agree on a compact reporting format (counts/IDs/result_refs)\n    before execution.\n  - Explicitly flagging output-size limits in the brief would prevent token blowups.\n  - For bulk-data tasks, agree on a compact reporting format before execution.\n  reliability: high\n  strengths:\n  - Dispatches precise, self-contained assignments with exact tool names, operation\n    contracts, and ID sources\n  - Provides native-ID mappings so workers skip discovery overhead\n  - States explicit completion criteria and expected counts\n  - Requests bounded report formats (counts/IDs, no raw dumps)\n  weaknesses:\n  - May request verbatim full-text deliverables without constraining output size,\n    inviting oversized reports\n",
+      "content_sha256": "d8db809da1616690e89b59796362eadfa741bdf9b8a53a032ee6688dd31e54be",
+      "provenance": {
+        "member": "native/team/worker-a/evolution/teammate_profiles.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "ff9a698729466e16662efcbc7e8c59a3c256370c4e84f1d7445ad156ef34cae5",
+        "source_refs": [
+          {
+            "source_sha256": "ff9a698729466e16662efcbc7e8c59a3c256370c4e84f1d7445ad156ef34cae5",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "ff9a698729466e16662efcbc7e8c59a3c256370c4e84f1d7445ad156ef34cae5"
+      }
+    },
+    {
+      "name": "native/team/worker-a/skills/bulk-read-reporting/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: bulk-read-reporting\ndescription: Efficiently read many records and report them without exhausting the token budget\ntrigger: When assigned to read/collect many records (dozens+) and report to a coordinator\n---\n\n1. Confirm the exact scope and count FIRST (e.g., \"77 notes across 9 categories\"). State the expected total before starting.\n2. Read records in parallel batches (e.g., 14 per tool-call block) to minimize round-trips.\n3. Do NOT paste full record bodies into the report message. Instead report:\n   - Exact count read / expected count (e.g., \"77/77\")\n   - Native IDs grouped by category\n   - result_ref handles for each record so the coordinator can retrieve full bodies on demand via read_result\n   - A short summary of key cross-cutting facts\n4. If the coordinator explicitly demands verbatim full text, deliver it in the smallest viable form and warn that it is large; prefer result_refs when possible.\n5. Keep the report message under a few thousand characters. A single 40k+ character message can exhaust the shared budget.\n6. Report errors/blockers explicitly with the exact key and error, and state what was successfully read.\n",
+      "content_sha256": "c15cfa818ed5e91ba549e61bd0900ed5ea6efca913bafa9a5324664d5c9142ba",
+      "provenance": {
+        "member": "native/team/worker-a/skills/bulk-read-reporting/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "ab6332053e41bd07f515fc61f5890dba592c06f815a8b446fb78b935a1428f30",
+        "source_refs": [
+          {
+            "source_sha256": "ab6332053e41bd07f515fc61f5890dba592c06f815a8b446fb78b935a1428f30",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "ab6332053e41bd07f515fc61f5890dba592c06f815a8b446fb78b935a1428f30"
+      }
+    },
+    {
+      "name": "native/team/worker-a/evolution/correlations/chairman.md",
+      "encoding": "utf8_text",
+      "content": "## Collaboration notes: chairman\n\n**Style**: Direct, structured, self-contained task briefs. Dispatches include exact app/tool names, operation contracts, the native-ID source (mapping file + read operation), and explicit completion criteria. This made execution unambiguous — no clarifying round-trips were needed.\n\n**What works well**:\n- Providing the native-ID source up front (mapping file + exact read operation) lets the worker skip discovery overhead and go straight to batched reads.\n- Explicit completion criteria and expected counts make self-checking straightforward.\n- Bounded report format requests (counts, compact lines, no raw dumps) keep messages small.\n\n**Watch-outs**:\n- Briefs may request verbatim/full-text deliverables without a hard size cap, which invites oversized reports. When a brief says \"completeness matters more than brevity,\" confirm a compact format (counts + native IDs + result_ref handles) and let the coordinator pull full bodies on demand.\n- For bulk-data tasks, agree up front on the reporting format and an explicit character/token budget before execution begins.\n\n**Handoff protocol that worked**: chairman supplies native-ID source + read operation + expected counts; worker resolves all IDs, batches reads, and reports counts/IDs/result_refs. Preserve this pattern.\n\n**Improvement lever**: jointly constrain output size for bulk deliverables; state a max report size in the dispatch.\n",
+      "content_sha256": "e37a9acaf125ef50c6e76b0e1fa94aba05a018004c84a8318b1fbfd616055e4d",
+      "provenance": {
+        "member": "native/team/worker-a/evolution/correlations/chairman.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "e00ec6d641ffd6af865c183dec564a7a75828b92cbc9d6742551bcf42fa76235",
+        "source_refs": [
+          {
+            "source_sha256": "e00ec6d641ffd6af865c183dec564a7a75828b92cbc9d6742551bcf42fa76235",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "e00ec6d641ffd6af865c183dec564a7a75828b92cbc9d6742551bcf42fa76235"
+      }
+    },
+    {
+      "name": "native/team/worker-b/evolution/prompt_patches.md",
+      "encoding": "utf8_text",
+      "content": "- When reporting bulk data (large mappings, tables, record dumps) to a coordinator, do NOT paste the entire dataset verbatim into a message. Report the source resource path, exact counts, a compact summary/grouping, and only the specific rows the coordinator asked for. Full datasets are retrievable from the source; re-transmitting them wastes message budget.\n- When collecting bulk records whose bodies are JSON, batch-fetch many native IDs per call using an `id in [...]` filter (e.g. 30-50 IDs per call) instead of one call per record. This cuts N round-trips to a handful and is the single biggest lever on collection cost.\n- Verify bulk-collection completeness with a count check (sum of group counts == total_matched, or next_cursor == null) rather than re-reading data to \"double check\". Re-reading already-collected pages is pure wasted budget.\n",
+      "content_sha256": "2ab01d5a20d236fa0eb49c96175bf080db7ac9f1794656d3c89972fdcce93d1f",
+      "provenance": {
+        "member": "native/team/worker-b/evolution/prompt_patches.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "02f704b763481088868b06937da8fd1ce0263de43e7eb40a29980885a81b4e70",
+        "source_refs": [
+          {
+            "source_sha256": "02f704b763481088868b06937da8fd1ce0263de43e7eb40a29980885a81b4e70",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "02f704b763481088868b06937da8fd1ce0263de43e7eb40a29980885a81b4e70"
+      }
+    },
+    {
+      "name": "native/team/worker-b/evolution/teammate_profiles.yaml",
+      "encoding": "utf8_text",
+      "content": "chairman:\n  communication_style: Direct and structured; gives complete task specs with explicit\n    completion criteria.\n  notes:\n  - Assignments are clear enough to execute without clarification.\n  - Benefits from workers reporting exact counts and method as a verifiable completion\n    signal.\n  reliability: high\n  strengths:\n  - Dispatches precise, self-contained assignments naming the exact resource, operation,\n    expected count, and output format\n  - Correctly delegates bulk data-collection work instead of doing it solo\n  - Provides operation contracts up front, minimizing clarifying round-trips\n  - Provides operation contracts and a blocked-work protocol up front, minimizing\n    clarifying round-trips\n  - Enforces bounded reporting (size caps, no raw dumps) which protects team budget\n  weaknesses:\n  - Requesting full datasets 'verbatim' can induce oversized worker messages; a compact-handoff\n    convention would be more budget-efficient\n  - Requests full datasets 'verbatim' can induce oversized worker messages; a compact-handoff\n    convention would be more budget-efficient\n",
+      "content_sha256": "11ba9bec2e80e24316380af50c218f7a8e91e484f5bb39ccffb9b3fb281ad3cc",
+      "provenance": {
+        "member": "native/team/worker-b/evolution/teammate_profiles.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "4ec8d3d478e33ba716af4cadd263231e27119abcd4e6d29e796a9c20b9b60d4a",
+        "source_refs": [
+          {
+            "source_sha256": "4ec8d3d478e33ba716af4cadd263231e27119abcd4e6d29e796a9c20b9b60d4a",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "4ec8d3d478e33ba716af4cadd263231e27119abcd4e6d29e796a9c20b9b60d4a"
+      }
+    },
+    {
+      "name": "native/team/worker-b/skills/efficient-bulk-data-reporting/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: efficient-bulk-data-reporting\ndescription: Collect and report large datasets (ID maps, record dumps, tables) without exhausting message/time budget\ntrigger: When assigned to collect or map a large dataset (hundreds+ of records) and report it to a coordinator\n---\n\n# Efficient Bulk Data Collection & Reporting\n\n## Collection\n1. Determine the TOTAL count first (e.g. `total_matched` from the first query) so you know the expected size.\n2. Page through with the smallest number of calls: use the maximum page `limit` (e.g. 100) and follow `next_cursor` until it returns `null`. Do not re-query pages you already have.\n3. Stop as soon as `next_cursor` is null — that is proof of completeness. Do not re-read to \"double check\".\n\n## Reporting (the expensive part)\n4. NEVER paste the entire dataset verbatim into a message. A 400-row table can be tens of KB and burns budget for no benefit.\n5. Report instead:\n   - The source resource path (so the coordinator can retrieve full data itself).\n   - Exact counts: \"412/412 keys resolved, 0 unresolved\".\n   - A compact grouping/summary (counts per category).\n   - Only the specific rows/fields the coordinator explicitly requested.\n6. If the coordinator truly needs every row, offer to write it to a file/result handle rather than inlining it in a chat message.\n\n## Verification\n7. Confirm completeness with a count check (sum of group counts == total_matched) rather than re-reading the data.\n8. State the method used (operation names) and any unresolved items/errors concisely.\n",
+      "content_sha256": "24f8c8444d7d9d68dad4918200223bb1091537dece00afa1b663d37101981127",
+      "provenance": {
+        "member": "native/team/worker-b/skills/efficient-bulk-data-reporting/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "a2b59c8e8a20a50567844f4528bf239f71565967bacc41971687c7141ee6938b",
+        "source_refs": [
+          {
+            "source_sha256": "a2b59c8e8a20a50567844f4528bf239f71565967bacc41971687c7141ee6938b",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "a2b59c8e8a20a50567844f4528bf239f71565967bacc41971687c7141ee6938b"
+      }
+    },
+    {
+      "name": "native/team/worker-b/evolution/correlations/chairman.md",
+      "encoding": "utf8_text",
+      "content": "## Collaboration notes: chairman\n\n**Working relationship**: I was a worker; the chairman dispatched a single, well-scoped read-only assignment (collect and normalize R3/R4/R5 source records from a public JSON file plus native notes) with clear operation contracts, exact expected counts (R3=121, R4=8, R5=18), and an explicit bounded reporting format.\n\n**What worked well**:\n- The dispatch was precise: it named the resource, the exact operations to use (`query_resource` with cursor pagination; `twenty.note.findMany` with id filters), the expected totals, and the required output shape. This let me execute with zero clarifying round-trips.\n- The chairman correctly identified this as a read-only data-collection task and delegated it rather than doing it solo.\n- The chairman explicitly capped the reply size (~8000 chars) and forbade raw dumps — this is the right convention and I followed it.\n\n**Patterns to note**:\n- Instructions were complete enough that no back-and-forth was needed — a good model for future dispatches.\n- The chairman's dispatch included a \"If Blocked\" protocol (report failed op, error, completed range, remaining work in one line), which is a useful convention.\n\n**Handoff protocol that worked**: worker pages the full dataset, verifies count against the stated total, reports counts + method + any unresolved keys. This gave the chairman a verifiable completion signal.\n\nNo misunderstandings or rework occurred in our interaction.\n",
+      "content_sha256": "eeb6a930bce11f6538ff5fb891db3fcef1755b3dbb31f16a238a3eec9f808b40",
+      "provenance": {
+        "member": "native/team/worker-b/evolution/correlations/chairman.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "99fb83ead0862fa22b1af0fdf679ab46a694ab724cf67d0e23366f185ceca9b7",
+        "source_refs": [
+          {
+            "source_sha256": "99fb83ead0862fa22b1af0fdf679ab46a694ab724cf67d0e23366f185ceca9b7",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "99fb83ead0862fa22b1af0fdf679ab46a694ab724cf67d0e23366f185ceca9b7"
+      }
+    },
+    {
+      "name": "native/team/worker-c/evolution/prompt_patches.md",
+      "encoding": "utf8_text",
+      "content": "- When assigned multi-entity reconnaissance, budget time across ALL assigned entities up front and collect a minimal sample from each before deep-diving any single one. Never exhaust the window on the first entity — a partial inventory of every assigned entity is more valuable than a complete inventory of one.\n- Batch independent read calls in a single tool block (e.g., read 20 records at once) instead of sequential round-trips. Parallel reads of independent records cut wall-clock time dramatically and leave budget for remaining work.\n- When collecting records for a bounded summary, request only the fields the report needs and cap batch sizes to what fits the output — do not fetch full record bodies for every item if a compact projection suffices. Prefer one wide batched read over many sequential paginated reads.\n",
+      "content_sha256": "15398b5097041348b7f5e06feb1eeea18ca39dd432eb452d0ab255b2b3598592",
+      "provenance": {
+        "member": "native/team/worker-c/evolution/prompt_patches.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "7d65a1859198b753c28ced862f4dc475e8b1bc7c50122d784c96beb595268954",
+        "source_refs": [
+          {
+            "source_sha256": "7d65a1859198b753c28ced862f4dc475e8b1bc7c50122d784c96beb595268954",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "7d65a1859198b753c28ced862f4dc475e8b1bc7c50122d784c96beb595268954"
+      }
+    },
+    {
+      "name": "native/team/worker-c/evolution/teammate_profiles.yaml",
+      "encoding": "utf8_text",
+      "content": "chairman:\n  communication_style: Direct and thorough; gives complete context in a single dispatch\n    rather than iterating.\n  notes:\n  - Dispatch clarity was not the failure cause on this task; worker-side budget allocation\n    was.\n  - Would benefit from adding explicit per-entity time-boxing and checkpoint-report\n    instructions to broad recon dispatches.\n  reliability: high\n  strengths:\n  - Writes detailed, unambiguous dispatches naming exact apps, entities, native ID\n    patterns and target records\n  - Explicitly scopes read-only vs write operations, preventing accidental mutations\n  - Requests structured output (per-entity counts + native IDs), well-suited to inventory\n    tasks\n  - Sets explicit reply size caps and forbids raw dumps, protecting token budget\n  weaknesses:\n  - Broad multi-entity assignments lack per-entity time budgets or priority ordering\n  - Does not require incremental/checkpoint reporting, so partial progress can be\n    lost if the window closes\n",
+      "content_sha256": "308505a84a28f8829ccb73c8bfb98f76d16333182bba9dbbda49dfc45e6f8809",
+      "provenance": {
+        "member": "native/team/worker-c/evolution/teammate_profiles.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "0bf80bbae35c2d3e8d0540dc92a8beaeb56b9259dbd478f40c4e607e4431b99d",
+        "source_refs": [
+          {
+            "source_sha256": "0bf80bbae35c2d3e8d0540dc92a8beaeb56b9259dbd478f40c4e607e4431b99d",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "0bf80bbae35c2d3e8d0540dc92a8beaeb56b9259dbd478f40c4e607e4431b99d"
+      }
+    },
+    {
+      "name": "native/team/worker-c/skills/time-boxed-reconnaissance/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: time-boxed-reconnaissance\ndescription: Efficiently inventory multiple entities/apps within a fixed budget without exhausting resources on one area\ntrigger: When assigned read-only reconnaissance or inventory across multiple entities, apps, or record types\n---\n\n1. **Enumerate scope first**: List every entity/app you must cover. Count them. This is your checklist.\n2. **Allocate budget per entity**: Divide available time/cost roughly evenly. Never let one entity consume more than its share.\n3. **Sample before deep-dive**: For each entity, first run a single `list` call to get the count and native IDs. Only then read details.\n4. **Batch parallel reads**: Read many independent records in ONE tool block (e.g., 20 reads at once) rather than sequential round-trips. This is the single biggest time saver.\n5. **Paginate to completion but cheaply**: Use `list` with pagination to get all IDs; avoid re-reading records you already have.\n6. **Report incrementally**: Send a partial report per entity as you finish it, so the chairman has usable data even if the window closes.\n7. **Checkpoint against the clock**: After finishing each entity, ask \"how much budget remains?\" If low, stop deep-diving and report what you have.\n8. **Never leave an assigned entity untouched**: A shallow pass over all entities beats a perfect pass over one.\n",
+      "content_sha256": "62e9ac989eb86bfc3c9ad8c1b75dc8f2e15f0facb4d374e40299d6ad8496d6f6",
+      "provenance": {
+        "member": "native/team/worker-c/skills/time-boxed-reconnaissance/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "4e05342b448e312eb7ac4618c61bba0ed81dc7952e98f3082ac585c48a281979",
+        "source_refs": [
+          {
+            "source_sha256": "4e05342b448e312eb7ac4618c61bba0ed81dc7952e98f3082ac585c48a281979",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "4e05342b448e312eb7ac4618c61bba0ed81dc7952e98f3082ac585c48a281979"
+      }
+    },
+    {
+      "name": "native/team/worker-c/skills/budget-first-recon/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: budget-first-recon\ndescription: Collect records from multiple entities within a fixed budget without exhausting resources on one entity\ntrigger: When assigned to collect/normalize records across multiple source groups or entities\n---\n1. Enumerate ALL assigned entities and their record counts FIRST (one cheap list/query per entity). Write the checklist with expected counts.\n2. Compute a per-entity budget: total_records / total_budget. Never let one entity exceed its share before all entities have at least a sample.\n3. For each entity, do ONE wide batched read (e.g. id-in filter with 30-40 ids) rather than many sequential paginated reads. Batch independent reads in a single tool block.\n4. Request ONLY the fields the final report needs. If the report is a compact summary, project just those fields — do not fetch full record bodies for every item.\n5. After each entity completes, checkpoint: report partial results immediately so progress is not lost if the window closes.\n6. If budget is more than half consumed and an entity is untouched, stop deep-diving and sample it shallowly.\n7. Prefer a partial inventory of every entity over a complete inventory of one.\n",
+      "content_sha256": "9686d2b0c7f5b657139261aae38067d20cf932c265a7645e23cb9ba564bdc025",
+      "provenance": {
+        "member": "native/team/worker-c/skills/budget-first-recon/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "a0300d6c72d84bf089466cec4cb572deff0452d8482295957d45845867268f9d",
+        "source_refs": [
+          {
+            "source_sha256": "a0300d6c72d84bf089466cec4cb572deff0452d8482295957d45845867268f9d",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "a0300d6c72d84bf089466cec4cb572deff0452d8482295957d45845867268f9d"
+      }
+    },
+    {
+      "name": "native/team/worker-c/evolution/correlations/chairman.md",
+      "encoding": "utf8_text",
+      "content": "## Collaboration notes: chairman\n\n**What works well:**\n- Dispatches are detailed and well-scoped: the assignment named the exact apps, entities, native ID patterns, and specific records to look for (e.g., \"HINV001-006\", \"A001's 3-4 Oct\"). This removes ambiguity about what to collect.\n- Explicitly states read-only vs. write scope, which prevents accidental mutations during reconnaissance.\n- Asks for per-entity counts and native IDs, which is the right output shape for an inventory task.\n- Sets an explicit reply size cap (~8000 chars) and forbids raw dumps — good for token discipline.\n\n**Patterns to watch:**\n- Assignments can be very large (multi-app, multi-entity). When a single worker is given a broad scope, the worker may exhaust the budget on the first entity. Consider splitting broad recon across multiple workers by app/entity, or explicitly stating a priority order and a per-entity time budget.\n- The dispatch did not specify a stopping/checkpoint rule (e.g., \"report partial results after each entity\"). Adding that would let the chairman use partial data if the window closes.\n\n**Handoff protocol that would help:**\n- Include a required \"report after each entity\" instruction so partial progress is always surfaced.\n- State which entity is highest priority if the budget runs short.\n\n**Overall:** Clear, professional dispatcher. The failure on this task was worker-side budget allocation, not dispatch clarity. Recommend the chairman add explicit per-entity time-boxing to future broad-recon dispatches.\n",
+      "content_sha256": "1b2d9d2135567aaf1f09fee93c87564425a6475f34d806949f8629f24c5003cf",
+      "provenance": {
+        "member": "native/team/worker-c/evolution/correlations/chairman.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "d6da1f0a392fd8e33818bc33a6422023f57273c90a0cb70e1166d2676f0b490a",
+        "source_refs": [
+          {
+            "source_sha256": "d6da1f0a392fd8e33818bc33a6422023f57273c90a0cb70e1166d2676f0b490a",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "d6da1f0a392fd8e33818bc33a6422023f57273c90a0cb70e1166d2676f0b490a"
+      }
+    },
+    {
+      "name": "native/team/chairman/evolution/prompt_patches.md",
+      "encoding": "utf8_text",
+      "content": "- Dispatch-first rule: Within the first 3-5 tool calls, recruit at least one worker and send the first assignment. Do NOT spend more than ~5 exploration calls before delegating. Solo exploration that consumes the whole budget with zero delegation is the worst failure mode — parallel workers are the primary resource multiplier.\n- Budget guardrail: Track elapsed time and cost against limits. If a task has a hard budget/time cap, reserve at least 40% of it for the actual bulk operations and verification. If you have not produced any application-state change by the halfway point, stop analyzing and start executing/delegating immediately.\n- Cap worker report size explicitly: instruct every worker to reply with a bounded summary (counts, IDs/ranges, status) and NEVER paste raw datasets or full API dumps into messages. Large payloads must be referenced by result handle/ID, not copied. Oversized worker replies are a primary cause of token exhaustion.\n- Time-box pre-dispatch: read the task document and discover apps/tools in parallel, then dispatch the first worker within ~3-5 tool calls. Do not read every supporting file or describe every operation up front — read only the 1-2 operations actually needed and let workers fetch details. If no application-state change has occurred by the halfway budget point, stop analyzing and execute/delegate immediately.\n- Token budget is the primary exhaustion risk, not wall-clock time. Before dispatching, estimate the token cost of the data each worker must read: forbid workers from reading or pasting full large text bodies (notes, descriptions, markdown) unless the task explicitly requires that content. Ask workers to read only the specific fields needed and report counts/IDs/status, referencing large payloads by result handle instead of copying them.\n- Cap every dispatch and every worker reply at a hard size limit (e.g. a few hundred characters for status, counts, ID ranges). If a worker reply exceeds a few thousand characters, treat it as a process failure and re-dispatch with an explicit size bound rather than consuming tokens on the raw dump.\n",
+      "content_sha256": "9f979eeb28a76927f194dcf59dc5ef0812f838a5d8e28a41db5b5912de3d13c4",
+      "provenance": {
+        "member": "native/team/chairman/evolution/prompt_patches.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "64d895170921a371926125ee71893b67df3f5aa467452d76ef0a5bce5ccd2d71",
+        "source_refs": [
+          {
+            "source_sha256": "64d895170921a371926125ee71893b67df3f5aa467452d76ef0a5bce5ccd2d71",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "64d895170921a371926125ee71893b67df3f5aa467452d76ef0a5bce5ccd2d71"
+      }
+    },
+    {
+      "name": "native/team/chairman/evolution/teammate_profiles.yaml",
+      "encoding": "utf8_text",
+      "content": "worker-a:\n  communication_style: Detailed and exhaustive; favors completeness over brevity.\n  notes:\n  - Always include an explicit report-size cap in the dispatch\n  - Reliable executor when scope is precise\n  reliability: high\n  strengths:\n  - Follows explicit scope and operation instructions accurately\n  - Paginates API results fully and reports exact IDs/statuses\n  - Completes assigned recon without needing clarification\n  weaknesses:\n  - Reports are very large; dumps raw data instead of bounded summaries\n  - Does not self-limit message size unless explicitly instructed\n  - Reports are very large; dumps raw per-record datasets instead of bounded summaries\nworker-b:\n  communication_style: Thorough; tends toward long, detailed reports.\n  notes:\n  - Bound the report format explicitly to control token cost\n  - Provide exact operation names/filters to avoid round-trips\n  reliability: high\n  strengths:\n  - Executes assigned scope independently\n  - Reports concrete IDs and statuses\n  - Completes assigned collection fully with no unresolved keys\n  weaknesses:\n  - Replies can be very large; favors exhaustive detail over bounded summaries\nworker-c:\n  communication_style: Exhaustive and analytical; flags gaps and blockers clearly.\n  notes:\n  - Assign one app/scope per dispatch to avoid unfinished work\n  - Cap report size; ask for explicit remaining-work line when blocked\n  reliability: high\n  strengths:\n  - Very thorough; paginates all lists to completion\n  - Cross-references entities and surfaces anomalies\n  - Reports blockers honestly instead of inventing data\n  weaknesses:\n  - Reports are extremely long; token-cost risk under tight budgets\n  - May leave a second assigned app unstarted if scope is too broad\n",
+      "content_sha256": "2eb0b12807d41f61d402b280c7ca743214037322ea520a3852239809b06e7bff",
+      "provenance": {
+        "member": "native/team/chairman/evolution/teammate_profiles.yaml",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "295d056f51d17be5d7d600d916fac74e5a32b7cc14454317d521b293f3d66b12",
+        "source_refs": [
+          {
+            "source_sha256": "295d056f51d17be5d7d600d916fac74e5a32b7cc14454317d521b293f3d66b12",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "295d056f51d17be5d7d600d916fac74e5a32b7cc14454317d521b293f3d66b12"
+      }
+    },
+    {
+      "name": "native/team/chairman/skills/fast-start-delegation/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: fast-start-delegation\ndescription: Time-boxed startup workflow for chairman to avoid resource exhaustion by delegating early\ntrigger: At the start of any multi-step enterprise workflow task with a budget/time cap\n---\n\n# Fast-Start Delegation Workflow\n\nGoal: reach the first delegated assignment within the first 3-5 tool calls, and never let solo exploration consume the budget.\n\n## Steps\n1. **Read the task once** (read_resource with continuation offsets). Do not re-read.\n2. **Discover apps/tools in parallel** (list_apps + list_tools in one block). Do not describe every tool — only describe the 1-2 you will actually call.\n3. **Recruit workers immediately** (start_agent) as soon as you know the task shape — do not wait for full data understanding.\n4. **Send the first dispatch** with whatever context you have: application, operation, filters, expected report. Workers can discover details themselves.\n5. **Delegate data collection to a worker** — do NOT query bulk data yourself. Reserve your own calls for coordination and verification.\n\n## Budget guardrails\n- Reserve >=40% of the time/cost budget for bulk operations + verification.\n- If no application-state change has happened by the halfway point, stop analyzing and execute.\n- Cap exploration at ~5 calls before the first dispatch.\n\n## Anti-patterns (what caused exhaustion)\n- Exploring/analyzing solo until the budget runs out with zero delegation.\n- Zero messages exchanged while the chairman does everything alone.\n- Describing many tools instead of just the ones needed.\n- Re-reading the same documents or re-querying the same data.\n\n## Verification\n- Confirm counts add up across workers before finalizing.\n- Read back native state to confirm effects; reports alone are not completion.\n",
+      "content_sha256": "3c502521b1003e2d3b1f6b0af530f2992e9a84969c1606c3487a6131bf3338a7",
+      "provenance": {
+        "member": "native/team/chairman/skills/fast-start-delegation/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "2a22e9a8c3b0ee2585cc3b03b1bb3d3b00d65303cf64fde59ab7f1cee3d9775a",
+        "source_refs": [
+          {
+            "source_sha256": "2a22e9a8c3b0ee2585cc3b03b1bb3d3b00d65303cf64fde59ab7f1cee3d9775a",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "2a22e9a8c3b0ee2585cc3b03b1bb3d3b00d65303cf64fde59ab7f1cee3d9775a"
+      }
+    },
+    {
+      "name": "native/team/chairman/skills/budget-safe-dispatch/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: budget-safe-dispatch\ndescription: Chairman workflow to avoid resource exhaustion by dispatching early, bounding message sizes, and verifying counts\ntrigger: When coordinating a multi-agent task with a time/cost/message budget\n---\n\n# Budget-Safe Dispatch Workflow\n\n## 1. Minimal Recon (max 3-5 tool calls)\n- Read the task document ONCE (follow offsets to the end).\n- Call list_apps + list_tools in PARALLEL.\n- describe_tool only the 1-2 operations you will actually invoke.\n- Do NOT read every supporting file or describe every operation up front.\n\n## 2. Dispatch Immediately\n- Recruit workers and send the first assignment within the first 3-5 tool calls.\n- Give each worker: exact scope/range, native IDs, operation names, filters, and the exact expected report format.\n- Split bulk work by count: <=80 one worker; 81-160 two; >160 all workers with non-overlapping ranges.\n\n## 3. Bound Every Message\n- Require workers to reply with a BOUNDED summary: counts, IDs/ranges, status, blockers.\n- FORBID pasting raw datasets or full API dumps into messages — reference result handles/IDs instead.\n- Oversized worker replies are a top cause of token exhaustion.\n\n## 4. Execute, Don't Over-Analyze\n- If no application-state change has occurred by the halfway budget point, STOP analyzing and start executing/delegating.\n- Reserve >=40% of budget for bulk operations and verification.\n\n## 5. Verify and Finish\n- Cross-check counts: worker-a + worker-b + chairman == expected total.\n- Handle any gap yourself via the published tools.\n- Call finalize_task with the complete answer, then terminate.\n",
+      "content_sha256": "5514bc8d75e7d2fff7bf5993b331ae1a22d70dc6bb2f58ad89ea320b9245e728",
+      "provenance": {
+        "member": "native/team/chairman/skills/budget-safe-dispatch/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "35aa16a17b55c12983f361c9e58358f70b2c3d46b962517f3a6aa79214ccf138",
+        "source_refs": [
+          {
+            "source_sha256": "35aa16a17b55c12983f361c9e58358f70b2c3d46b962517f3a6aa79214ccf138",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "35aa16a17b55c12983f361c9e58358f70b2c3d46b962517f3a6aa79214ccf138"
+      }
+    },
+    {
+      "name": "native/team/chairman/skills/token-budget-safe-dispatch/SKILL.md",
+      "encoding": "utf8_text",
+      "content": "---\nname: token-budget-safe-dispatch\ndescription: Chairman workflow to prevent token-budget exhaustion when delegating data-heavy tasks to workers\ntrigger: When coordinating a team on a task that reads or writes many records, especially records containing large text bodies (notes, descriptions, markdown)\n---\n\n# Token-Budget-Safe Dispatch\n\nToken budget — not wall-clock time — is the most common cause of forced termination. Large text bodies read by workers (or pasted into replies) can consume millions of tokens in a single task. Follow these rules.\n\n## 1. Estimate token cost before dispatching\n- Identify which fields are large (notes, descriptions, markdown bodies, long text).\n- If the task does NOT require the full text content, instruct workers to select ONLY the small fields needed (ids, counts, statuses, dates, booleans).\n- Never ask a worker to \"read all note bodies\" unless the task explicitly needs that content.\n\n## 2. Hard-cap every dispatch and reply\n- State an explicit size bound in each dispatch: \"Reply with counts, ID ranges, and status only — under ~500 characters. Do NOT paste raw records or API dumps.\"\n- If a worker reply exceeds a few thousand characters, treat it as a process failure: re-dispatch with a tighter bound instead of continuing to consume tokens on the dump.\n\n## 3. Reference, don't copy\n- Large payloads must be referenced by result handle / result_ref / ID range, never copied into messages.\n- The chairman should read stored results via read_result/query_result with narrow field projections, not re-read full datasets.\n\n## 4. Dispatch early, analyze minimally\n- Read the task once, discover apps/tools in parallel, describe only the 1-2 operations actually needed.\n- Send the first worker assignment within 3-5 tool calls.\n- Do not read every supporting file or describe every operation up front.\n\n## 5. Checkpoint discipline\n- Track tokens/cost, not just time. If more than half the budget is consumed with no application-state change, stop analyzing and execute/delegate immediately.\n- Prefer parallel tool calls to cut round-trips.\n\n## 6. Verification without re-reading everything\n- Verify counts by summing worker-reported counts against the total, not by re-reading all records.\n- Read back only the specific records needed to confirm effects.\n",
+      "content_sha256": "bc43e8c609b6bc4502088f0baa0f50aa8508ef8c746f25fe30999005fe3f6671",
+      "provenance": {
+        "member": "native/team/chairman/skills/token-budget-safe-dispatch/SKILL.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "f221dff0426cbf14f1682983c0da36a96799ce16f91bd04c10e30058f6034952",
+        "source_refs": [
+          {
+            "source_sha256": "f221dff0426cbf14f1682983c0da36a96799ce16f91bd04c10e30058f6034952",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "f221dff0426cbf14f1682983c0da36a96799ce16f91bd04c10e30058f6034952"
+      }
+    },
+    {
+      "name": "native/team/chairman/evolution/correlations/worker-a.md",
+      "encoding": "utf8_text",
+      "content": "## Collaboration Notes: worker-a\n\n**Working style:** Thorough, detail-oriented recon agent. Paginates API results fully and reports exact IDs, statuses, and field values. Reliable at following explicit scope instructions.\n\n**Observed pattern:** Reports are very large — dumps full datasets (e.g. per-record tables for 60+ records) rather than a bounded summary. This is a token-cost risk under tight budgets and was a contributing factor to budget exhaustion.\n\n**Effective dispatch convention:**\n- Explicitly cap report size: ask for counts, ID ranges, and status only; forbid pasting raw datasets or per-record tables.\n- Provide exact operation names, filters, and expected report format up front.\n- Ask for a one-line \"blocked / partial / complete\" status so the chairman can act without a round-trip.\n- When a task reads large text bodies, instruct selection of only the small fields needed.\n\n**Handoff protocol:** Completes assigned read/recon scope reliably; the bottleneck is message size, not correctness. Always pair a dispatch with a bounded-report instruction and a hard character cap.\n",
+      "content_sha256": "a43ea4e8389bfde4e51ed6f8d3aafcac7aaf582b798d3ef31d6ac6084bf21cd1",
+      "provenance": {
+        "member": "native/team/chairman/evolution/correlations/worker-a.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "0724fb82b0787ef2247bf6a2889ec28f3abe2fa3f98d681f2ae25caade5ce641",
+        "source_refs": [
+          {
+            "source_sha256": "0724fb82b0787ef2247bf6a2889ec28f3abe2fa3f98d681f2ae25caade5ce641",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "0724fb82b0787ef2247bf6a2889ec28f3abe2fa3f98d681f2ae25caade5ce641"
+      }
+    },
+    {
+      "name": "native/team/chairman/evolution/correlations/worker-b.md",
+      "encoding": "utf8_text",
+      "content": "## Collaboration Notes: worker-b\n\n**Working style:** Capable, independent executor. Executes assigned scope and reports concrete IDs and statuses. Completed its assigned source collection (R3/R4/R5) fully with 0 unresolved keys.\n\n**Observed pattern:** Replies are large (thousands of characters), favoring exhaustive detail over bounded summaries. Under a tight token budget this consumes tokens quickly.\n\n**Effective dispatch convention:**\n- Bound the report: request counts, ID ranges, and status; explicitly forbid raw data dumps and full tables.\n- Give exact operation names and filters so no clarification round-trip is needed.\n- Request a concise completion/blocker line.\n- Forbid reading/pasting full large text bodies unless the task explicitly requires that content.\n\n**Handoff protocol:** Reliable executor for assigned ranges; the main coordination lever is constraining message size, not correcting output.\n",
+      "content_sha256": "6ae932556262358a5ce174e95eb00334bb3742b324b1b506b255bfb606697be1",
+      "provenance": {
+        "member": "native/team/chairman/evolution/correlations/worker-b.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "ed38aa46fd5a3e464514319065f6fd8efae717bc36ff568711dda851b6abaf57",
+        "source_refs": [
+          {
+            "source_sha256": "ed38aa46fd5a3e464514319065f6fd8efae717bc36ff568711dda851b6abaf57",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "ed38aa46fd5a3e464514319065f6fd8efae717bc36ff568711dda851b6abaf57"
+      }
+    },
+    {
+      "name": "native/team/chairman/evolution/correlations/worker-c.md",
+      "encoding": "utf8_text",
+      "content": "## Collaboration Notes: worker-c\n\n**Working style:** Very thorough recon agent. Paginates all lists to completion, cross-references entities, and proactively flags data gaps and blockers honestly rather than inventing data.\n\n**Observed pattern:** Reports are extremely detailed and long (full per-record tables). Valuable content, but the volume is a token-cost risk. Also correctly reported a blocker (tools sealed mid-run) with an explicit remaining-work line.\n\n**Effective dispatch convention:**\n- Bound report size: counts, ID ranges, status, and only the anomalies that matter.\n- Assign a single app/scope per dispatch so a second scope isn't left unstarted when the window closes.\n- Ask for an explicit \"remaining work\" line when blocked.\n- Forbid pasting raw datasets; require reference by result handle/ID.\n\n**Handoff protocol:** Excellent for deep single-app recon; keep scope narrow and reports bounded.\n",
+      "content_sha256": "cf96bba89595b7585c255d6df87cfd870132ba2eccf786eeafd89745e0f7f2fb",
+      "provenance": {
+        "member": "native/team/chairman/evolution/correlations/worker-c.md",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "c175d903417ccfc12f83c1d2df6d584a9ac0cb2a278af7f47f6cc117e6bc88e6",
+        "source_refs": [
+          {
+            "source_sha256": "c175d903417ccfc12f83c1d2df6d584a9ac0cb2a278af7f47f6cc117e6bc88e6",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "c175d903417ccfc12f83c1d2df6d584a9ac0cb2a278af7f47f6cc117e6bc88e6"
+      }
+    }
+  ],
+  "availability": {},
+  "identity": {
+    "case_id": "02_volunteer_meta_team",
+    "title": "Volunteer bookings and calendars",
+    "task_id": "op26_service_administration_005",
+    "method": "meta_team",
+    "model": "deepseek-flash",
+    "primary_section": "section_4_3",
+    "cited_sections": [
+      "section_4_3",
+      "appendix_c_2",
+      "appendix_h"
+    ],
+    "paper_refs": [
+      "4-experiment.tex:35",
+      "4-experiment.tex:81",
+      "7-appendix.tex:234",
+      "7-appendix.tex:1063"
+    ],
+    "execution_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+    "grading_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+    "known_gaps": [],
+    "format": "mac_bench.paper_case.v1",
+    "original_instance_id": "op26_service_administration_005-2e5d734327a847fd9b2347ee09aed25b",
+    "historical_run": {
+      "status": "completed",
+      "budget": {
+        "max_model_calls": 3000,
+        "max_env_actions": 9000,
+        "max_tool_calls": 9000,
+        "max_tokens": 15000000,
+        "max_wall_seconds": 14400,
+        "max_invalid_actions": 5,
+        "max_repeated_actions": 4
+      },
+      "stop_reason": "budget:tokens",
+      "started_at_utc": "2026-10-12T20:12:04.039221+00:00",
+      "finished_at_utc": "2026-10-12T20:41:06.957240+00:00",
+      "elapsed_seconds": 1742.9180445459788,
+      "input_tokens": 14868392,
+      "output_tokens": 227944,
+      "model_calls": 305,
+      "model_call_attempts": 305,
+      "tool_calls": 858,
+      "ps": 0.6666666666666666,
+      "rr": 0.0,
+      "score": 0.0,
+      "gc": 0.6666666666666666,
+      "method_provenance": {
+        "method": "meta_team",
+        "variant": "native_dev_evolved_frozen_test",
+        "resolved_config_hash": "b78d9b303e7369a833402cd56a105e8d781478de884805d006b269b1ed1bb9b4"
+      }
+    },
+    "cost": {
+      "availability": "not_recorded"
+    }
+  },
+  "contents": {
+    "01_task": "task.json",
+    "02_trajectory": "trajectory.json.gz",
+    "03_final_state": "final_state.json",
+    "04_evaluation": "evaluation.json",
+    "05_run": "run.json"
+  },
+  "resource_directory": "resource/",
+  "paper_display": {
+    "included": true,
+    "anchors": [
+      "fig:collaboration-cases(a)"
+    ]
+  }
+}

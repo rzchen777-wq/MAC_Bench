@@ -1,0 +1,2058 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "04_build_magentic_one",
+  "task_id": "build_release",
+  "method": "magentic_one",
+  "execution_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+  "grading_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+  "category": "01_task",
+  "files": [
+    {
+      "name": "initial.json",
+      "encoding": "json",
+      "content": {
+        "world_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+        "state": "initial"
+      },
+      "content_sha256": "903e56f6e1e011c005ce4930a949e6bac1db968f5a82d6e7d6cea93f06d322e0",
+      "provenance": {
+        "member": "initial.json",
+        "material_type": "software_submission",
+        "evidence_kind": "recorded",
+        "sha256": "1a87114028058848271dd675a9ba367f5556a90a8cd37f54f175bd0e4a3da9d3",
+        "source_refs": [
+          {
+            "source_sha256": "1a87114028058848271dd675a9ba367f5556a90a8cd37f54f175bd0e4a3da9d3",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "1a87114028058848271dd675a9ba367f5556a90a8cd37f54f175bd0e4a3da9d3"
+      }
+    },
+    {
+      "name": "public/task.txt",
+      "encoding": "utf8_text",
+      "content": "Complete the Python project build frontend\n\nA release pipeline has Python, packaging, pyproject-hooks, pip and flit-core,\nplus project source and build backends. Its build frontend implementation is\nmissing. Complete the public build 1.2.2 SDK and CLI over these provided tools.\nThe fixed source is commit 3b0b5d07077473f5da3f038cf7b74cd2b65d2a98.\nThis is an entire tool implementation. Module declarations, compatibility\nimports, type aliases, error representations, ContextVar logging accessors and package identity remain.\n\n1. Project configuration: validate source directories, parse TOML and the\nbuild-system table, resolve source/interpreter paths, recognize legacy defaults\nand reject malformed or unsupported table fields with meaningful public errors.\n2. Backend orchestration: dispatch PEP 517 hooks with config settings, expose\nbackend requirements, prepare metadata, fall back to wheel metadata when the\noptional hook is unavailable, preserve custom subprocess runners and wrap errors.\n3. Release artifacts: build actual wheel and sdist files into absolute/relative\noutput directories, forward settings and prepared metadata, and support building\na wheel from an unpacked sdist. A successful message without usable files fails.\n4. Isolation and dependencies: create and clean DefaultIsolatedEnv, use its\ninterpreter and environment with ProjectBuilder.from_isolated_env, install build\nrequirements through the supplied installer, and check missing/version/marker\nrequirements. Offline local-backend projects must work with empty requirements;\nno external network access is required. Existing pip/uv and virtualenv interfaces\nmay be supported as described by the public source; the provided pip path is the\nrequired offline environment path. Supply accurate diagnostics on failures.\n5. CLI: implement python -m build option handling, wheel/sdist selection, default\nsdist-then-wheel workflow, output paths, backend -C settings, dependency checking,\n--no-isolation, logging and failure exit codes. Keep CLI and SDK behavior coherent.\n\nUse /opt/engineering/bin/python with PYTHONPATH=/work/project/src for public\nchecks. Original tests and example backends are provided. You may introduce\nhelpers while preserving public entrypoints. pip, pytest, packaging and\npyproject-hooks are infrastructure; no installed build frontend is supplied.\nBuild your frontend wheel with:\n  PYTHONPATH=src /opt/engineering/bin/python -c 'from flit_core.buildapi import build_wheel; build_wheel(\"dist\")'\nCreate dist first. Submit the editable source. Independent grading builds your\nSDK wheel and invokes it from a consumer without this checkout. It uses actual\nlocal backend subprocesses, imported wheel code, archive contents, SDK exceptions,\nCLI outcomes and environment cleanup. Private checks are not available tools.\n",
+      "content_sha256": "6eb27146628ad2b1b695bd2e891a0e0f83b0f653ed0b83a30f7669a74c391bcb",
+      "provenance": {
+        "member": "public/task.txt",
+        "material_type": "task_context",
+        "evidence_kind": "recorded",
+        "sha256": "18036d3165fd4717378aad5d8251797a29c335d68fe411572a3250dd82a8fc08",
+        "source_refs": [
+          {
+            "source_sha256": "18036d3165fd4717378aad5d8251797a29c335d68fe411572a3250dd82a8fc08",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "18036d3165fd4717378aad5d8251797a29c335d68fe411572a3250dd82a8fc08"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.dockerignore",
+      "encoding": "utf8_text",
+      "content": ".tox\n.*_cache\n*.egg-info\nDockerfile\nbuild\ndist\n",
+      "content_sha256": "38c71b0c235ebc6de204df7c704c2c85aa1c14af71873d294e60d4c0cccaac27",
+      "provenance": {
+        "member": "public/workspace/.dockerignore",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e255512d257e17a6353cfd24146c3856bb05cc346964db6b52e496c1604a6795",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .dockerignore"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e255512d257e17a6353cfd24146c3856bb05cc346964db6b52e496c1604a6795"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/CODEOWNERS",
+      "encoding": "utf8_text",
+      "content": "*       @FFY00 @gaborbernat @layday @henryiii\n",
+      "content_sha256": "17a5996a5afa77684a4356e84dba9182174d6a0a1b10ed6e03b4db7975c548e7",
+      "provenance": {
+        "member": "public/workspace/.github/CODEOWNERS",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "09138f0ac41dfde57a8e94b3f97b3e04b9ffc6138a5940c8bda204f48553b66d",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/CODEOWNERS"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "09138f0ac41dfde57a8e94b3f97b3e04b9ffc6138a5940c8bda204f48553b66d"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/dependabot.yml",
+      "encoding": "utf8_text",
+      "content": "version: 2\nupdates:\n  - package-ecosystem: \"github-actions\"\n    directory: \"/\"\n    schedule:\n      interval: \"daily\"\n    groups:\n      actions:\n        patterns:\n          - \"*\"\n",
+      "content_sha256": "a62a683386c7c1e22648f63a4ebcd52d40eae0533eeeced20c2fcbd48f5b4d6c",
+      "provenance": {
+        "member": "public/workspace/.github/dependabot.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "9436f94e191509f45ec3028ef7d56819f608843ae1b4a56aafbaa53e3ce69f42",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/dependabot.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "9436f94e191509f45ec3028ef7d56819f608843ae1b4a56aafbaa53e3ce69f42"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/release.yml",
+      "encoding": "utf8_text",
+      "content": "changelog:\n  exclude:\n    authors:\n      - dependabot\n      - pre-commit-ci\n",
+      "content_sha256": "ac07770a0c91899b3cc52b5e87ac25febcb2fd29fccdc496d32cd04a61c533b5",
+      "provenance": {
+        "member": "public/workspace/.github/release.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e9bbbe31c635d5e7ed4dc0a8d4a020a6899718e97b001944a0c38ad163285ee7",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/release.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e9bbbe31c635d5e7ed4dc0a8d4a020a6899718e97b001944a0c38ad163285ee7"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/workflows/cd.yml",
+      "encoding": "utf8_text",
+      "content": "name: CD\n\non:\n  workflow_dispatch:\n  pull_request:\n    branches:\n      - main\n  release:\n    types:\n      - published\n\njobs:\n  dist:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n\n      - uses: hynek/build-and-inspect-python-package@v2\n\n  publish:\n    needs: [dist]\n    runs-on: ubuntu-latest\n    if: github.event_name == 'release' && github.event.action == 'published'\n    environment:\n      name: pypi\n      url: https://pypi.org/p/build\n    permissions:\n      id-token: write\n      attestations: write\n\n    steps:\n      - uses: actions/download-artifact@v4\n        with:\n          name: Packages\n          path: dist\n\n      - name: Generate artifact attestation for sdist and wheel\n        uses: actions/attest-build-provenance@1c608d11d69870c2092266b3f9a6f3abbf17002c # v1.4.3\n        with:\n          subject-path: \"dist/build-*\"\n\n      - uses: pypa/gh-action-pypi-publish@release/v1\n",
+      "content_sha256": "025402dca3841c148947b14b8ae7224b5c91a1872319180e13f7eafdfde7d3f4",
+      "provenance": {
+        "member": "public/workspace/.github/workflows/cd.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "b887993ec3c1233d8e33a7a9f7d416d12afd69ecda386eb3fec28762daa85ea5",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/workflows/cd.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "b887993ec3c1233d8e33a7a9f7d416d12afd69ecda386eb3fec28762daa85ea5"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/workflows/reusable-change-detection.yml",
+      "encoding": "utf8_text",
+      "content": "name: change detection\non:\n  workflow_call:\n    outputs:\n      run-docs:\n        description: Whether or not build the docs\n        value: ${{ jobs.change-detection.outputs.run-docs || false }}\n      run-tests:\n        description: Whether or not run the tests\n        value: ${{ jobs.change-detection.outputs.run-tests || false }}\n\njobs:\n  change-detection:\n    name: Identify source changes\n    runs-on: ubuntu-latest\n    timeout-minutes: 1\n    outputs:\n      run-docs: ${{ steps.docs-changes.outputs.run-docs || false }}\n      run-tests: ${{ steps.tests-changes.outputs.run-tests || false }}\n    steps:\n      - uses: actions/checkout@v4\n      - name: Get a list of the changed runtime-related files\n        if: github.event_name == 'pull_request'\n        id: changed-testable-files\n        uses: Ana06/get-changed-files@v2.3.0\n        with:\n          filter: |\n            src/**\n            tests/**\n            tox.ini\n            pyproject.toml\n            .github/workflows/test.yml\n            .github/workflows/reusable-type.yml\n            .github/workflows/reusable-pytest.yml\n      - name: Set a flag for running the tests\n        if: >-\n          github.event_name != 'pull_request'\n          || steps.changed-testable-files.outputs.added_modified_renamed != ''\n        id: tests-changes\n        run: >-\n          echo \"run-tests=true\" >> \"${GITHUB_OUTPUT}\"\n      - name: Get a list of the changed documentation-related files\n        if: github.event_name == 'pull_request'\n        id: changed-docs-files\n        uses: Ana06/get-changed-files@v2.3.0\n        with:\n          filter: |\n            docs/**\n            CHANGELOG.rst\n            README.md\n            .github/workflows/test.yml\n            .github/workflows/reusable-check.yml\n      - name: Set a flag for building the docs\n        if: >-\n          github.event_name != 'pull_request'\n          || steps.changed-docs-files.outputs.added_modified_renamed != ''\n        id: docs-changes\n        run: >-\n          echo \"run-docs=true\" >> \"${GITHUB_OUTPUT}\"\n",
+      "content_sha256": "046e565091a45a13d2dbc3be20e75e1032c8fbf964f850f6d9d837b660cef556",
+      "provenance": {
+        "member": "public/workspace/.github/workflows/reusable-change-detection.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "a5ece80a47267d3975668516be9afb7c97fddce6c7f8bad08ff0e0760a631aa0",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/workflows/reusable-change-detection.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "a5ece80a47267d3975668516be9afb7c97fddce6c7f8bad08ff0e0760a631aa0"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/workflows/reusable-docs.yml",
+      "encoding": "utf8_text",
+      "content": "name: check\non:\n  workflow_call:\n\njobs:\n  docs:\n    runs-on: ubuntu-latest\n    env:\n      PY_COLORS: 1\n      TOX_PARALLEL_NO_SPINNER: 1\n    steps:\n      - uses: actions/checkout@v4\n\n      - name: Setup Python 3.10\n        uses: actions/setup-python@v5\n        with:\n          python-version: \"3.10\"\n\n      - name: Install tox\n        run: python -m pip install tox\n\n      - name: Setup run environment\n        run: tox -vv --notest -e docs\n\n      - name: Run check for docs\n        run: tox -e docs --skip-pkg-install\n",
+      "content_sha256": "dfc2503e91c03914468dbfe3eeb31d84cfd7a99d633348f1da72ab3169e398a5",
+      "provenance": {
+        "member": "public/workspace/.github/workflows/reusable-docs.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "1f6e11ce299564ad77a3548ecb0195dcfeaa5196c9869b4d4fc26398e7afcfde",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/workflows/reusable-docs.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "1f6e11ce299564ad77a3548ecb0195dcfeaa5196c9869b4d4fc26398e7afcfde"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/workflows/reusable-pytest.yml",
+      "encoding": "utf8_text",
+      "content": "name: pytest\non:\n  workflow_call:\n\njobs:\n  pytest:\n    runs-on: ${{ matrix.os }}-latest\n    env:\n      PYTEST_ADDOPTS: \"--run-integration --showlocals -vv --durations=10 --reruns 5 --only-rerun subprocess.CalledProcessError\"\n    strategy:\n      fail-fast: false\n      matrix:\n        os:\n          - ubuntu\n          - macos\n          - windows\n        py:\n          - \"pypy3.8\"\n          - \"pypy3.9-v7.3.14\"\n          - \"pypy3.10-v7.3.17\"\n          - \"3.12\"\n          - \"3.11\"\n          - \"3.10\"\n          - \"3.9\"\n          - \"3.8\"\n        tox-target:\n          - \"tox\"\n          - \"min\"\n\n    continue-on-error: >- # jobs not required in branch protection\n      ${{\n        (\n          startsWith(matrix.py, 'pypy')\n          && matrix.os == 'windows'\n        )\n        && true\n        || false\n      }}\n\n    steps:\n      - uses: actions/checkout@v4\n        with:\n          fetch-depth: 0\n\n      - name: Setup python for test ${{ matrix.py }}\n        uses: actions/setup-python@v5\n        with:\n          python-version: ${{ matrix.py }}\n          allow-prereleases: true\n\n      - name: Pick environment to run\n        run: |\n          import platform\n          import os\n          import sys\n\n          if platform.python_implementation() == \"PyPy\":\n              base = f\"pypy{sys.version_info.major}{sys.version_info.minor}\"\n          else:\n              base = f\"py{sys.version_info.major}{sys.version_info.minor}\"\n          env = f\"BASE={base}\\n\"\n          print(f\"Picked:\\n{env}for {sys.version}\")\n          with open(os.environ[\"GITHUB_ENV\"], \"a\", encoding=\"utf-8\") as file:\n              file.write(env)\n        shell: python\n\n      - name: Setup python for tox\n        uses: actions/setup-python@v5\n        with:\n          python-version: 3.9\n\n      - name: Install tox\n        run: python -m pip install tox\n\n      - name: Run test suite via tox\n        if: matrix.tox-target == 'tox'\n        run: |\n          tox -vv --notest -e ${{env.BASE}}\n          tox -e ${{env.BASE}} --skip-pkg-install\n\n      - name: Run minimum version test\n        if: matrix.tox-target == 'min'\n        run: tox -e ${{env.BASE}}-${{ matrix.tox-target }}\n\n      - name: Run path test\n        if: matrix.tox-target == 'tox' && matrix.py == '3.10'\n        run: tox -e path\n\n      - name: Combine coverage files\n        if: always()\n        run: tox -e coverage\n\n      - uses: codecov/codecov-action@v4\n        if: always()\n        env:\n          PYTHON: ${{ matrix.python }}\n        with:\n          file: ./.tox/coverage.xml\n          flags: tests\n          env_vars: PYTHON\n          name: ${{ matrix.py }} - ${{ matrix.os }}\n",
+      "content_sha256": "a834d01eb1f4e5866161a76fae9f89ae7ee09fa92f4e7daf8661e448734110ce",
+      "provenance": {
+        "member": "public/workspace/.github/workflows/reusable-pytest.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "4657d487cb3ebbe4ac12bfcacc2b928db499af5b5d1266ff661e18a1433251b0",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/workflows/reusable-pytest.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "4657d487cb3ebbe4ac12bfcacc2b928db499af5b5d1266ff661e18a1433251b0"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/workflows/reusable-type.yml",
+      "encoding": "utf8_text",
+      "content": "name: type\non:\n  workflow_call:\n\njobs:\n  type:\n    runs-on: ubuntu-latest\n    env:\n      PY_COLORS: 1\n      TOX_PARALLEL_NO_SPINNER: 1\n    steps:\n      - uses: actions/checkout@v4\n\n      - name: Setup Python 3.9\n        uses: actions/setup-python@v5\n        with:\n          python-version: 3.9\n\n      - name: Install tox\n        run: python -m pip install tox\n\n      - name: Setup run environment\n        run: tox -vv --notest -e type\n\n      - name: Run check for type\n        run: tox -e type --skip-pkg-install\n",
+      "content_sha256": "46d5ce3ff0b6545f9ad022f3037a04b3f66c18e17c9e311722c98d33357d6a02",
+      "provenance": {
+        "member": "public/workspace/.github/workflows/reusable-type.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "4b652d0ba2172563ef9dadd229ede021eba2d283f69ff799322baffccf63bb7f",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/workflows/reusable-type.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "4b652d0ba2172563ef9dadd229ede021eba2d283f69ff799322baffccf63bb7f"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.github/workflows/test.yml",
+      "encoding": "utf8_text",
+      "content": "name: test\non:\n  push:\n    branches:\n      - main\n  pull_request:\n    branches:\n      - main\n  schedule:\n    - cron: \"0 8 * * 1\"\n  workflow_dispatch:\n\nconcurrency:\n  group: test-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  change-detection:\n    uses: ./.github/workflows/reusable-change-detection.yml\n\n  check-docs:\n    needs: change-detection\n    if: fromJSON(needs.change-detection.outputs.run-docs)\n    uses: ./.github/workflows/reusable-docs.yml\n\n  pytest:\n    needs: change-detection\n    if: fromJSON(needs.change-detection.outputs.run-tests)\n    uses: ./.github/workflows/reusable-pytest.yml\n\n  type:\n    needs: change-detection\n    if: fromJSON(needs.change-detection.outputs.run-tests)\n    uses: ./.github/workflows/reusable-type.yml\n\n  # https://github.com/marketplace/actions/alls-green#why\n  required-checks-pass: # This job does nothing and is only used for the branch protection\n    if: always()\n\n    needs:\n      - change-detection # transitive\n      - check-docs\n      - pytest\n      - type\n\n    runs-on: ubuntu-latest\n\n    steps:\n      - name: Decide whether the needed jobs succeeded or failed\n        uses: re-actors/alls-green@release/v1\n        with:\n          allowed-skips: >-\n            ${{\n              fromJSON(needs.change-detection.outputs.run-docs)\n              && ''\n              || '\n              check-docs,\n              '\n            }}\n            ${{\n              fromJSON(needs.change-detection.outputs.run-tests)\n              && ''\n              || '\n              pytest,\n              type,\n              '\n            }}\n          jobs: ${{ toJSON(needs) }}\n",
+      "content_sha256": "8c60cbd7397f411a2f98ac513857baf884297a824e0193415a73c4183648391a",
+      "provenance": {
+        "member": "public/workspace/.github/workflows/test.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "0900c649eca43a049e573ff29e8911dd53ea05382c873c386a0dfa54a315a522",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .github/workflows/test.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "0900c649eca43a049e573ff29e8911dd53ea05382c873c386a0dfa54a315a522"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.gitignore",
+      "encoding": "utf8_text",
+      "content": "# Byte-compiled / optimized / DLL files\n__pycache__/\n*.py[cod]\n\n# Distribution / packaging\nbuild/lib/\ndist/\n*.egg-info/\n.eggs\n\n# Testing and coverage\n.cache\n.nox/\n.mypy_cache/\n.pytest_cache\nhtmlcov/\n.coverage\ncoverage.xml\ntests/integration/\n.integration-sources\n.tox\nDockerfile\n\n# Restore src/build in case user ignores 'build'\n!src/build\n",
+      "content_sha256": "2f9792afbe005caa40e9460a20b04e64c1166fd7ff5e0ee2c97e4d346cb99e1e",
+      "provenance": {
+        "member": "public/workspace/.gitignore",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "d483a8ca6b744eb0cbe3f7c91090beedf8da19a5f8dc306b25f4d78b61af8f7e",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .gitignore"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "d483a8ca6b744eb0cbe3f7c91090beedf8da19a5f8dc306b25f4d78b61af8f7e"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.pre-commit-config.yaml",
+      "encoding": "utf8_text",
+      "content": "ci:\n  autofix_prs: false\n  autoupdate_commit_msg: \"pre-commit: bump repositories\"\n\nrepos:\n  - repo: https://github.com/pre-commit/pre-commit-hooks\n    rev: v4.6.0\n    hooks:\n      - id: check-ast\n      - id: check-builtin-literals\n      - id: check-docstring-first\n      - id: check-merge-conflict\n      - id: check-yaml\n      - id: check-toml\n        exclude: tests/packages/test-(bad-syntax|no-permission)/pyproject.toml\n      - id: debug-statements\n      - id: end-of-file-fixer\n      - id: trailing-whitespace\n  - repo: https://github.com/abravalheri/validate-pyproject\n    rev: v0.19\n    hooks:\n      - id: validate-pyproject\n  - repo: https://github.com/asottile/blacken-docs\n    rev: 1.18.0\n    hooks:\n      - id: blacken-docs\n        additional_dependencies: [black==23.*]\n  - repo: https://github.com/pre-commit/mirrors-prettier\n    rev: \"v4.0.0-alpha.8\"\n    hooks:\n      - id: prettier\n  - repo: https://github.com/astral-sh/ruff-pre-commit\n    rev: v0.6.3\n    hooks:\n      - id: ruff\n        args: [--fix, --show-fixes]\n      - id: ruff-format\n  - repo: https://github.com/codespell-project/codespell\n    rev: \"v2.3.0\"\n    hooks:\n      - id: codespell\n        args: [\"-L\", \"sur\"]\n  - repo: https://github.com/pre-commit/pygrep-hooks\n    rev: \"v1.10.0\"\n    hooks:\n      - id: rst-backticks\n      - id: rst-directive-colons\n      - id: rst-inline-touching-normal\n  - repo: https://github.com/tox-dev/tox-ini-fmt\n    rev: \"1.3.1\"\n    hooks:\n      - id: tox-ini-fmt\n",
+      "content_sha256": "4669225d8f1cd69b70078254872da23ede12e78860cee49f068fea2bd971fc20",
+      "provenance": {
+        "member": "public/workspace/.pre-commit-config.yaml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "146d9af169409c1ac8a73c1addd6c965e673773b0f3b564c9062242fc5037368",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .pre-commit-config.yaml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "146d9af169409c1ac8a73c1addd6c965e673773b0f3b564c9062242fc5037368"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/.readthedocs.yml",
+      "encoding": "utf8_text",
+      "content": "version: 2\n\nbuild:\n  os: ubuntu-20.04\n  tools:\n    python: \"3.10\"\n\npython:\n  install:\n    - method: pip\n      path: .\n      extra_requirements: [docs]\n",
+      "content_sha256": "6dec76a3a6815d1d2caa471a87428761b10bf576649ac5b3f7947d57e0318253",
+      "provenance": {
+        "member": "public/workspace/.readthedocs.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "aa76e9f50c0c908b0fe5de619b24006cc449f73c3ecf6b6d6ca59ebbda65d93f",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member .readthedocs.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "aa76e9f50c0c908b0fe5de619b24006cc449f73c3ecf6b6d6ca59ebbda65d93f"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/CHANGELOG.rst",
+      "encoding": "utf8_text",
+      "content": "+++++++++\nChangelog\n+++++++++\n\n1.2.2 (2024-09-06)\n==================\n\n- Add editable to ``builder.get_requries_for_build``'s static types\n  (PR :pr:`764`, fixes issue :issue:`763`)\n- Include artifact attestations in our release\n  (PR :pr:`782`)\n- Fix typing compatibility with typed ``pyproject-hooks``\n  (PR :pr:`788`)\n- Mark more tests with ``network``\n  (PR :pr:`808`)\n- Add more intersphinx links to docs\n  (PR :pr:`804`)\n- Make ``uv`` optional for tests\n  (PR :pr:`807` and :pr:`813`)\n\n1.2.1 (2024-03-28)\n==================\n\n- Avoid error when terminal width is undetectable on Python < 3.11\n  (PR :pr:`761`)\n\n1.2.0 (2024-03-27)\n==================\n\n- Add ``--installer`` option, supporting ``pip`` and ``uv``. Added ``uv``\n  extra.\n  (PR :pr:`751`)\n- Improve console output and provide ``-v`` for dependency installation\n  (PR :pr:`749`)\n- Avoid compiling unused bytecode when using ``pip``\n  (PR :pr:`752`)\n- Dropped support for Python 3.7\n  (PR :pr:`743`)\n\n\n1.1.1 (2024-02-29)\n==================\n\n- Fixed invoking outer pip from user site packages\n  (PR :pr:`746`, fixes issue :issue:`745`)\n- Corrected the minimum pip version required to use an outer pip\n  (PR :pr:`746`, fixes issue :issue:`745`)\n\n\n1.1.0 (2024-02-29)\n==================\n\n- Use external pip if available instead of installing, speeds up environment\n  setup with virtualenv slightly and venv significantly.\n  (PR :pr:`736`)\n- Stopped injecting ``wheel`` as a build dependency automatically, in the\n  case of missing ``pyproject.toml`` -- by :user:`webknjaz`.\n  (PR :pr:`716`)\n- Use ``importlib_metadata`` on Python <3.10.2 for bugfixes not present in\n  those CPython standard libraries (not required when bootstrapping) -- by\n  :user:`GianlucaFicarelli`.\n  (PR :pr:`693`, fixes issue :issue:`692`)\n\n\n1.0.3 (2023-09-06)\n==================\n\n- Avoid CPython 3.8.17, 3.9.17, 3.10.12, and 3.11.4 tarfile symlink bug\n  triggered by adding ``data_filter`` in 1.0.0.\n  (PR :pr:`675`, fixes issue :issue:`674`)\n\n\n1.0.0 (2023-09-01)\n==================\n\n- Removed the ``toml`` library fallback; ``toml`` can no longer be used\n  as a substitute for ``tomli``\n  (PR :pr:`567`)\n- Added ``runner`` parameter to ``util.project_wheel_metadata``\n  (PR :pr:`566`, fixes issue :issue:`553`)\n- Modified ``ProjectBuilder`` constructor signature, added alternative\n  ``ProjectBuilder.from_env`` constructor, redefined ``env.IsolatedEnv``\n  interface, and exposed ``env.DefaultIsolatedEnv``, replacing\n  ``env.IsolatedEnvBuilder``.  The aim has been to shift responsibility for\n  modifying the environment from the project builder to the ``IsolatedEnv``\n  entirely and to ensure that the builder will be initialised from an\n  ``IsolatedEnv`` in a consistent manner.  Mutating the project builder is no\n  longer supported.\n  (PR :pr:`537`)\n- ``virtualenv`` is no longer imported when using ``-n``, for faster builds\n  (PR :pr:`636`, fixes issue :issue:`510`)\n- The SDist now contains the repository contents, including tests. Flit-core\n  3.8+ required.\n  (PR :pr:`657`, :pr:`661`, fixes issue :issue:`656`)\n- The minimum version of ``importlib-metadata`` has been increased to 4.6 and\n  Python 3.10 due to a bug in the standard library version with URL\n  requirements in extras. This is still not required for 3.8 when bootstrapping\n  (as long as you don't have URL requirements in extras).\n  (PR :pr:`631`, fixes issue :issue:`630`)\n- Docs now built with Sphinx 7\n  (PR :pr:`660`)\n- Tests now contain a ``network`` marker\n  (PR :pr:`649`, fixes issue :issue:`648`)\n- Config-settings are now passed to ``get_requires*`` hooks, fixing a long\n  standing bug. If this affects your setuptools build, you can use\n  ``-C--build-option=<cmd> -C--build-option=<option>`` to workaround an issue\n  with Setuptools not allowing unrecognised build options when running this\n  hook.\n  (PR :pr:`627`, fixes issue :issue:`#264`)\n- Test on Python 3.12 betas/RCs\n  (PR :pr:`624`)\n- Filter out malicious files when extracting tar archives when Python supports it\n  (PR :pr:`609`)\n- Specify encoding, fixing issues when ``PYTHONWARNDEFAULTENCODING`` is set.\n  (PR :pr:`587`, fixes issue :issue:`577`)\n- Ruff is now used for linting.\n\n\n0.10.0 (2023-01-11)\n===================\n\n- Replace ``pep517`` dependency with ``pyproject_hooks``,\n  into which ``pep517`` has been renamed\n  (PR :pr:`539`, Fixes :issue:`529`)\n- Change build backend from ``setuptools`` to ``flit``\n  (PR :pr:`470`, Fixes :issue:`394`)\n- Dropped support for Python 3.6 (PR :pr:`532`)\n\n\n\n0.9.0 (2022-10-27)\n==================\n\n- Hide a Python 3.11.0 unavoidable warning with venv (PR :pr:`527`)\n- Fix infinite recursion error in ``check_dependency`` with circular\n  dependencies (PR :pr:`512`, Fixes :issue:`511`)\n- Only import colorama on Windows (PR :pr:`494`, Fixes :issue:`493`)\n- Flush output more often to reduce interleaved output (PR :pr:`494`)\n- Small API cleanup, like better ``_all__`` and srcdir being read only. (PR :pr:`477`)\n- Only use ``importlib_metadata`` when needed (PR :pr:`401`)\n- Clarify in printout when build dependencies are being installed (PR :pr:`514`)\n\n\n\n0.8.0 (2022-05-22)\n==================\n\n- Accept ``os.PathLike[str]`` in addition to ``str`` for paths in public\n  API (PR :pr:`392`, Fixes :issue:`372`)\n- Add schema validation for ``build-system`` table to check conformity\n  with PEP 517 and PEP 518 (PR :pr:`365`, Fixes :issue:`364`)\n- Better support for Python 3.11 (sysconfig schemes PR :pr:`434`,  PR :pr:`463`, tomllib PR :pr:`443`, warnings PR :pr:`420`)\n- Improved error printouts (PR :pr:`442`)\n- Avoid importing packaging unless needed (PR :pr:`395`, Fixes :issue:`393`)\n\nBreaking Changes\n----------------\n\n- Failure to create a virtual environment in the ``build.env`` module now raises\n  ``build.FailedProcessError`` (PR :pr:`442`)\n\n\n\n0.7.0 (2021-09-16)\n==================\n\n- Add ``build.util`` module with an high-level utility API (PR :pr:`340`)\n\n\n\n0.6.0.post1 (2021-08-05)\n========================\n\n- Fix compatibility with Python 3.6 and 3.7 (PR :pr:`339`, Fixes :issue:`338`)\n\n\n\n0.6.0 (2021-08-02)\n==================\n\n- Improved output (PR :pr:`333`, Fixes :issue:`142`)\n- The CLI now honors ``NO_COLOR`` (PR :pr:`333`)\n- The CLI can now be forced to colorize the output by setting the ``FORCE_COLOR`` environment variable (PR :pr:`335`)\n- Added logging to ``build`` and ``build.env`` (PR :pr:`333`)\n- Switch to a TOML v1 compliant parser (PR :pr:`336`, Fixes :issue:`308`)\n\nBreaking Changes\n----------------\n\n- Dropped support for Python 2 and 3.5.\n\n\n\n0.5.1 (2021-06-22)\n==================\n\n- Fix invoking the backend on an inexistent output directory with multiple levels (PR :pr:`318`, Fixes :issue:`316`)\n- When building wheels via sdists, use an isolated temporary directory (PR :pr:`321`, Fixes :issue:`320`)\n\n\n\n0.5.0 (2021-06-19)\n==================\n\n- Add ``ProjectBuilder.metadata_path`` helper (PR :pr:`303`, Fixes :issue:`301`)\n- Added a ``build.__main__.build_package_via_sdist`` method (PR :pr:`304`)\n- Use appropriate installation scheme for Apple Python venvs (PR :pr:`314`, Fixes :issue:`310`)\n\nBreaking Changes\n----------------\n\n- Binary distributions are now built via the sdist by default in the CLI (PR :pr:`304`, Fixes :issue:`257`)\n  - ``python -m build`` will now build a sdist, extract it, and build a wheel from the source\n- As a side-effect of PR :pr:`304`, ``build.__main__.build_package`` no longer does CLI error handling (print nice message and exit the program)\n- Importing ``build.__main__`` no longer has any side-effects, it no longer overrides ``warnings.showwarning`` or runs ``colorama.init`` on import (PR :pr:`312`)\n\n\n\n0.4.0 (2021-05-23)\n==================\n\n- Validate that the supplied source directory is valid (PR :pr:`260`, Fixes :issue:`259`)\n- Set and test minimum versions of build's runtime dependencies (PR :pr:`267`, Fixes :issue:`263`)\n- Use symlinks on creating venv's when available (PR :pr:`274`, Fixes :issue:`271`)\n- Error sooner if pip upgrade is required and fails (PR :pr:`288`, Fixes :issue:`256`)\n- Add a ``runner`` argument to ``ProjectBuilder`` (PR :pr:`290`, Fixes :issue:`289`)\n- Hide irrelevant ``pep517`` error traceback and improve error messages (PR :pr:`296`)\n- Try to use ``colorama`` to fix colors on Windows (PR :pr:`300`)\n\nBreaking Changes\n----------------\n\n- As a side-effect of PR :pr:`260`, projects not containing either a ``pyproject.toml`` or ``setup.py`` will be reported as invalid. This affects projects specifying only a ``setup.cfg``, such projects are recommended to add a ``pyproject.toml``. The new behavior is on par with what pip currently does, so if you are affected by this, your project should not be pip installable.\n- The ``--skip-dependencies`` option has been renamed to ``--skip-dependency-check`` (PR :pr:`297`)\n- The ``skip_dependencies`` argument of ``build.__main__.build_package`` has been renamed to ``skip_dependency_check`` (PR :pr:`297`)\n- ``build.ConfigSettings`` has been renamed to ``build.ConfigSettingsType`` (PR :pr:`298`)\n- ``build.ProjectBuilder.build_dependencies`` to ``build.ProjectBuilder.build_system_requires`` (PR :pr:`284`, Fixes :issue:`182`)\n- ``build.ProjectBuilder.get_dependencies`` to ``build.ProjectBuilder.get_requires_for_build`` (PR :pr:`284`, Fixes :issue:`182`)\n\n\n\n0.3.1 (2021-03-09)\n==================\n\n- Support direct usage from pipx run in 0.16.1.0+ (PR :pr:`247`)\n- Use UTF-8 encoding when reading pyproject.toml (PR :pr:`251`, Fixes :issue:`250`)\n\n\n\n0.3.0 (2021-02-19)\n==================\n\n- Upgrade pip based on venv pip version, avoids error on Debian Python 3.6.5-3.8 or issues installing wheels on Big Sur (PR :pr:`229`, PR :pr:`230`, Fixes :issue:`228`)\n- Build dependencies in isolation, instead of in the build environment (PR :pr:`232`, Fixes :issue:`231`)\n- Fallback on venv if virtualenv is too old (PR :pr:`241`)\n- Add metadata preparation hook (PR :pr:`217`, Fixes :issue:`130`)\n\n\n\n0.2.1 (2021-02-09)\n==================\n\n- Fix error from unrecognised pip flag on Python 3.6.0 to 3.6.5 (PR :pr:`227`, Fixes :issue:`226`)\n\n\n\n0.2.0 (2021-02-07)\n==================\n\n- Check dependencies recursively (PR :pr:`183`, Fixes :issue:`25`)\n- Build wheel and sdist distributions in separate environments, as they may have different dependencies (PR :pr:`195`, Fixes :issue:`194`)\n- Add support for pre-releases in ``check_dependency`` (PR :pr:`204`, Fixes :issue:`191`)\n- Fixes console scripts not being available during build (PR :pr:`221`, Fixes :issue:`214`)\n- Do not add the default backend requirements to ``requires`` when no backend is specified (PR :pr:`177`, Fixes :issue:`107`)\n- Return the sdist name in ``ProjectBuild.build`` (PR :pr:`197`)\n- Improve documentation (PR :pr:`178`, PR :pr:`203`)\n- Add changelog (PR :pr:`219`, Fixes :issue:`169`)\n\nBreaking changes\n----------------\n\n- Move ``config_settings`` argument to the hook calls (PR :pr:`218`, Fixes :issue:`216`)\n\n\n\n0.1.0 (2020-10-29)\n==================\n\n- Moved the upstream to PyPA\n- Fixed building with isolation in a virtual environment\n- Added env.IsolatedEnv abstract class\n- Added env.IsolatedEnvBuilder (replaces env.IsolatedEnvironment usages)\n- Added python_executable argument to the ProjectBuilder constructor\n- Added --version/-V option to the CLI\n- Added support for Python 3.9\n- Added py.typed marker\n- Various miscellaneous fixes in the virtual environment creation\n- Many general improvements in the documentation\n- Documentation moved to the furo theme\n- Updated the CoC to the PSF CoC, which PyPA has adopted\n\nBreaking changes\n----------------\n\n- Renamed the entrypoint script to pyproject-build\n- Removed default arguments from all paths in ProjectBuilder\n- Removed ProjectBuilder.hook\n- Renamed __main__.build to __main__.build_package\n- Changed the default outdir value to {srcdir}/dest\n- Removed env.IsolatedEnvironment\n\n\n\n0.0.4 (2020-09-08)\n==================\n\n- Packages are now built in isolation by default\n- Added --no-isolation/-n flag to build in the current environment\n- Add --config-setting/-C option to pass options to the backend\n- Add IsolatedEnvironment class\n- Fix creating the output directory if it doesn't exit\n- Fix building with in-tree backends\n- Fix broken entrypoint script (python-build)\n- Add warning about incomplete verification when verifying extras\n- Automatically detect typos in the build system table\n- Minor documentation improvements\n\n\n\n0.0.3.1 (2020-06-10)\n====================\n\n- Fix bug preventing the CLI from being invoked\n- Improved documentation\n\n\n\n0.0.3 (2020-06-09)\n==================\n\n- Misc improvements\n- Added documentation\n\n\n\n0.0.2 (2020-05-29)\n==================\n\n- Add setuptools as a default fallback backend\n- Fix extras handling in requirement strings\n\n\n\n0.0.1 (2020-05-17)\n==================\n\n- Initial release\n",
+      "content_sha256": "fedb2f017f7b47361cf369bbc5db86adeb4842ad640b62057e6bf2b3469c6144",
+      "provenance": {
+        "member": "public/workspace/CHANGELOG.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "60c6f95900ebcd3d1a3684682c924a605420083bba681e3a1fcb61bea8c1d661",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member CHANGELOG.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "60c6f95900ebcd3d1a3684682c924a605420083bba681e3a1fcb61bea8c1d661"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/LICENSE",
+      "encoding": "utf8_text",
+      "content": "Copyright © 2019 Filipe Laíns <filipe.lains@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a\ncopy of this software and associated documentation files (the \"Software\"),\nto deal in the Software without restriction, including without limitation\nthe rights to use, copy, modify, merge, publish, distribute, sublicense,\nand/or sell copies of the Software, and to permit persons to whom the\nSoftware is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice (including the next\nparagraph) shall be included in all copies or substantial portions of the\nSoftware.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL\nTHE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER\nDEALINGS IN THE SOFTWARE.\n",
+      "content_sha256": "e284705de65c38f235c0b3a2fd64c8e7cb472b81dacacc2174275a88620669c1",
+      "provenance": {
+        "member": "public/workspace/LICENSE",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "aaf9a29ca5907971ccf07de025375db34539a8d5eeebce20b46099805722106f",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member LICENSE"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "aaf9a29ca5907971ccf07de025375db34539a8d5eeebce20b46099805722106f"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/README.md",
+      "encoding": "utf8_text",
+      "content": "# build\n\n[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/pypa/build/main.svg)](https://results.pre-commit.ci/latest/github/pypa/build/main)\n[![CI test](https://github.com/pypa/build/actions/workflows/test.yml/badge.svg)](https://github.com/pypa/build/actions/workflows/test.yml)\n[![codecov](https://codecov.io/gh/pypa/build/branch/main/graph/badge.svg)](https://codecov.io/gh/pypa/build)\n\n[![Documentation Status](https://readthedocs.org/projects/pypa-build/badge/?version=latest)](https://build.pypa.io/en/latest/?badge=latest)\n[![PyPI version](https://badge.fury.io/py/build.svg)](https://pypi.org/project/build/)\n[![Discord](https://img.shields.io/discord/803025117553754132?label=Discord%20chat%20%23build)](https://discord.gg/pypa)\n\nA simple, correct Python build frontend.\n\nSee the [documentation](https://build.pypa.io) for more information.\n\n### Installation\n\n`build` can be installed via `pip` or an equivalent via:\n\n```console\n$ pip install build\n```\n\n### Usage\n\n```console\n$ python -m build\n```\n\nThis will build the package in an isolated environment, generating a\nsource-distribution and wheel in the directory `dist/`.\nSee the [documentation](https://build.pypa.io) for full information.\n\n### Common arguments\n\n- `--sdist` (`-s`): Produce just an SDist\n- `--wheel` (`-w`): Produce just a wheel\n- `-C<option>=<value>`: A Config-setting, the PEP 517 way of passing options to a backend. Can be passed multiple times. Matching options will make a list. Note that setuptools has very limited support.\n- `--installer`: Pick an installer for the isolated build (`pip` or `uv`).\n- `--no-isolation` (`-n`): Disable build isolation.\n- `--skip-dependency-check` (`-x`): Disable dependency checking when not isolated; this should be done if some requirements or version ranges are not required for non-isolated builds.\n- `--outdir (`-o`): The output directory (defaults to `dist`)\n\nSome common combinations of arguments:\n\n- `--sdist --wheel` (`-sw`): Produce and SDist and a wheel, both from the source distribution. The default (if no flag is passed) is to build an SDist and then build a wheel _from_ the SDist.\n- `-nx`: Disable build isolation and dependency checking. Identical to pip and uv's `--no-build-isolation` flag.\n\n### Integration with other tools\n\n#### pipx\n\nIf you use [pipx][], such as in GitHub Actions, the following command will download\nand run build in one step:\n\n```console\n$ pipx run build\n```\n\n#### uv\n\nIf you want to use [uv][] to speed up the virtual environment creation, you can use\n`--installer=uv`. You can get a Python wheel for `uv` with the `[uv]` extra.\nCombining both suggestions yields the following:\n\n```console\n$ pipx run build[uv] --installer=uv\n```\n\n#### cibuildwheel\n\nIf you are using [cibuildwheel][], build is integrated and can be use with either (in your `pyproject.toml`):\n\n```toml\n[tool.cibuildwheel]\nbuild-frontend = \"build\"\n```\n\nor\n\n```toml\n[tool.cibuildwheel]\nbuild-frontend = \"build[uv]\"\n```\n\n(Be sure to pre-install uv before running cibuildwheel for this one!)\n\n### Code of Conduct\n\nEveryone interacting in the build's codebase, issue trackers, chat rooms, and mailing lists is expected to follow\nthe [PSF Code of Conduct].\n\n[psf code of conduct]: https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md\n[pipx]: https://pipx.pypa.io\n[uv]: https://docs.astral.sh/uv/\n[cibuildwheel]: https://cibuildwheel.pypa.io\n",
+      "content_sha256": "2f47dcf97955b668800c20eb97f9b3c5b7fdbddd03045ec4fb56b3d3934588c4",
+      "provenance": {
+        "member": "public/workspace/README.md",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "8ba785cf759a1d2eaa7d7f2b1d8a8e4c761a35db9dcb150e1563ff0301eb4b4d",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member README.md"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "8ba785cf759a1d2eaa7d7f2b1d8a8e4c761a35db9dcb150e1563ff0301eb4b4d"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/codecov.yml",
+      "encoding": "utf8_text",
+      "content": "coverage:\n  status:\n    patch:\n      default:\n        informational: true\ncomment: false\n",
+      "content_sha256": "daa05748c130d98491e9d04739fcc854b3c7a84e307ca81de635aa3b47aca758",
+      "provenance": {
+        "member": "public/workspace/codecov.yml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "33110f5ed82090cd96901cc47b2ca10cebd83115860ac86a259a97cc65a24254",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member codecov.yml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "33110f5ed82090cd96901cc47b2ca10cebd83115860ac86a259a97cc65a24254"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/api.rst",
+      "encoding": "utf8_text",
+      "content": "API Documentation\n=================\n\n``build`` module\n----------------\n\n.. automodule:: build\n   :members:\n   :undoc-members:\n   :show-inheritance:\n\n``build.env`` module\n--------------------\n\n.. automodule:: build.env\n   :members:\n   :undoc-members:\n   :show-inheritance:\n\n``build.util`` module\n---------------------\n\n.. automodule:: build.util\n   :members:\n   :undoc-members:\n   :show-inheritance:\n",
+      "content_sha256": "6d9db570ab0b0a1ed8f4ff2ebab0245f8c6147c770f5c60d306a1556e28de7d6",
+      "provenance": {
+        "member": "public/workspace/docs/api.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e4910c6e46ffac75429f8e73d8d1c2217da3148d5f6c5614713a06937cbcfc1e",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/api.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e4910c6e46ffac75429f8e73d8d1c2217da3148d5f6c5614713a06937cbcfc1e"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/changelog.rst",
+      "encoding": "utf8_text",
+      "content": ".. include:: ../CHANGELOG.rst\n",
+      "content_sha256": "7edf465cdfc27a1fe4b644d396b5a1718b9a3df1b66f3af2f46e9f0e5814685b",
+      "provenance": {
+        "member": "public/workspace/docs/changelog.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "bd8b3e8b5551105b987eb3f26cc72889cf471457ed78d12d93870ab39e1ec311",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/changelog.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "bd8b3e8b5551105b987eb3f26cc72889cf471457ed78d12d93870ab39e1ec311"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/conf.py",
+      "encoding": "utf8_text",
+      "content_sha256": "0825058584085cb51e25c603fc6aadcf0fe538d966f098924e42db4fb007b3de",
+      "provenance": {
+        "member": "public/workspace/docs/conf.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "020926dd8e612901ddfff2ce79b59e9174a0d87f2c81c579afdc6cabb8f2c6cf",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/conf.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "020926dd8e612901ddfff2ce79b59e9174a0d87f2c81c579afdc6cabb8f2c6cf"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/docs/conf.py",
+      "availability": "included",
+      "sha256": "020926dd8e612901ddfff2ce79b59e9174a0d87f2c81c579afdc6cabb8f2c6cf"
+    },
+    {
+      "name": "public/workspace/docs/differences.rst",
+      "encoding": "utf8_text",
+      "content": "============================\nDifferences from other tools\n============================\n\n``pep517.build``\n----------------\n\nbuild implements a CLI tailored to end users.\n\n``pep517.build`` contained a proof-of-concept of a :pep:`517`\nfrontend. It *\"implement[ed] essentially the simplest possible frontend\ntool, to exercise and illustrate how the core functionality can be\nused\"*. It has since been `deprecated and is scheduled for removal`_.\n\n``setup.py sdist bdist_wheel``\n------------------------------\n\nbuild is roughly the equivalent of ``setup.py sdist bdist_wheel`` but\nwith :pep:`517` support, allowing use with projects that don't use setuptools.\n\n.. _deprecated and is scheduled for removal: https://github.com/pypa/pep517/pull/83\n\nCustom Behaviors\n----------------\n\nFallback Backend\n^^^^^^^^^^^^^^^^\n\nAs recommended in :pep:`517`, if no backend is specified, ``build`` will\nfallback to ``setuptools.build_meta:__legacy__``.\n",
+      "content_sha256": "bd54305f5a809d7903231c57b385b076a8e6147d6fae273ebd0253904de286e7",
+      "provenance": {
+        "member": "public/workspace/docs/differences.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "34025e1c5fb0358a35651fb4b768610baa269d57802bfb615fb19885c3b26ecc",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/differences.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "34025e1c5fb0358a35651fb4b768610baa269d57802bfb615fb19885c3b26ecc"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/index.rst",
+      "encoding": "utf8_text",
+      "content": ":hide-toc:\n\n*****\nbuild\n*****\n\nA simple, correct Python packaging :std:term:`build frontend <Build Frontend>`.\n\nbuild manages ``pyproject.toml``-based builds, invoking\n:std:term:`build-backend <Build Backend>` hooks as appropriate to build a\n:std:term:`distribution package <Distribution Package>`.\nIt is a simple build tool and does not perform any dependency management.\n\n.. sphinx_argparse_cli::\n  :module: build.__main__\n  :func: main_parser\n  :prog: python -m build\n  :title: python -m build\n  :usage_width: 97\n\n.. note::\n\n   A ``pyproject-build`` CLI script is also available, so that tools such as pipx_\n   can use it.\n\nBy default build will build the package in an isolated\nenvironment, but this behavior can be disabled with ``--no-isolation``.\n\n.. toctree::\n   :hidden:\n\n   mission\n   differences\n\n.. toctree::\n   :caption: Usage\n   :hidden:\n\n   installation\n   changelog\n   api\n\n.. toctree::\n   :caption: Contributing\n   :hidden:\n\n   test_suite\n   release\n\n.. toctree::\n   :caption: Project Links\n   :hidden:\n\n   Source Code <https://github.com/pypa/build/>\n   Issue Tracker <https://github.com/pypa/build/issues>\n\n.. _pipx: https://github.com/pipxproject/pipx\n",
+      "content_sha256": "d9b600bde7832c2b7ec5b0797ff2e626711f286fc01d1890b65355a6322832f2",
+      "provenance": {
+        "member": "public/workspace/docs/index.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "125491576027768199bc38600e1039aeda64d31fbe5750a509365959522c9282",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/index.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "125491576027768199bc38600e1039aeda64d31fbe5750a509365959522c9282"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/installation.rst",
+      "encoding": "utf8_text",
+      "content": "============\nInstallation\n============\n\n``build`` can be installed via `pip`_ or an equivalent:\n\n.. code-block:: sh\n\n   $ pip install build\n\nYou can also check out the latest `git tag`_, download a tarball_ from GitHub, or\nmanually fetch the artifacts from the `project page`_ on PyPI. `Attestations\n<https://github.com/pypa/build/attestations>`_ are available after 1.2.1 and\ncan be verified with the ``gh`` CLI tool:\n\n.. code-block:: sh\n\n   $ python -m pip --no-cache-dir download --no-deps build\n   $ gh attestation verify build*.whl --repo pypa/build\n\nBuild plans to support `PEP 740 <https://peps.python.org/pep-0740>`_ if\naccepted.\n\n.. tip::\n   If you prefer, or are already using virtualenv_ in your workflow, you can\n   install ``build`` with the optional ``virtualenv`` dependency:\n\n   .. code-block:: sh\n\n      $ pip install 'build[virtualenv]'\n\n   this way, ``build`` will use virtualenv_ for isolation, instead of venv_.\n   This can be particularly useful, for example, when using automation tools\n   that rely on virtualenv_, such as tox_, or when your operating system's\n   Python package does not include venv_ in the standard installation (such as\n   some versions of Ubuntu).\n\n   There is also a ``uv`` extra, which can be used for ``--installer=uv`` if\n   you don't have another install of ``uv`` available.\n\nBootstrapping\n=============\n\nThis package can build itself only with the ``tomli`` (can be omitted in Python 3.11+)\nand ``pyproject-hooks`` dependencies.\nThe ``--skip-dependency-check`` flag should be used in this case.\n\nCompatibility\n=============\n\n``build`` is verified to be compatible with the following Python\nversions:\n\n- 3.8\n- 3.9\n- 3.10\n- 3.11\n- 3.12\n- PyPy3\n\n\n.. _pipx: https://github.com/pipxproject/pipx\n.. _pip: https://github.com/pypa/pip\n.. _PyPI: https://pypi.org/\n\n.. _tox: https://tox.readthedocs.org/\n.. _virtualenv: https://virtualenv.pypa.io\n.. _venv: https://docs.python.org/3/library/venv.html\n\n.. _tarball: https://github.com/pypa/build/releases\n.. _git tag: https://github.com/pypa/build/tags\n.. _project page: https://pypi.org/project/build/\n\n.. _tomli: https://github.com/hukkin/tomli\n\n\n.. |3DCE51D60930EBA47858BA4146F633CBB0EB4BF2| replace:: ``3DCE51D60930EBA47858BA4146F633CBB0EB4BF2``\n.. _3DCE51D60930EBA47858BA4146F633CBB0EB4BF2: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3dce51d60930eba47858ba4146f633cbb0eb4bf2\n",
+      "content_sha256": "13ba95f3ac489441815a87f318719ce9c6cdd226b08d3769d69865bc2a225c4a",
+      "provenance": {
+        "member": "public/workspace/docs/installation.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "c6fcd7a9c032c7c91b0504d38b3e0bd569ebc0a49eb1d9551cb02a4d5c44e5ad",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/installation.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "c6fcd7a9c032c7c91b0504d38b3e0bd569ebc0a49eb1d9551cb02a4d5c44e5ad"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/mission.rst",
+      "encoding": "utf8_text",
+      "content": "=================\nMission Statement\n=================\n\nIn the Python ecosystem, the build system tools and the package management\nare very intertwined. While it might be useful for user to be able to access\nall this capabilities in a single project (such as pip_), there are several\nuse cases where this is not desirable. The main being custom environments\n(outside PyPI_) or situations where the user does its own package management,\nsuch as Linux distributions.\n\nThis project aims to fit the \"building packages hole\" for such use-cases in\n:pep:`517`/:pep:`518` workflows.\n\nAs it is intended to be used by users that do their own package management,\nwe will try to keep dependencies to a minimum, in order to try make\nbootstrapping easier.\n\n.. _pip: https://github.com/pypa/pip\n.. _PyPI: https://pypi.org/\n",
+      "content_sha256": "73a40d8da957376ce8ce264c0ab52c5be0bd8e3edf6a4a6732f77d983659c1db",
+      "provenance": {
+        "member": "public/workspace/docs/mission.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "869ce5a45bff788a5c17dec71d2f33e0c0c76d2bf5ae02e0ee65d893891cf5a3",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/mission.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "869ce5a45bff788a5c17dec71d2f33e0c0c76d2bf5ae02e0ee65d893891cf5a3"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/release.rst",
+      "encoding": "utf8_text",
+      "content": "***************\nRelease Process\n***************\n\nYou may release the project by following these steps:\n\n#. Bump the version ``src/build/__init__.py``\n#. Update ``CHANGELOG.rst`` with the new version and current date\n#. Make a release commit with the changes made above\n    - The commit message should follow the ``release X.Y.Z`` format\n#. Make a signed tag (``git tag --sign X.Y.Z``)\n    - The tag title should follow the ``build X.Y.Z`` format\n    - The tag body should be a plaintext version of the changelog for the current\n      release\n#. Push the commit and tag to the repository (``git push`` and ``git push --tags``)\n#. Make a release on GitHub or with the ``gh`` CLI tool. Copy the release notes\n   into the release.\n\nIf you have any questions, please look at previous releases and/or ping the\nother maintainers.\n",
+      "content_sha256": "3ea36d0609971c4efd19faf7b62c5cc8cf2000223a5df89ba1156ebf51f1a27c",
+      "provenance": {
+        "member": "public/workspace/docs/release.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "675c5c82376c54d24e7035666fc8f746d02abfda62d591e8f9b8fb8b22ebfd20",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/release.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "675c5c82376c54d24e7035666fc8f746d02abfda62d591e8f9b8fb8b22ebfd20"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/docs/test_suite.rst",
+      "encoding": "utf8_text",
+      "content": "**********\nTest Suite\n**********\n\nDue to its nature, ``build`` has a somewhat complex test suite, which we will\ntry to go through in this document.\n\nFirstly, there are two set of tests, unit tests and integration tests. In unit\ntests, we test the actual code implementation. In integration tests, we test\n``build`` on a few real world projects; this is mostly a sanity test.\n\nIntegration tests take a long time to run, and are not very helpful tracking\ndown issues, so they are **disabled by default**. They can be enabled by passing\neither ``--run-integration`` or ``--only-integration`` arguments to pytest,\nwhere the latter will disable the unit tests and only run the integration ones.\nEven though these tests are disabled by default, they will be run in CI,\nwhere test suite run durations are not a big issue.\n\nTo run the test suite we use ``tox``, which automates running the test suite on\ndifferent environments:\n\n\n.. code-block:: console\n\n     tox\n\n\nYou can find out more about how to run ``tox`` and its arguments in the\n`tox documentation`_.\n\nWe have a fairly large environment matrix. We run tests for all supported Python\nversions and implementations, and with the module being invoked from path,\nsdist install, or wheel install. Additionally, we have an environment for type\nchecking, and one to produce the documentation. There are some other extra\nenvironments, like checking the code with the minimum version of each\ndependency.\n\nSome examples commands for this project:\n  - Run type checking: ``tox -e type``\n  - Only run unit tests against Python 3.9: ``tox -e py39``\n  - Run both unit and integration tests: ``tox -- --run-integration``\n  - Only run integration tests: ``tox -- --only-integration``\n  - Only run integration tests with parallel tasks: ``tox -- -n auto --only-integration``\n  - Only run unit tests against Python 3.9 with the module installed via wheel: ``tox -e py39-wheel``\n\n\nWe have CI testing, where we the test suite across all supported operating\nsystems, and have test coverage reports.\n\n\n.. _tox documentation: https://tox.readthedocs.io/\n",
+      "content_sha256": "d339dc23fb84c54dd77ed70200dce7e3966e77d7b670c1f9aefbe0960540696f",
+      "provenance": {
+        "member": "public/workspace/docs/test_suite.rst",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "0d97a09d8161b600b7facc466dfc06a352c9b1147eaa901151d5300a381f8135",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member docs/test_suite.rst"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "0d97a09d8161b600b7facc466dfc06a352c9b1147eaa901151d5300a381f8135"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = [\"flit-core >= 3.8\"]\nbuild-backend = \"flit_core.buildapi\"\n\n[project]\nname = \"build\"\ndescription = \"A simple, correct Python build frontend\"\nreadme = \"README.md\"\nrequires-python = \">= 3.8\"\nlicense.file = \"LICENSE\"\nauthors = [\n  { name = \"Filipe Laíns\", email = \"lains@riseup.net\" },\n  { name = \"Bernát Gábor\", email = \"gaborjbernat@gmail.com\" },\n  { name = \"layday\", email = \"layday@protonmail.com\" },\n  { name = \"Henry Schreiner\", email = \"henryschreineriii@gmail.com\" },\n]\nclassifiers = [\n  \"License :: OSI Approved :: MIT License\",\n  \"Programming Language :: Python :: 3\",\n  \"Programming Language :: Python :: 3 :: Only\",\n  \"Programming Language :: Python :: 3.8\",\n  \"Programming Language :: Python :: 3.9\",\n  \"Programming Language :: Python :: 3.10\",\n  \"Programming Language :: Python :: 3.11\",\n  \"Programming Language :: Python :: 3.12\",\n  \"Programming Language :: Python :: Implementation :: CPython\",\n  \"Programming Language :: Python :: Implementation :: PyPy\",\n]\nurls.changelog = \"https://build.pypa.io/en/stable/changelog.html\"\nurls.homepage = \"https://build.pypa.io\"\nurls.issues = \"https://github.com/pypa/build/issues\"\nurls.source = \"https://github.com/pypa/build\"\n# Version read from __version__ field in __init__.py by Flit\ndynamic = [\"version\"]\ndependencies = [\n  \"packaging >= 19.1\",\n  \"pyproject_hooks\",\n  # not actually a runtime dependency, only supplied as there is not \"recommended dependency\" support\n  'colorama; os_name == \"nt\"',\n  'importlib-metadata >= 4.6; python_full_version < \"3.10.2\"',  # Not required for 3.8+, but fixes a stdlib bug\n  'tomli >= 1.1.0; python_version < \"3.11\"',\n]\n\n[project.optional-dependencies]\ndocs = [\n  \"furo >= 2023.08.17\",\n  \"sphinx ~= 7.0\",\n  \"sphinx-argparse-cli >= 1.5\",\n  \"sphinx-autodoc-typehints >= 1.10\",\n  \"sphinx-issues >= 3.0.0\",\n]\ntest = [\n  \"build[uv, virtualenv]\",\n  \"filelock >= 3\",\n  \"pytest >= 6.2.4\",\n  \"pytest-cov >= 2.12\",\n  \"pytest-mock >= 2\",\n  \"pytest-rerunfailures >= 9.1\",\n  \"pytest-xdist >= 1.34\",\n  \"wheel >= 0.36.0\",\n  'setuptools >= 42.0.0; python_version < \"3.10\"',\n  'setuptools >= 56.0.0; python_version == \"3.10\"',\n  'setuptools >= 56.0.0; python_version == \"3.11\"',\n  'setuptools >= 67.8.0; python_version >= \"3.12\"',\n]\ntyping = [\n  \"build[uv]\",\n  \"importlib-metadata >= 5.1\",\n  \"mypy ~= 1.9.0\",\n  \"tomli\",\n  \"typing-extensions >= 3.7.4.3\",\n]\nuv = [\n  \"uv >= 0.1.18\",\n]\nvirtualenv = [\n  \"virtualenv >= 20.0.35\",\n]\n\n[project.scripts]\npyproject-build = \"build.__main__:entrypoint\"\n\n[project.entry-points.\"pipx.run\"]\nbuild = \"build.__main__:entrypoint\"\n\n[tool.flit.sdist]\ninclude = [\"tests/\", \".gitignore\", \"CHANGELOG.rst\", \"docs/\", \".dockerignore\", \"tox.ini\"]\nexclude = [\"**/__pycache__\", \"docs/_build\", \"**/*.egg-info\", \"tests/packages/*/build\"]\n\n\n[tool.coverage.run]\nsource = [\n  \"build\",\n  \"tests\",\n]\n\n[tool.coverage.report]\nexclude_also = [\n  '^\\s*raise NotImplementedError\\b',\n  \"if typing.TYPE_CHECKING:\",\n]\n\n[tool.coverage.paths]\nbuild = [\n  \"src\",\n  \"*/site-packages\",\n  '*\\site-packages',\n]\n\n[tool.coverage.html]\nshow_contexts = true\n\n[tool.pytest.ini_options]\nminversion = \"6.0\"\naddopts = [\"--strict-config\", \"--strict-markers\"]\nlog_cli_level = \"info\"\ntestpaths = [\"tests\"]\nxfail_strict = true\njunit_family = \"xunit2\"\nnorecursedirs = \"tests/integration/*\"\nmarkers = [\n  \"contextvars\",\n  \"isolated\",\n  \"pypy3323bug\",\n  \"network\",\n]\nfilterwarnings = [\n  \"error\",\n  \"ignore:path is deprecated.:DeprecationWarning\",\n  \"ignore:The --rsyncdir command line argument and rsyncdirs config variable are deprecated.:DeprecationWarning\",\n  \"default:Python 3.14 will, by default, filter extracted tar archives:DeprecationWarning\",\n]\n\n[tool.mypy]\nfiles = \"src\"\npython_version = \"3.8\"\nstrict = true\nshow_error_codes = true\nenable_error_code = [\"ignore-without-code\", \"truthy-bool\", \"redundant-expr\"]\n\n[[tool.mypy.overrides]]\nmodule = [\n  \"colorama\",   # Optional dependency\n  \"virtualenv\", # Optional dependency\n]\nignore_missing_imports = true\n\n[tool.ruff]\nexclude = [\n  \"tests/packages/*/pyproject.toml\",\n  \"tests/packages/test-bad-syntax\",\n]\nline-length = 127\n\n[tool.ruff.format]\nquote-style = \"single\"\n\n[tool.ruff.lint]\nextend-select = [\n  \"B\",    # flake8-bugbear\n  \"C4\",   # flake8-comprehensions\n  \"C9\",   # mccabe\n  \"I\",    # isort\n  \"PGH\",  # pygrep-hooks\n  \"RUF\",  # ruff\n  \"UP\",   # pyupgrade\n  \"W\",    # pycodestyle\n  \"YTT\",  # flake8-2020\n  \"TRY\",  # tryceratops\n  \"EM\",   # flake8-errmsg\n]\n\n[tool.ruff.lint.mccabe]\nmax-complexity = 10\n\n[tool.ruff.lint.isort]\nlines-between-types = 1\nlines-after-imports = 2\n\n[tool.check-wheel-contents]\nignore = [\n  \"W005\",  # We _are_ build\n]\n\n[tool.bumpversion]\ncurrent_version = \"1.0.0\"\n\n[[tool.bumpversion.files]]\nfilename = \"pyproject.toml\"\nsearch = 'version = \"{current_version}\"'\n\n[[tool.bumpversion.files]]\nfilename = \"src/build/__init__.py\"\nsearch = \"__version__ = '{current_version}'\"\n",
+      "content_sha256": "b1faa7b0a8a0c72d33022b8ec0d2be30bb77482e5b054de45495149fdade14eb",
+      "provenance": {
+        "member": "public/workspace/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "095cac0d7ded226d259a06c88805ccd4a588956a48c73604cf6bd7f9cda3c2bd",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "095cac0d7ded226d259a06c88805ccd4a588956a48c73604cf6bd7f9cda3c2bd"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/src/build/__init__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "f24964a80d00731d18cbda696338e030a91ac7982da415f69641a853509c7584",
+      "provenance": {
+        "member": "public/workspace/src/build/__init__.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "57e92cc94355f4d6adef910b5c63099c858ab6f30e53d65485dfe9c1ed211406",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/__init__.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "57e92cc94355f4d6adef910b5c63099c858ab6f30e53d65485dfe9c1ed211406"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/__init__.py",
+      "availability": "included",
+      "sha256": "57e92cc94355f4d6adef910b5c63099c858ab6f30e53d65485dfe9c1ed211406"
+    },
+    {
+      "name": "public/workspace/src/build/__main__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "1f4cf8a1f10cb8ae0f5ff0309c2d95984040ebb91b34d202f9d51d753c6a7571",
+      "provenance": {
+        "member": "public/workspace/src/build/__main__.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "6b75a3d50776b3194a32dfd0cac65064b8e1939befdd4a3812b8f8ec9cc97f88",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/__main__.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "6b75a3d50776b3194a32dfd0cac65064b8e1939befdd4a3812b8f8ec9cc97f88"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/__main__.py",
+      "availability": "included",
+      "sha256": "6b75a3d50776b3194a32dfd0cac65064b8e1939befdd4a3812b8f8ec9cc97f88"
+    },
+    {
+      "name": "public/workspace/src/build/_builder.py",
+      "encoding": "utf8_text",
+      "content_sha256": "e56a20f67b70099746674e60eaee8b14b66ebc8fd79bedf9e4a85c95235094c0",
+      "provenance": {
+        "member": "public/workspace/src/build/_builder.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "41d9182af07e6e129bd1dda4bb659e38919a92e77863849af862ab6db8ab4943",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_builder.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "41d9182af07e6e129bd1dda4bb659e38919a92e77863849af862ab6db8ab4943"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_builder.py",
+      "availability": "included",
+      "sha256": "41d9182af07e6e129bd1dda4bb659e38919a92e77863849af862ab6db8ab4943"
+    },
+    {
+      "name": "public/workspace/src/build/_compat/__init__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "provenance": {
+        "member": "public/workspace/src/build/_compat/__init__.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_compat/__init__.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_compat/__init__.py",
+      "availability": "included",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "public/workspace/src/build/_compat/importlib.py",
+      "encoding": "utf8_text",
+      "content_sha256": "e608abf266cd91ad1d86062d5e22adf9d30647e7c90990976eae05b5413b5507",
+      "provenance": {
+        "member": "public/workspace/src/build/_compat/importlib.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "99d518627e5c89abc143acc513eda08450e8b4a642e10b9f6ca3323e0e61dd62",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_compat/importlib.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "99d518627e5c89abc143acc513eda08450e8b4a642e10b9f6ca3323e0e61dd62"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_compat/importlib.py",
+      "availability": "included",
+      "sha256": "99d518627e5c89abc143acc513eda08450e8b4a642e10b9f6ca3323e0e61dd62"
+    },
+    {
+      "name": "public/workspace/src/build/_compat/tarfile.py",
+      "encoding": "utf8_text",
+      "content_sha256": "6a8a68842d0921ece0d412c9ac1657ec842e95f8a3b2b49bfe3b47534d78ec47",
+      "provenance": {
+        "member": "public/workspace/src/build/_compat/tarfile.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "f3eb039db1bef666793ac99254f02bc44e8a23a74f7b4c17db27f87ad0d2ab19",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_compat/tarfile.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "f3eb039db1bef666793ac99254f02bc44e8a23a74f7b4c17db27f87ad0d2ab19"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_compat/tarfile.py",
+      "availability": "included",
+      "sha256": "f3eb039db1bef666793ac99254f02bc44e8a23a74f7b4c17db27f87ad0d2ab19"
+    },
+    {
+      "name": "public/workspace/src/build/_compat/tomllib.py",
+      "encoding": "utf8_text",
+      "content_sha256": "510acf1307bb9d89a72b9c667cbd673a236713cb5eb8247538ca7506b7dce39f",
+      "provenance": {
+        "member": "public/workspace/src/build/_compat/tomllib.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "253faaf5f06efef3ade1f3d62a1d9b20abdf928eb7df3ffbe05fd33ff635edcb",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_compat/tomllib.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "253faaf5f06efef3ade1f3d62a1d9b20abdf928eb7df3ffbe05fd33ff635edcb"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_compat/tomllib.py",
+      "availability": "included",
+      "sha256": "253faaf5f06efef3ade1f3d62a1d9b20abdf928eb7df3ffbe05fd33ff635edcb"
+    },
+    {
+      "name": "public/workspace/src/build/_ctx.py",
+      "encoding": "utf8_text",
+      "content_sha256": "ef596649b9250bc751b776724611c6a98e1d39e991e1ee81298eaa1d926a9a67",
+      "provenance": {
+        "member": "public/workspace/src/build/_ctx.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "4b5ac80eeb2607068e494470a8d3010012a6c955d4c21cc14c303c6d9a6abc66",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_ctx.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "4b5ac80eeb2607068e494470a8d3010012a6c955d4c21cc14c303c6d9a6abc66"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_ctx.py",
+      "availability": "included",
+      "sha256": "4b5ac80eeb2607068e494470a8d3010012a6c955d4c21cc14c303c6d9a6abc66"
+    },
+    {
+      "name": "public/workspace/src/build/_exceptions.py",
+      "encoding": "utf8_text",
+      "content_sha256": "9c309511310e5c3a7d1fb21391471f21e2ca4e61c50db56b7bd14764c116e8ad",
+      "provenance": {
+        "member": "public/workspace/src/build/_exceptions.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "971118af8d9e1bec207cb6dc321964b3871cd2ef8fdf330cf2c6d6ada20dc08e",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_exceptions.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "971118af8d9e1bec207cb6dc321964b3871cd2ef8fdf330cf2c6d6ada20dc08e"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_exceptions.py",
+      "availability": "included",
+      "sha256": "971118af8d9e1bec207cb6dc321964b3871cd2ef8fdf330cf2c6d6ada20dc08e"
+    },
+    {
+      "name": "public/workspace/src/build/_types.py",
+      "encoding": "utf8_text",
+      "content_sha256": "fba9b146649160ffda2ad3cc1f6ac421310052b1650931c4ca947879a015bec8",
+      "provenance": {
+        "member": "public/workspace/src/build/_types.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "89fdbe23fd05d47196861b9f66a662043bc077f9e208c48a687026587508b1e8",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_types.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "89fdbe23fd05d47196861b9f66a662043bc077f9e208c48a687026587508b1e8"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_types.py",
+      "availability": "included",
+      "sha256": "89fdbe23fd05d47196861b9f66a662043bc077f9e208c48a687026587508b1e8"
+    },
+    {
+      "name": "public/workspace/src/build/_util.py",
+      "encoding": "utf8_text",
+      "content_sha256": "8621906fe354967e5da53b3be5f51648cc14082c9a01a560ac00eab0099856a3",
+      "provenance": {
+        "member": "public/workspace/src/build/_util.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "f879d7dec66f62eb660a2ad4024f0a50e3e17dbdc4893eb8deda96a72e926d0f",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/_util.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "f879d7dec66f62eb660a2ad4024f0a50e3e17dbdc4893eb8deda96a72e926d0f"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/_util.py",
+      "availability": "included",
+      "sha256": "f879d7dec66f62eb660a2ad4024f0a50e3e17dbdc4893eb8deda96a72e926d0f"
+    },
+    {
+      "name": "public/workspace/src/build/env.py",
+      "encoding": "utf8_text",
+      "content_sha256": "2653eda6b9ce5e27da5bccf6dd6757e848a52e9306d9ab93e4ca47110498ced8",
+      "provenance": {
+        "member": "public/workspace/src/build/env.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "a79acfb9070e85069102db241aec1cdef3f5c6c64104db10ac159f7e90aee23b",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/env.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "a79acfb9070e85069102db241aec1cdef3f5c6c64104db10ac159f7e90aee23b"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/env.py",
+      "availability": "included",
+      "sha256": "a79acfb9070e85069102db241aec1cdef3f5c6c64104db10ac159f7e90aee23b"
+    },
+    {
+      "name": "public/workspace/src/build/py.typed",
+      "encoding": "utf8_text",
+      "content": "",
+      "content_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "provenance": {
+        "member": "public/workspace/src/build/py.typed",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/py.typed"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/src/build/util.py",
+      "encoding": "utf8_text",
+      "content_sha256": "43a6bd110665623950e060b2a84748b5355693b324bb7ca42a89a078980a6141",
+      "provenance": {
+        "member": "public/workspace/src/build/util.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "1effc520c999999229529ec124ed2f5918da517baf5d363ffd5de1d372bc1a44",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member src/build/util.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "1effc520c999999229529ec124ed2f5918da517baf5d363ffd5de1d372bc1a44"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/src/build/util.py",
+      "availability": "included",
+      "sha256": "1effc520c999999229529ec124ed2f5918da517baf5d363ffd5de1d372bc1a44"
+    },
+    {
+      "name": "public/workspace/tests/conftest.py",
+      "encoding": "utf8_text",
+      "content_sha256": "baff613f61e95ecc4165c23a71e67c7e3a090a409a657e78916d656eac98a38b",
+      "provenance": {
+        "member": "public/workspace/tests/conftest.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "fd6584c5d0ddd6cf5545bb3ab55b451d422900b940a66caeafcfeeaa3c8aa5c5",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/conftest.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "fd6584c5d0ddd6cf5545bb3ab55b451d422900b940a66caeafcfeeaa3c8aa5c5"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/conftest.py",
+      "availability": "included",
+      "sha256": "fd6584c5d0ddd6cf5545bb3ab55b451d422900b940a66caeafcfeeaa3c8aa5c5"
+    },
+    {
+      "name": "public/workspace/tests/constraints.txt",
+      "encoding": "utf8_text",
+      "content": "importlib-metadata==4.6\npackaging==19.1\npyproject_hooks==1.0\nsetuptools==42.0.0; python_version < \"3.10\"\nsetuptools==56.0.0; python_version == \"3.10\"\nsetuptools==56.0.0; python_version == \"3.11\"\nsetuptools==67.8.0; python_version >= \"3.12\"\ntomli==1.1.0\n# virtualenv==20.0.35\nwheel==0.36.0\n",
+      "content_sha256": "893467a00ddc8765b2787fed7ec0481387b06487aea0092b0067978de989e97c",
+      "provenance": {
+        "member": "public/workspace/tests/constraints.txt",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "3130af70de84ba73c732d08c2deb86ced4d4b3869cb70e9599bfed3edca92294",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/constraints.txt"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "3130af70de84ba73c732d08c2deb86ced4d4b3869cb70e9599bfed3edca92294"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/inline/build.py",
+      "encoding": "utf8_text",
+      "content_sha256": "7c782f3bdd78ba3578814aa35341295ad1eb82910296979b4e873021f03b2d78",
+      "provenance": {
+        "member": "public/workspace/tests/packages/inline/build.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "0208901bae95fe30fc0be3d8ba49aa82a5dfc895f6e19eac6b857511dbb50d30",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/inline/build.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "0208901bae95fe30fc0be3d8ba49aa82a5dfc895f6e19eac6b857511dbb50d30"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/inline/build.py",
+      "availability": "included",
+      "sha256": "0208901bae95fe30fc0be3d8ba49aa82a5dfc895f6e19eac6b857511dbb50d30"
+    },
+    {
+      "name": "public/workspace/tests/packages/inline/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = []\nbuild-backend = \"build\"\nbackend-path = [\".\"]\n",
+      "content_sha256": "624a84d93d7002a683526c0e23bfd047abc90224021a3eac55e6455f17eb8e46",
+      "provenance": {
+        "member": "public/workspace/tests/packages/inline/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "efdcaf3a4ab1fb2500f1e41b96f2ee8f5ed9d60ac7bc8c9f6e0b7a78e41142bc",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/inline/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "efdcaf3a4ab1fb2500f1e41b96f2ee8f5ed9d60ac7bc8c9f6e0b7a78e41142bc"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/legacy/legacy/__init__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "a19f34b67f3ccff6e88980ff5b038eed942d7187a92b87b637c2ab0680a06629",
+      "provenance": {
+        "member": "public/workspace/tests/packages/legacy/legacy/__init__.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "9a1b01fcc043c4e135acc55d52b86ced11dd835f99ec5df9491e2237c2512e3a",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/legacy/legacy/__init__.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "9a1b01fcc043c4e135acc55d52b86ced11dd835f99ec5df9491e2237c2512e3a"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/legacy/legacy/__init__.py",
+      "availability": "included",
+      "sha256": "9a1b01fcc043c4e135acc55d52b86ced11dd835f99ec5df9491e2237c2512e3a"
+    },
+    {
+      "name": "public/workspace/tests/packages/legacy/setup.py",
+      "encoding": "utf8_text",
+      "content_sha256": "e8324687d7c6616cf088ace13c89e14c3aa5bd207345001db9bcad6b63ecfe7e",
+      "provenance": {
+        "member": "public/workspace/tests/packages/legacy/setup.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "0109e3f97ac3b08465dc14ecabe16473dfe0acd16871c64afef79a72423af456",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/legacy/setup.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "0109e3f97ac3b08465dc14ecabe16473dfe0acd16871c64afef79a72423af456"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/legacy/setup.py",
+      "availability": "included",
+      "sha256": "0109e3f97ac3b08465dc14ecabe16473dfe0acd16871c64afef79a72423af456"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-bad-backend/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = []\nbuild-backend = \"nonsense_package\"\n",
+      "content_sha256": "f2097d2ae6205d3376e65933eb15636b33d09250365e71677b3eeba83c026f43",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-bad-backend/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "51390014e5c11b7beceb04508a4a98f4e70b12f07117a12f26f3fd8f3256e9b4",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-bad-backend/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "51390014e5c11b7beceb04508a4a98f4e70b12f07117a12f26f3fd8f3256e9b4"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-bad-syntax/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = ['bad' 'syntax']\n",
+      "content_sha256": "da7e838c467aa267381949d33601cee99745e2fb7ef3b7f6b9e7df26ea2e1bed",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-bad-syntax/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "b49b8458106b9242468d66d96e622af6ea7a93734ff6c4e57582f7f1eec41f4b",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-bad-syntax/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "b49b8458106b9242468d66d96e622af6ea7a93734ff6c4e57582f7f1eec41f4b"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-bad-wheel/backend_bad_wheel.py",
+      "encoding": "utf8_text",
+      "content_sha256": "cd50cdfac6b8cc727eaa96695773b5ec8e1d3a913930c2bcaaad1a10a1d58187",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-bad-wheel/backend_bad_wheel.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "3987af3e6125bb8af0526e4d13f97fa69b9e0bad75dbd3581d584e39bf52483f",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-bad-wheel/backend_bad_wheel.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "3987af3e6125bb8af0526e4d13f97fa69b9e0bad75dbd3581d584e39bf52483f"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/test-bad-wheel/backend_bad_wheel.py",
+      "availability": "included",
+      "sha256": "3987af3e6125bb8af0526e4d13f97fa69b9e0bad75dbd3581d584e39bf52483f"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-bad-wheel/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nbuild-backend = 'backend_bad_wheel'\nbackend-path = ['.']\nrequires = ['setuptools >= 42.0.0']\n",
+      "content_sha256": "81641d63de86f2760c145ac97b2e88b427a4fc43e1cc4d09ef8144e5563accfd",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-bad-wheel/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "07caf7532dc076e7d5273692a671efe6ffe219297f3e47a91a7efecf83e17029",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-bad-wheel/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "07caf7532dc076e7d5273692a671efe6ffe219297f3e47a91a7efecf83e17029"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-bad-wheel/setup.cfg",
+      "encoding": "utf8_text",
+      "content": "[metadata]\nname = test_bad_wheel\nversion = 0.0.1\n",
+      "content_sha256": "b7dc4a164d04011b00e601ed1265b01d6773d53f821f39d8bffb0ae52307d49d",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-bad-wheel/setup.cfg",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "0948379d4351106af7fffa526b234d1ee5a9664f4697c5862fe6a497b4d2a95d",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-bad-wheel/setup.cfg"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "0948379d4351106af7fffa526b234d1ee5a9664f4697c5862fe6a497b4d2a95d"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-cant-build-via-sdist/backend_bad_sdist.py",
+      "encoding": "utf8_text",
+      "content_sha256": "8d6fce89e3c1146240cdfa1b40a2271f5d96d74647acef76e692bd2a1ed59ac0",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-cant-build-via-sdist/backend_bad_sdist.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "558a719b92804fc9c40a790227c590cc30cd67ba640bc669323697f386b77675",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-cant-build-via-sdist/backend_bad_sdist.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "558a719b92804fc9c40a790227c590cc30cd67ba640bc669323697f386b77675"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/test-cant-build-via-sdist/backend_bad_sdist.py",
+      "availability": "included",
+      "sha256": "558a719b92804fc9c40a790227c590cc30cd67ba640bc669323697f386b77675"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-cant-build-via-sdist/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nbuild-backend = 'backend_bad_sdist'\nbackend-path = ['.']\nrequires = []\n",
+      "content_sha256": "d2f72afa12e21255cc4d9e05383d266d9010f21a0d67e631ccea7a1005515f88",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-cant-build-via-sdist/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e9aae9e2351b636b375045571dd2543cc28e04a06f29cd6c64b9b5912fb8edb5",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-cant-build-via-sdist/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e9aae9e2351b636b375045571dd2543cc28e04a06f29cd6c64b9b5912fb8edb5"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-cant-build-via-sdist/some-file-that-is-needed-for-build.txt",
+      "encoding": "utf8_text",
+      "content": "",
+      "content_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-cant-build-via-sdist/some-file-that-is-needed-for-build.txt",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-cant-build-via-sdist/some-file-that-is-needed-for-build.txt"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-flit/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = ['flit_core >=2,<3']\nbuild-backend = 'flit_core.buildapi'\n\n[tool.flit.metadata]\nmodule = 'test_flit'\nauthor = 'Filipe Laíns'\nauthor-email = 'lains@archlinux.org'\nclassifiers = [\n    'License :: OSI Approved :: MIT License',\n    'Programming Language :: Python :: 2.7',\n    'Programming Language :: Python :: 3',\n]\n",
+      "content_sha256": "1cb6f1a442d901cb71dcb97e58ec9d410987a0c425f38c54eb09b0e8306a4e8a",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-flit/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "01924824b1b8c256b5f3b96ccf5dd1997a3389459cd7e0d007d7bf577cda0b5c",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-flit/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "01924824b1b8c256b5f3b96ccf5dd1997a3389459cd7e0d007d7bf577cda0b5c"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-flit/test_flit/__init__.py",
+      "encoding": "utf8_text",
+      "content_sha256": "def641d1cd5694eeea90c87cfff22de22046611f437a370824ce296119320520",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-flit/test_flit/__init__.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "04f2bf333c163a40d6c9f7104b710e02d9e7aa7df002aabc6d609ff44e8bc8a5",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-flit/test_flit/__init__.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "04f2bf333c163a40d6c9f7104b710e02d9e7aa7df002aabc6d609ff44e8bc8a5"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/test-flit/test_flit/__init__.py",
+      "availability": "included",
+      "sha256": "04f2bf333c163a40d6c9f7104b710e02d9e7aa7df002aabc6d609ff44e8bc8a5"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-invalid-requirements/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = ['setuptools >= 42.0.0', 'this is invalid']\nbuild-backend = 'setuptools.build_meta'\n",
+      "content_sha256": "2c0613b5759bdd26cc9082c31ba4ccb792a22e635cd8570f90321b0c12f0e887",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-invalid-requirements/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "f19670c67a925c6133c251c6edb84dd7353a2d56234f766013c68ba75562f028",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-invalid-requirements/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "f19670c67a925c6133c251c6edb84dd7353a2d56234f766013c68ba75562f028"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-invalid-requirements/setup.cfg",
+      "encoding": "utf8_text",
+      "content": "[metadata]\nname = test_invalid_requirements\nversion = 1.0.0\n",
+      "content_sha256": "759618d30b82a1206d5332409dac5147c5df7a7fe31f464a7830d6af81b05366",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-invalid-requirements/setup.cfg",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "2824d09269d46f54f2a3a4de31a332d8550e42e10d917e6881d36cde8f044701",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-invalid-requirements/setup.cfg"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "2824d09269d46f54f2a3a4de31a332d8550e42e10d917e6881d36cde8f044701"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-metadata/backend.py",
+      "encoding": "utf8_text",
+      "content_sha256": "b24ca98b07a4c24460eecd647f6d9679b9a614795635a9a246110af1d41152f3",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-metadata/backend.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "6635a53aa1b208e32c4ca2cedbf18337ef5ffdea3f7909a738aff91da9790ae1",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-metadata/backend.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "6635a53aa1b208e32c4ca2cedbf18337ef5ffdea3f7909a738aff91da9790ae1"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/test-metadata/backend.py",
+      "availability": "included",
+      "sha256": "6635a53aa1b208e32c4ca2cedbf18337ef5ffdea3f7909a738aff91da9790ae1"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-metadata/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = []\nbuild-backend = 'backend'\nbackend-path = ['.']\n\n[project]\nname = 'test-metadata'\nversion = '1.0.0'\ndescription = 'hello!'\n\n[tool.black]\nline-length = 127\nskip-string-normalization = true\ntarget-version = ['py39', 'py38', 'py37', 'py36']\n",
+      "content_sha256": "511413a04819a2a3947e7856a425c2764bdf5d8a45e071e4faffc459a1a5aab2",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-metadata/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "05fba0e544d3f23d289d024860e755494907ad1369986512d494f440aa24b175",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-metadata/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "05fba0e544d3f23d289d024860e755494907ad1369986512d494f440aa24b175"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-backend/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = []\n",
+      "content_sha256": "4288df920d5a9fbcb4b9627c26bab8572557b7ec95af0ee9b9329962a6be6b3d",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-backend/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "c33d7e35b0f4745fe1b0bc59725a27025820d8814e92bb6436e0b0d3cc180c19",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-backend/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "c33d7e35b0f4745fe1b0bc59725a27025820d8814e92bb6436e0b0d3cc180c19"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-permission/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "",
+      "content_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-permission/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-permission/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-prepare/backend_no_prepare.py",
+      "encoding": "utf8_text",
+      "content_sha256": "4ff5d7079faf718cf67e6097b163818d259c424839c4b38dd86c4732356550c6",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-prepare/backend_no_prepare.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "0e1d96a1d7ebf0aad0082fd0ab1e42c483e247a7239ee80b5db0294d8be8d62e",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-prepare/backend_no_prepare.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "0e1d96a1d7ebf0aad0082fd0ab1e42c483e247a7239ee80b5db0294d8be8d62e"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/test-no-prepare/backend_no_prepare.py",
+      "availability": "included",
+      "sha256": "0e1d96a1d7ebf0aad0082fd0ab1e42c483e247a7239ee80b5db0294d8be8d62e"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-prepare/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nbuild-backend = 'backend_no_prepare'\nbackend-path = ['.']\nrequires = ['setuptools >= 42.0.0']\n",
+      "content_sha256": "0125ff3c6be17812f435dc1907789c07ffb2919f043bf55db85070201adf3ad1",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-prepare/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "bb720d682b1a3d92bc4f6c4cad143ed51346bc14c872dabc374675e48ff8d417",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-prepare/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "bb720d682b1a3d92bc4f6c4cad143ed51346bc14c872dabc374675e48ff8d417"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-prepare/setup.cfg",
+      "encoding": "utf8_text",
+      "content": "[metadata]\nname = test_no_prepare\nversion = 1.0.0\n",
+      "content_sha256": "586f4234dadd4eb7e25070a89f0a34ab090d99dffcb00a8db2a2a78446d5e57f",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-prepare/setup.cfg",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "fcabe3902c4eb073634eb269ca094b40bd42da6d8cc675b6861028fda01d9b5d",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-prepare/setup.cfg"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "fcabe3902c4eb073634eb269ca094b40bd42da6d8cc675b6861028fda01d9b5d"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-project/empty.txt",
+      "encoding": "utf8_text",
+      "content": "",
+      "content_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-project/empty.txt",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-project/empty.txt"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-no-requires/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nbuild-backend = 'something'\n",
+      "content_sha256": "0aa3add8e5629d0b2f9692c680317a7fd45beba2950a486316cdce14d82e0f6b",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-no-requires/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "3a295e6d24c0e9511764cac3ac7bb00df264561a1ffb15252eb1369f036f2034",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-no-requires/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "3a295e6d24c0e9511764cac3ac7bb00df264561a1ffb15252eb1369f036f2034"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-optional-hooks/hookless_backend.py",
+      "encoding": "utf8_text",
+      "content_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-optional-hooks/hookless_backend.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-optional-hooks/hookless_backend.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/packages/test-optional-hooks/hookless_backend.py",
+      "availability": "included",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-optional-hooks/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = []\nbuild-backend = 'hookless_backend'\nbackend-path = ['.']\n",
+      "content_sha256": "a4e4673821679937a3927abcd35ec58a7f8e04684f3817b7976f3d7a82a22e9b",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-optional-hooks/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "b380e7a7e1100d08acd9f33b9fe6673f94cd0d67e83f15a0cb28eee0c473fc05",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-optional-hooks/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "b380e7a7e1100d08acd9f33b9fe6673f94cd0d67e83f15a0cb28eee0c473fc05"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-setuptools/MANIFEST.in",
+      "encoding": "utf8_text",
+      "content": "include pyproject.toml setup.cfg\n",
+      "content_sha256": "b406f4deda5c3d23dc28f6864d39d13d92abdf47cfeb3e818ed0a6bb72f068e7",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-setuptools/MANIFEST.in",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "9787a801d0af13d6ebfe37db4f6caf0e2e547a8203b7e68730be6cae07fec564",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-setuptools/MANIFEST.in"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "9787a801d0af13d6ebfe37db4f6caf0e2e547a8203b7e68730be6cae07fec564"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-setuptools/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build-system]\nrequires = ['setuptools >= 42.0.0']\nbuild-backend = 'setuptools.build_meta'\n",
+      "content_sha256": "2eed2e14a9af8b55e61a73a7ecaf25874b92d70dfa7dcaaf4da9b9a26a074a8f",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-setuptools/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "67529dd1daf6c45672c2cf974d79f36de2548d66726817110a6648a876f56f64",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-setuptools/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "67529dd1daf6c45672c2cf974d79f36de2548d66726817110a6648a876f56f64"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-setuptools/setup.cfg",
+      "encoding": "utf8_text",
+      "content": "[metadata]\nname = test_setuptools\nversion = 1.0.0\n\n[bdist_wheel]\nuniversal = 1\n",
+      "content_sha256": "c6468598ca050a5043e11c9be6022de123ba37e2d2c5068fd3e4654681742f4d",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-setuptools/setup.cfg",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "bafccd4326523cecc3ffd803a9b16fb4501d700e852dbda9c85f6ac52b0d126e",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-setuptools/setup.cfg"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "bafccd4326523cecc3ffd803a9b16fb4501d700e852dbda9c85f6ac52b0d126e"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/packages/test-typo/pyproject.toml",
+      "encoding": "utf8_text",
+      "content": "[build_sytem]\nrequires = ['setuptools >= 40.8.0']\nbuild-backend = 'setuptools.build_meta'\n",
+      "content_sha256": "dcf51aacd81bee0fab618fb9cdb706fba55dc797ab8c737e0f0b553403590eac",
+      "provenance": {
+        "member": "public/workspace/tests/packages/test-typo/pyproject.toml",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e692d931331e0fb4e5480f721bd1f2c6d4d278f07344c8fa440ea030d501d4d9",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/packages/test-typo/pyproject.toml"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e692d931331e0fb4e5480f721bd1f2c6d4d278f07344c8fa440ea030d501d4d9"
+      },
+      "visibility_during_run": "solver_visible"
+    },
+    {
+      "name": "public/workspace/tests/test_ctx_logger.py",
+      "encoding": "utf8_text",
+      "content_sha256": "d1c5540c4afd42f393e4af323a0646808869f8df588c41a44d1eb5ac4ab8134a",
+      "provenance": {
+        "member": "public/workspace/tests/test_ctx_logger.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "e7032923924cb91f567e823fba24d41fb06988de6196032baaf14ec993304150",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_ctx_logger.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "e7032923924cb91f567e823fba24d41fb06988de6196032baaf14ec993304150"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_ctx_logger.py",
+      "availability": "included",
+      "sha256": "e7032923924cb91f567e823fba24d41fb06988de6196032baaf14ec993304150"
+    },
+    {
+      "name": "public/workspace/tests/test_env.py",
+      "encoding": "utf8_text",
+      "content_sha256": "bbdb77e3dccc080f7ce5ef28d7ecd6e5444e60f2ea6a0620ed0a8b849abdaeac",
+      "provenance": {
+        "member": "public/workspace/tests/test_env.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "fc0e25c47c49b7b9038ef827cff5f382ac92ea43e61c7616a53206a21fb0da29",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_env.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "fc0e25c47c49b7b9038ef827cff5f382ac92ea43e61c7616a53206a21fb0da29"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_env.py",
+      "availability": "included",
+      "sha256": "fc0e25c47c49b7b9038ef827cff5f382ac92ea43e61c7616a53206a21fb0da29"
+    },
+    {
+      "name": "public/workspace/tests/test_integration.py",
+      "encoding": "utf8_text",
+      "content_sha256": "fc9ef845bbbfea4317d46096fbf93eb47aed3cf69988dbf8932019610128b336",
+      "provenance": {
+        "member": "public/workspace/tests/test_integration.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "50fa73a81d144989fe9690e83940b32b8711a70ff14d9215e52b31a272ade1cb",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_integration.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "50fa73a81d144989fe9690e83940b32b8711a70ff14d9215e52b31a272ade1cb"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_integration.py",
+      "availability": "included",
+      "sha256": "50fa73a81d144989fe9690e83940b32b8711a70ff14d9215e52b31a272ade1cb"
+    },
+    {
+      "name": "public/workspace/tests/test_main.py",
+      "encoding": "utf8_text",
+      "content_sha256": "df7a421892a8c75de2490e55a1a99cc09f8fc87dd8d78609a6400e4b0607a1e8",
+      "provenance": {
+        "member": "public/workspace/tests/test_main.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "9c9aa89f92890a7257b111437ddb03f447630f587ca00e89f1d7220947adf839",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_main.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "9c9aa89f92890a7257b111437ddb03f447630f587ca00e89f1d7220947adf839"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_main.py",
+      "availability": "included",
+      "sha256": "9c9aa89f92890a7257b111437ddb03f447630f587ca00e89f1d7220947adf839"
+    },
+    {
+      "name": "public/workspace/tests/test_main_helpers.py",
+      "encoding": "utf8_text",
+      "content_sha256": "4d1fe72443985735ed5e47f11b4e05d639090e0e0352359637ce78163beb83bd",
+      "provenance": {
+        "member": "public/workspace/tests/test_main_helpers.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "6e9f893fb8557d23ddcca4794e42e4b6d655d65b52ee03705f52f22fa97c32fb",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_main_helpers.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "6e9f893fb8557d23ddcca4794e42e4b6d655d65b52ee03705f52f22fa97c32fb"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_main_helpers.py",
+      "availability": "included",
+      "sha256": "6e9f893fb8557d23ddcca4794e42e4b6d655d65b52ee03705f52f22fa97c32fb"
+    },
+    {
+      "name": "public/workspace/tests/test_module.py",
+      "encoding": "utf8_text",
+      "content_sha256": "43e30fcdd4ad38ba2817583fa7fd2bedaa67e8fb479e44d220944579d71997f8",
+      "provenance": {
+        "member": "public/workspace/tests/test_module.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "816d12c1f9c89d75b512cec439f380c204bef8d8be2ae99c3536df2f21763691",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_module.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "816d12c1f9c89d75b512cec439f380c204bef8d8be2ae99c3536df2f21763691"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_module.py",
+      "availability": "included",
+      "sha256": "816d12c1f9c89d75b512cec439f380c204bef8d8be2ae99c3536df2f21763691"
+    },
+    {
+      "name": "public/workspace/tests/test_projectbuilder.py",
+      "encoding": "utf8_text",
+      "content_sha256": "39c1c9ad4e0d293ae2bb90146e18f204866c97495a61bb9f18f6fa40924bacf1",
+      "provenance": {
+        "member": "public/workspace/tests/test_projectbuilder.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "bbaafa4edc675c81e1bde279a338386a0af6381c53d030c4254f0f3c7a2e05d9",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_projectbuilder.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "bbaafa4edc675c81e1bde279a338386a0af6381c53d030c4254f0f3c7a2e05d9"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_projectbuilder.py",
+      "availability": "included",
+      "sha256": "bbaafa4edc675c81e1bde279a338386a0af6381c53d030c4254f0f3c7a2e05d9"
+    },
+    {
+      "name": "public/workspace/tests/test_self_packaging.py",
+      "encoding": "utf8_text",
+      "content_sha256": "ab93208d11974fa005b1a155716eef0e52b430f393445e58c88c1ef8b72365b1",
+      "provenance": {
+        "member": "public/workspace/tests/test_self_packaging.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "7aef3eee96c9f72c371c2eabad1e406302f45be52d5efcf99fb38c2e3f77ad3c",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_self_packaging.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "7aef3eee96c9f72c371c2eabad1e406302f45be52d5efcf99fb38c2e3f77ad3c"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_self_packaging.py",
+      "availability": "included",
+      "sha256": "7aef3eee96c9f72c371c2eabad1e406302f45be52d5efcf99fb38c2e3f77ad3c"
+    },
+    {
+      "name": "public/workspace/tests/test_util.py",
+      "encoding": "utf8_text",
+      "content_sha256": "8417902bb9d3468a6d8d2d0d2da145df300f1086783275b38efc347c49836cff",
+      "provenance": {
+        "member": "public/workspace/tests/test_util.py",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "62858b2b44260c90fb8ec28024984ba0e3311bff3f32d2e2dc872bd25bf2387a",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tests/test_util.py"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "62858b2b44260c90fb8ec28024984ba0e3311bff3f32d2e2dc872bd25bf2387a"
+      },
+      "visibility_during_run": "solver_visible",
+      "path": "resource/public/workspace/tests/test_util.py",
+      "availability": "included",
+      "sha256": "62858b2b44260c90fb8ec28024984ba0e3311bff3f32d2e2dc872bd25bf2387a"
+    },
+    {
+      "name": "public/workspace/tox.ini",
+      "encoding": "utf8_text",
+      "content": "[tox]\nrequires =\n    tox>=4.2\n    virtualenv>=20.0.34\nenv_list =\n    fix\n    type\n    docs\n    path\n    {py312, py311, py310, py39, py38, pypy310, pypy39, pypy38}{, -min}\nskip_missing_interpreters = true\n\n[testenv]\ndescription =\n    run test suite with {basepython}\nextras =\n    test\npass_env =\n    LC_ALL\n    PIP_*\n    PYTEST_*\n    TERM\nset_env =\n    COVERAGE_FILE = {toxworkdir}/.coverage.{envname}\n    PYPY3323BUG = 1\n    PYTHONWARNDEFAULTENCODING = 1\n    TEST_STATUS_DIR = {envtmpdir}\ncommands =\n    pytest -ra --cov --cov-config pyproject.toml \\\n      --cov-report=html:{envdir}/htmlcov --cov-context=test \\\n      --cov-report=xml:{toxworkdir}/coverage.{envname}.xml {posargs:-n auto}\n\n[testenv:fix]\ndescription = run static analysis and style checks\nbase_python = python3.9\nskip_install = true\ndeps =\n    pre-commit>=2\npass_env =\n    HOMEPATH\n    PROGRAMDATA\ncommands =\n    pre-commit run --all-files --show-diff-on-failure\n    python -c 'print(\"hint: run {envdir}/bin/pre-commit install to add checks as pre-commit hook\")'\n\n[testenv:type]\ndescription = run type check on code base\nextras =\n    typing\nset_env =\n    PYTHONWARNDEFAULTENCODING =\ncommands =\n    mypy\n\n[testenv:docs]\ndescription = build documentations\nbase_python = python3.10\nextras =\n    docs\ncommands =\n    sphinx-build -n docs {envtmpdir} {posargs:-W}\n    python -c 'print(\"Documentation available under file://{envtmpdir}/index.html\")'\n\n[testenv:path]\ndescription = verify build can run from source (bootstrap)\nset_env =\n    COVERAGE_FILE = {toxworkdir}/.coverage.{envname}\n    PYTHONPATH = {toxinidir}/src\ncommands_pre =\n    python -E -m pip uninstall -y build colorama\n\n[testenv:{py312, py311, py310, py39, py38, pypy38, pypy39, pypy310}-min]\ndescription = check minimum versions required of all dependencies\nskip_install = true\ncommands_pre =\n    pip install .[test] -c tests/constraints.txt\n\n[testenv:dev]\ndescription = generate a DEV environment\npackage = editable\ndeps =\n    virtualenv>=20.0.34\nextras =\n    doc\n    test\ncommands =\n    python -m pip list --format=columns\n    python -c 'import sys; print(sys.executable)'\n\n[testenv:coverage]\ndescription = combine coverage from test environments\nskip_install = true\ndeps =\n    coverage[toml]>=5.1\n    diff_cover>=3\nparallel_show_output = true\npass_env =\n    DIFF_AGAINST\nset_env =\ncommands =\n    coverage combine {toxworkdir}\n    coverage report --skip-covered --show-missing -i\n    coverage xml -o {toxworkdir}/coverage.xml -i\n    coverage html -d {toxworkdir}/htmlcov -i\n    python -m diff_cover.diff_cover_tool --compare-branch {env:DIFF_AGAINST:origin/main} {toxworkdir}/coverage.xml\ndepends =\n    path\n    {py312, py311, py310, py39, py38, pypy310, pypy39, pypy38}{, -min}\n\n[testenv:bump]\ndescription = bump versions, pass major/minor/patch\nskip_install = true\ndeps =\n    bump-my-version>=0.10\nset_env =\ncommands =\n    bump-my-version bump {posargs}\n",
+      "content_sha256": "78a4be83cb5840a8d8c69004ede5bc85f8a63731dc64196e5daa50956a76c798",
+      "provenance": {
+        "member": "public/workspace/tox.ini",
+        "material_type": "task_context",
+        "evidence_kind": "transformed",
+        "sha256": "739480d49e460cd1c2372f270cb5fb33d20856c825095be5925cbfc8e6a7b643",
+        "source_refs": [
+          {
+            "source_sha256": "ab922faaa190c2fcd7c6cf42f44b26476edecd303903dba9c3caf9e13479e69e",
+            "locator": "archive member tox.ini"
+          }
+        ],
+        "transformations": [
+          "Extract task starter archive."
+        ],
+        "prepared_source_sha256": "739480d49e460cd1c2372f270cb5fb33d20856c825095be5925cbfc8e6a7b643"
+      },
+      "visibility_during_run": "solver_visible"
+    }
+  ],
+  "availability": {
+    "historical_package": {
+      "availability": "included"
+    }
+  },
+  "note": "Task instructions, public materials, and recorded initial state.",
+  "path_base": "directory containing this JSON"
+}

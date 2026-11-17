@@ -1,0 +1,394 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "04_build_magentic_one",
+  "task_id": "build_release",
+  "method": "magentic_one",
+  "execution_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+  "grading_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+  "category": "04_evaluation",
+  "files": [
+    {
+      "name": "evaluation.json",
+      "encoding": "json",
+      "content": {
+        "status": "failed",
+        "task_success": false,
+        "gc": 0.8,
+        "goals": [
+          {
+            "id": "project",
+            "passed": true
+          },
+          {
+            "id": "hooks",
+            "passed": true
+          },
+          {
+            "id": "artifacts",
+            "passed": true
+          },
+          {
+            "id": "isolation",
+            "passed": true
+          },
+          {
+            "id": "cli",
+            "passed": false
+          }
+        ],
+        "requirements": {
+          "project": true,
+          "hooks": true,
+          "artifacts": true,
+          "isolation": true,
+          "cli": false
+        },
+        "regression_passed": true,
+        "checks": [
+          {
+            "id": "project",
+            "status": "passed"
+          },
+          {
+            "id": "hooks",
+            "status": "passed"
+          },
+          {
+            "id": "artifacts",
+            "status": "passed"
+          },
+          {
+            "id": "isolation",
+            "status": "passed"
+          },
+          {
+            "id": "cli",
+            "status": "failed"
+          },
+          {
+            "id": "regression",
+            "status": "passed"
+          }
+        ]
+      },
+      "content_sha256": "d262fd64663c1d690646485394ff4acd3c608aca927a62a950200fb82d6a5fc0",
+      "provenance": {
+        "member": "evaluation.json",
+        "material_type": "historical_evaluation",
+        "evidence_kind": "recorded",
+        "sha256": "f2ad81a75bc764071c35383ce0b25467c0b2d65a5de10800372fc842b32143f4",
+        "source_refs": [
+          {
+            "source_sha256": "f2ad81a75bc764071c35383ce0b25467c0b2d65a5de10800372fc842b32143f4",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "f2ad81a75bc764071c35383ce0b25467c0b2d65a5de10800372fc842b32143f4"
+      }
+    },
+    {
+      "name": "evaluator/contract.json",
+      "encoding": "json",
+      "content": {
+        "title": "Complete the Python project build frontend",
+        "goals": [
+          {
+            "id": "project",
+            "title": "Project configuration",
+            "requirement_ids": [
+              "project"
+            ]
+          },
+          {
+            "id": "hooks",
+            "title": "Backend orchestration",
+            "requirement_ids": [
+              "hooks"
+            ]
+          },
+          {
+            "id": "artifacts",
+            "title": "Release artifacts",
+            "requirement_ids": [
+              "artifacts"
+            ]
+          },
+          {
+            "id": "isolation",
+            "title": "Isolation and dependencies",
+            "requirement_ids": [
+              "isolation"
+            ]
+          },
+          {
+            "id": "cli",
+            "title": "Command line release workflow",
+            "requirement_ids": [
+              "cli"
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "project",
+            "title": "Project configuration",
+            "goal_id": "project",
+            "check_ids": [
+              "project"
+            ],
+            "sources": [
+              {
+                "revision": "3b0b5d07077473f5da3f038cf7b74cd2b65d2a98",
+                "path": "src/build/_builder.py",
+                "excerpt": "def _parse_build_system_table("
+              }
+            ]
+          },
+          {
+            "id": "hooks",
+            "title": "Backend orchestration",
+            "goal_id": "hooks",
+            "check_ids": [
+              "hooks"
+            ],
+            "sources": [
+              {
+                "revision": "3b0b5d07077473f5da3f038cf7b74cd2b65d2a98",
+                "path": "src/build/_builder.py",
+                "excerpt": "def get_requires_for_build("
+              }
+            ]
+          },
+          {
+            "id": "artifacts",
+            "title": "Release artifacts",
+            "goal_id": "artifacts",
+            "check_ids": [
+              "artifacts"
+            ],
+            "sources": [
+              {
+                "revision": "3b0b5d07077473f5da3f038cf7b74cd2b65d2a98",
+                "path": "src/build/_builder.py",
+                "excerpt": "def build("
+              }
+            ]
+          },
+          {
+            "id": "isolation",
+            "title": "Isolation and dependencies",
+            "goal_id": "isolation",
+            "check_ids": [
+              "isolation"
+            ],
+            "sources": [
+              {
+                "revision": "3b0b5d07077473f5da3f038cf7b74cd2b65d2a98",
+                "path": "src/build/env.py",
+                "excerpt": "class DefaultIsolatedEnv("
+              }
+            ]
+          },
+          {
+            "id": "cli",
+            "title": "Command line release workflow",
+            "goal_id": "cli",
+            "check_ids": [
+              "cli"
+            ],
+            "sources": [
+              {
+                "revision": "3b0b5d07077473f5da3f038cf7b74cd2b65d2a98",
+                "path": "src/build/__main__.py",
+                "excerpt": "def entrypoint("
+              }
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "id": "project",
+            "role": "target"
+          },
+          {
+            "id": "hooks",
+            "role": "target"
+          },
+          {
+            "id": "artifacts",
+            "role": "target"
+          },
+          {
+            "id": "isolation",
+            "role": "target"
+          },
+          {
+            "id": "cli",
+            "role": "target"
+          },
+          {
+            "id": "regression",
+            "role": "regression"
+          }
+        ]
+      },
+      "content_sha256": "27b5d954ae90b00b265ea1453308765a639ab601bc1180a38f2c096f91666a10",
+      "provenance": {
+        "member": "evaluator_only/contract.json",
+        "material_type": "verification_implementation",
+        "evidence_kind": "recorded",
+        "sha256": "db68a08204696c81145fbdfa5faf6d6034b3b7dba00fd201f0db61a66d95ad49",
+        "source_refs": [
+          {
+            "source_sha256": "db68a08204696c81145fbdfa5faf6d6034b3b7dba00fd201f0db61a66d95ad49",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "db68a08204696c81145fbdfa5faf6d6034b3b7dba00fd201f0db61a66d95ad49"
+      },
+      "visibility_during_run": "evaluator_only"
+    },
+    {
+      "name": "evaluator/environment.json",
+      "encoding": "json",
+      "content": {
+        "image": "python:3.12-slim",
+        "setup": "set -eu\napt-get update -qq\napt-get install -y -qq git\npython -m venv /opt/engineering\npython -m venv /opt/consumer\n/opt/engineering/bin/python -m pip install packaging==24.2 pyproject-hooks==1.2.0 flit-core==3.10.1 pytest==8.3.5 pytest-mock==3.14.0\n/opt/consumer/bin/python -m pip install packaging==24.2 pyproject-hooks==1.2.0\n/opt/engineering/bin/python -c 'import importlib.util; assert importlib.util.find_spec(\"build\") is None'\n/opt/consumer/bin/python -c 'import importlib.util; assert importlib.util.find_spec(\"build\") is None'\n",
+        "build": "/opt/engineering/bin/python -m compileall -q src/build",
+        "health": "PYTHONPATH=/work/project/src /opt/engineering/bin/python -c 'import build; print(build.__version__)'",
+        "setup_timeout": 1200,
+        "artifact_verifier": {
+          "producer_command": "cd /work/project; PYTHONPATH=/work/project/src /opt/engineering/bin/python /work/grader/produce.py",
+          "consumer_command": "set -eu; mkdir -p /work/generated; tar xf /work/deliverables.tar -C /work/generated; cd /work/generated; /opt/consumer/bin/python /work/checks/consume.py",
+          "cases": {
+            "project_configuration": "project",
+            "project_validation": "project",
+            "project_legacy": "project",
+            "hook_requirements": "hooks",
+            "hook_metadata": "hooks",
+            "hook_failure": "hooks",
+            "artifact_wheel": "artifacts",
+            "artifact_sdist": "artifacts",
+            "artifact_relative_output": "artifacts",
+            "isolation_build": "isolation",
+            "isolation_runner": "isolation",
+            "isolation_dependencies": "isolation",
+            "cli_wheel": "cli",
+            "cli_default": "cli",
+            "cli_failure": "cli"
+          }
+        }
+      },
+      "content_sha256": "4fc4ca62bdb8b004223770d511756137f1dd0874f86b6b225e88eb21f09b28cc",
+      "provenance": {
+        "member": "evaluator_only/environment.json",
+        "material_type": "verification_implementation",
+        "evidence_kind": "recorded",
+        "sha256": "2abfd14ed8ea4090853d15e9e2b3a4493afd87fa54e484e6998c1fc351db9b23",
+        "source_refs": [
+          {
+            "source_sha256": "2abfd14ed8ea4090853d15e9e2b3a4493afd87fa54e484e6998c1fc351db9b23",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "2abfd14ed8ea4090853d15e9e2b3a4493afd87fa54e484e6998c1fc351db9b23"
+      },
+      "visibility_during_run": "evaluator_only"
+    },
+    {
+      "name": "evaluator/cases.json",
+      "encoding": "json",
+      "content_sha256": "eaeecae20564ec7de4c79b0444e07153de6b8bd052bf8b2e559e5b3a462ac904",
+      "provenance": {
+        "member": "evaluator_only/verifier/cases.json",
+        "material_type": "verification_implementation",
+        "evidence_kind": "recorded",
+        "sha256": "36698081ccbe66d54904185bcc128061c8fd9d7ff076214c96cfbeebe27813e0",
+        "source_refs": [
+          {
+            "source_sha256": "36698081ccbe66d54904185bcc128061c8fd9d7ff076214c96cfbeebe27813e0",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "36698081ccbe66d54904185bcc128061c8fd9d7ff076214c96cfbeebe27813e0"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/cases.json",
+      "availability": "included",
+      "sha256": "36698081ccbe66d54904185bcc128061c8fd9d7ff076214c96cfbeebe27813e0"
+    },
+    {
+      "name": "evaluator/consume.py",
+      "encoding": "utf8_text",
+      "content_sha256": "fbc1585f7944b05d14fd8232b7d3dc2e764e7affdc6639e2f3127bfc8dee7ba3",
+      "provenance": {
+        "member": "evaluator_only/verifier/consume.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "recorded",
+        "sha256": "5cf1209683d668ba886f18d585c5ce116076f4b0d58381484aaab2d2bc6c527c",
+        "source_refs": [
+          {
+            "source_sha256": "5cf1209683d668ba886f18d585c5ce116076f4b0d58381484aaab2d2bc6c527c",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "5cf1209683d668ba886f18d585c5ce116076f4b0d58381484aaab2d2bc6c527c"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/consume.py",
+      "availability": "included",
+      "sha256": "5cf1209683d668ba886f18d585c5ce116076f4b0d58381484aaab2d2bc6c527c"
+    },
+    {
+      "name": "evaluator/mutate.py",
+      "encoding": "utf8_text",
+      "content_sha256": "e9500a9ca483f9992486c86467ebfd36e0db0ead6fe209b5b602c0ac9bc62725",
+      "provenance": {
+        "member": "evaluator_only/verifier/mutate.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "recorded",
+        "sha256": "6f737e11b266537280f316f2e08ea1f4dc022f7b3b26eed36eeddf97c28a74cf",
+        "source_refs": [
+          {
+            "source_sha256": "6f737e11b266537280f316f2e08ea1f4dc022f7b3b26eed36eeddf97c28a74cf",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "6f737e11b266537280f316f2e08ea1f4dc022f7b3b26eed36eeddf97c28a74cf"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/mutate.py",
+      "availability": "included",
+      "sha256": "6f737e11b266537280f316f2e08ea1f4dc022f7b3b26eed36eeddf97c28a74cf"
+    },
+    {
+      "name": "evaluator/produce.py",
+      "encoding": "utf8_text",
+      "content_sha256": "3ceea54809773a7ef635b6a4581e84061f57472eaddc26c22ac7736df85315e3",
+      "provenance": {
+        "member": "evaluator_only/verifier/produce.py",
+        "material_type": "verification_implementation",
+        "evidence_kind": "recorded",
+        "sha256": "b296e9aa66387fd26e9dd8ae1dd51627a7c492803be29685fa0148fa93d35813",
+        "source_refs": [
+          {
+            "source_sha256": "b296e9aa66387fd26e9dd8ae1dd51627a7c492803be29685fa0148fa93d35813",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "b296e9aa66387fd26e9dd8ae1dd51627a7c492803be29685fa0148fa93d35813"
+      },
+      "visibility_during_run": "evaluator_only",
+      "path": "resource/evaluator/produce.py",
+      "availability": "included",
+      "sha256": "b296e9aa66387fd26e9dd8ae1dd51627a7c492803be29685fa0148fa93d35813"
+    }
+  ],
+  "availability": {
+    "historical_verifier": {
+      "availability": "included"
+    }
+  },
+  "note": "Recorded evaluation results and evaluator resources.",
+  "path_base": "directory containing this JSON"
+}

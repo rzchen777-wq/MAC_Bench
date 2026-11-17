@@ -1,0 +1,376 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "04_build_magentic_one",
+  "task_id": "build_release",
+  "method": "magentic_one",
+  "execution_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+  "grading_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+  "category": "05_run",
+  "files": [
+    {
+      "name": "result.json",
+      "encoding": "json",
+      "content": {
+        "format": "collaboration.episode.v2",
+        "task_id": "build_release",
+        "world_id": "build_release",
+        "world_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+        "scenario_family": null,
+        "category": "developer_release",
+        "split": "test",
+        "phase": "test",
+        "baseline": "magentic_one",
+        "instance_id": "build_release-d60e8c212a3d418bb852a430dc5d1633",
+        "status": "completed",
+        "closed": true,
+        "model": "deepseek-flash",
+        "started_at_utc": "2026-10-12T10:00:03.676596+00:00",
+        "initial_state_matches": true,
+        "budget": {
+          "max_model_calls": 1000,
+          "max_env_actions": 3000,
+          "max_tool_calls": 3000,
+          "max_tokens": 5000000,
+          "max_wall_seconds": 14400,
+          "max_invalid_actions": 5,
+          "max_repeated_actions": 4
+        },
+        "stop_reason": "budget:tokens",
+        "evaluation_status": "failed",
+        "task_complete": false,
+        "task_success": false,
+        "score": 0.0,
+        "gc": 0.8,
+        "ps": 0.8,
+        "rr": 0.0,
+        "model_calls": 127,
+        "model_call_attempts": 127,
+        "tool_calls": 45,
+        "input_tokens": 4968437,
+        "output_tokens": 72867,
+        "token_limit_exceeded": true,
+        "wall_limit_exceeded": false,
+        "agents_used": [
+          "Coder",
+          "ComputerTerminal",
+          "FileSurfer",
+          "Orchestrator"
+        ],
+        "active_agents_peak": 1,
+        "agents_active_at_return": 0,
+        "internal_control_calls": 0,
+        "method_provenance": {
+          "method": "magentic_one",
+          "variant": "native_engineering_agents_application_api_operational_team",
+          "resolved_config_hash": "cf0124bfd18b4263616b5e10ea9158df55bec1d673202699e3baf8470e7f67b2"
+        },
+        "elapsed_seconds": 884.4650774280308,
+        "finished_at_utc": "2026-10-12T10:14:48.141636+00:00"
+      },
+      "content_sha256": "4f147f260b66141a4d6417049f4bcb3c9c3909e929a49e3820418725464e44d4",
+      "provenance": {
+        "member": "result.json",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "a1fa8004a7cbf99686d78d1aa2ed8568688e563132a04ace3fdf2e4b8925b8ed",
+        "source_refs": [
+          {
+            "source_sha256": "a1fa8004a7cbf99686d78d1aa2ed8568688e563132a04ace3fdf2e4b8925b8ed",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "a1fa8004a7cbf99686d78d1aa2ed8568688e563132a04ace3fdf2e4b8925b8ed"
+      }
+    },
+    {
+      "name": "native/method.json",
+      "encoding": "json",
+      "content": {
+        "method": "magentic_one",
+        "variant": "native_engineering_agents_application_api_operational_team",
+        "resolved_config_hash": "cf0124bfd18b4263616b5e10ea9158df55bec1d673202699e3baf8470e7f67b2",
+        "configuration": {
+          "format": "collaboration.method_spec.v1",
+          "implementation_status": "implemented",
+          "method": "magentic_one",
+          "protocol_ref": "baseline_protocol.yaml",
+          "source": {
+            "repository": "https://github.com/microsoft/autogen",
+            "revision": "027ecf0a379bcc1d09956d46d12d44a3ad9cee14",
+            "directory": "third_party/baselines/Magentic-One"
+          },
+          "adapter_entrypoint": "baseline.magentic_one.tasks:MagenticOne",
+          "variant": "native_engineering_agents_application_api_operational_team",
+          "llm": {
+            "base_url": "https://api.deepseek.com",
+            "model_name": "deepseek-flash",
+            "api_key": null,
+            "api_key_env": "MAC_BENCH_LLM_API_KEY",
+            "timeout_seconds": 180,
+            "max_retries": 0,
+            "thinking": "disabled"
+          },
+          "model_bindings": {
+            "orchestrator": "deepseek-flash",
+            "workers": "deepseek-flash",
+            "context_summarizer": "deepseek-flash"
+          },
+          "execution": {
+            "preserve": [
+              "MagenticOneGroupChat",
+              "TaskLedger",
+              "ProgressLedger",
+              "stall_replanning"
+            ],
+            "workspace": "shared_episode_world",
+            "worker_tool_iterations_per_turn": 10,
+            "reset_conversation_resets_world": false,
+            "environment_tools_source": "task.view.tools",
+            "worker_adaptation": "engineering_native_coder_and_code_executor_operational_application_api_roles",
+            "host_file_browser_or_code_executor": false,
+            "web_surfer": "omitted_no_browser_in_public_world_interface",
+            "stall_recovery": "reset_stall_window_after_replanning_preserve_rounds_and_world",
+            "engineering_handoff": "explicit_coder_code_block_to_computer_terminal_contract"
+          },
+          "executor": {
+            "python": "python",
+            "timeout": 120
+          },
+          "limits": {
+            "max_turns": 3000,
+            "max_stalls": 3
+          },
+          "model_parameters": {
+            "temperature": 0.2,
+            "recovery_attempts": 2,
+            "recovery_max_tokens": 32768,
+            "max_tokens": 8192
+          },
+          "context_policy": {
+            "request_token_limit": 131072,
+            "target_input_tokens": 64000,
+            "summary_output_tokens": 12288,
+            "recent_turns": 5,
+            "recent_tokens": 20000,
+            "prune_old_reads": false,
+            "old_read_output_chars": 1600
+          },
+          "teams": {
+            "engineering": [
+              {
+                "name": "FileSurfer",
+                "implementation": "native_file_surfer_remote_text_browser"
+              },
+              {
+                "name": "Coder",
+                "implementation": "native_MagenticOneCoderAgent_sealed_prompt"
+              },
+              {
+                "name": "ComputerTerminal",
+                "implementation": "native_CodeExecutorAgent_without_model"
+              }
+            ],
+            "operational": [
+              {
+                "name": "Operator",
+                "description": "Performs native application operations to complete assigned business work.",
+                "prompt": "operational_operator.txt"
+              },
+              {
+                "name": "Analyst",
+                "description": "Inspects records, identifiers, relationships and business constraints for the team.",
+                "prompt": "operational_analyst.txt"
+              },
+              {
+                "name": "Reviewer",
+                "description": "Checks observed outcomes against the public task and reports remaining discrepancies.",
+                "prompt": "operational_reviewer.txt"
+              }
+            ]
+          },
+          "artifacts": {
+            "prompts": "engineering_upstream_sealed_operational_application_api_adaptation",
+            "model_calls": "recorded_litellm_gateway",
+            "messages": "native_messages_jsonl",
+            "state": "native_team_state"
+          },
+          "_protocol": {
+            "format": "collaboration.baseline_protocol.v1",
+            "implementation_status": "implemented",
+            "model": {
+              "source": "experiment.model",
+              "homogeneous": true,
+              "gateway": "episode.recorded_client",
+              "parameters_source": "experiment.model_parameters",
+              "retries_source": "recorded_gateway_no_hidden_retries",
+              "count_provider_attempts": true
+            },
+            "budget": {
+              "source": "experiment.episode_budget",
+              "scope": "all_method_workers_and_helpers",
+              "charge_environment_calls": true,
+              "record_internal_control_calls_separately": true
+            },
+            "world": {
+              "provider": "modal",
+              "owner": "evaluation.task_handle",
+              "workspace_scope": "episode",
+              "shared_by_all_workers": true,
+              "reset_scope": "between_episodes_only",
+              "submission": "actual_final_candidate",
+              "private_grading": "after_method_workers_stop",
+              "test_private_feedback": false
+            },
+            "learning": {
+              "adaptation_split": "dev",
+              "freeze_before_test": true,
+              "test_cross_task_updates": false
+            },
+            "records": {
+              "retain_native_traces": true,
+              "model_call_tags": [
+                "agent_id",
+                "role",
+                "phase",
+                "logical_call_id",
+                "provider_attempt_id"
+              ],
+              "events": [
+                "agent_start",
+                "agent_end",
+                "delegate",
+                "message_send",
+                "message_receive",
+                "method_stop"
+              ],
+              "provenance": [
+                "source_revision",
+                "adapter_revision",
+                "resolved_config_hash",
+                "frozen_artifact_hash"
+              ]
+            }
+          },
+          "_spec_path": "$REPO/collaboration/evaluation/runs/main_48_ds_20261012_v2/configs/magentic_one.yaml",
+          "budget": {
+            "max_model_calls": 1000,
+            "max_env_actions": 3000,
+            "max_tool_calls": 3000,
+            "max_tokens": 5000000,
+            "max_wall_seconds": 14400,
+            "max_invalid_actions": 5,
+            "max_repeated_actions": 4
+          },
+          "assets": {
+            "domain": "engineering",
+            "adaptation": "native_coder_executor_remote_file_surfer",
+            "prompts": "f38799f6d8781e21ef47bd661334a458532dccc2c41d38dea50436f804d77bde"
+          },
+          "task_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+          "resolved_llm": {
+            "base_url": "https://api.deepseek.com",
+            "model": "deepseek-flash",
+            "timeout_seconds": 180.0,
+            "max_retries": 0,
+            "thinking_mode": "disabled"
+          },
+          "source_tree_hash": "82d7857ca05654c2e55ded4f0a7624a2ca5b38a238b423b1c6e30e8cf582fcb1",
+          "adapter_hash": "e2019c77c1031ef64c64e4be48e4a1cac4539ae6de28ec6805a1026cf88e4cc9",
+          "bridge_hash": "35e33aafa8272e26e32f74401ec1a91447c3e7c16299be7c1bf8f1daa4028e7f"
+        }
+      },
+      "content_sha256": "13a346a9c51c96ec9da21c685ee32055462b23d645f851803b5fbe24c9322307",
+      "provenance": {
+        "member": "native/method.json",
+        "material_type": "identity",
+        "evidence_kind": "transformed",
+        "sha256": "2af393a953b5ab808a3290536a1e29ce6049efc607dde750019d3d7220dc75e8",
+        "source_refs": [
+          {
+            "source_sha256": "17a382048969cf796d01c5cb514d96dc8699a52db888e9f5e08395a079176f9e",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          {
+            "sanitize": {
+              "host_root_replacements": 1
+            }
+          },
+          "Use the published API key environment variable name."
+        ],
+        "prepared_source_sha256": "2af393a953b5ab808a3290536a1e29ce6049efc607dde750019d3d7220dc75e8"
+      }
+    }
+  ],
+  "availability": {},
+  "identity": {
+    "case_id": "04_build_magentic_one",
+    "title": "Execution feedback in the Build task",
+    "task_id": "build_release",
+    "method": "magentic_one",
+    "model": "deepseek-flash",
+    "primary_section": "appendix_h",
+    "cited_sections": [
+      "appendix_h"
+    ],
+    "paper_refs": [
+      "7-appendix.tex:1067",
+      "7-appendix.tex:1150"
+    ],
+    "execution_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+    "grading_revision": "055ff614da5dacb879c3dbcb589f665d29a5dd7d685e0cbb5681f2b6ada52d77",
+    "known_gaps": [
+      "Final submission archive: not located. The submission SHA256 is recorded in resource/final.json."
+    ],
+    "format": "mac_bench.paper_case.v1",
+    "original_instance_id": "build_release-d60e8c212a3d418bb852a430dc5d1633",
+    "historical_run": {
+      "status": "completed",
+      "budget": {
+        "max_model_calls": 1000,
+        "max_env_actions": 3000,
+        "max_tool_calls": 3000,
+        "max_tokens": 5000000,
+        "max_wall_seconds": 14400,
+        "max_invalid_actions": 5,
+        "max_repeated_actions": 4
+      },
+      "stop_reason": "budget:tokens",
+      "started_at_utc": "2026-10-12T10:00:03.676596+00:00",
+      "finished_at_utc": "2026-10-12T10:14:48.141636+00:00",
+      "elapsed_seconds": 884.4650774280308,
+      "input_tokens": 4968437,
+      "output_tokens": 72867,
+      "model_calls": 127,
+      "model_call_attempts": 127,
+      "tool_calls": 45,
+      "ps": 0.8,
+      "rr": 0.0,
+      "score": 0.0,
+      "gc": 0.8,
+      "method_provenance": {
+        "method": "magentic_one",
+        "variant": "native_engineering_agents_application_api_operational_team",
+        "resolved_config_hash": "cf0124bfd18b4263616b5e10ea9158df55bec1d673202699e3baf8470e7f67b2"
+      }
+    },
+    "cost": {
+      "availability": "not_recorded"
+    }
+  },
+  "contents": {
+    "01_task": "task.json",
+    "02_trajectory": "trajectory.json.gz",
+    "03_final_state": "final_state.json",
+    "04_evaluation": "evaluation.json",
+    "05_run": "run.json"
+  },
+  "resource_directory": "resource/",
+  "paper_display": {
+    "included": true,
+    "anchors": [
+      "tab:case-magentic-build"
+    ]
+  }
+}

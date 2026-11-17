@@ -1,0 +1,354 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "01_market_aorchestra",
+  "task_id": "op26_service_administration_006",
+  "method": "aorchestra",
+  "execution_revision": "a3b2bf62595f05fae8dd31e41da2795adfd9ff56d81c9b2dee50a5dca992c303",
+  "grading_revision": "a3b2bf62595f05fae8dd31e41da2795adfd9ff56d81c9b2dee50a5dca992c303",
+  "category": "05_run",
+  "files": [
+    {
+      "name": "result.json",
+      "encoding": "json",
+      "content": {
+        "format": "collaboration.episode.v2",
+        "task_id": "op26_service_administration_006",
+        "world_id": "op26_service_administration_006",
+        "world_revision": "a3b2bf62595f05fae8dd31e41da2795adfd9ff56d81c9b2dee50a5dca992c303",
+        "scenario_family": "service_administration",
+        "category": "service_administration",
+        "split": "test",
+        "phase": "test",
+        "baseline": "aorchestra",
+        "instance_id": "op26_service_administration_006-c62a8e9b96be44e389d8e28055b02be3",
+        "status": "completed",
+        "closed": true,
+        "model": "deepseek-flash",
+        "started_at_utc": "2026-10-12T20:15:44.982670+00:00",
+        "initial_state_matches": true,
+        "budget": {
+          "max_model_calls": 2000,
+          "max_env_actions": 6000,
+          "max_tool_calls": 6000,
+          "max_tokens": 10000000,
+          "max_wall_seconds": 14400,
+          "max_invalid_actions": 5,
+          "max_repeated_actions": 4
+        },
+        "stop_reason": "budget:tokens",
+        "evaluation_status": "failed",
+        "task_complete": false,
+        "task_success": false,
+        "score": 0.0,
+        "gc": 0.16666666666666666,
+        "ps": 0.16666666666666666,
+        "rr": 0.0,
+        "model_calls": 577,
+        "model_call_attempts": 577,
+        "tool_calls": 460,
+        "input_tokens": 9679938,
+        "output_tokens": 327551,
+        "token_limit_exceeded": true,
+        "wall_limit_exceeded": false,
+        "agents_used": [
+          "main",
+          "worker-1",
+          "worker-10",
+          "worker-11",
+          "worker-2",
+          "worker-3",
+          "worker-4",
+          "worker-5",
+          "worker-6",
+          "worker-7",
+          "worker-8",
+          "worker-9"
+        ],
+        "active_agents_peak": 2,
+        "agents_active_at_return": 0,
+        "internal_control_calls": 11,
+        "method_provenance": {
+          "method": "aorchestra",
+          "variant": "homogeneous_backbone_shared_world",
+          "resolved_config_hash": "b39b6a513029d78020d80003e7535fd76beb6d831e5529d0733a5e175fb8a74b"
+        },
+        "elapsed_seconds": 2577.723174305982,
+        "finished_at_utc": "2026-10-12T20:58:42.705829+00:00"
+      },
+      "content_sha256": "46731d85625e027afec416fcad893cc6bc25eecbec46b97343c86b5dc1cd6365",
+      "provenance": {
+        "member": "result.json",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "81ad0f91f7de54f8cbf85a21a1a8278c6749c655e73ad780e7a90da278233932",
+        "source_refs": [
+          {
+            "source_sha256": "81ad0f91f7de54f8cbf85a21a1a8278c6749c655e73ad780e7a90da278233932",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "81ad0f91f7de54f8cbf85a21a1a8278c6749c655e73ad780e7a90da278233932"
+      }
+    },
+    {
+      "name": "native/method.json",
+      "encoding": "json",
+      "content": {
+        "method": "aorchestra",
+        "variant": "homogeneous_backbone_shared_world",
+        "resolved_config_hash": "b39b6a513029d78020d80003e7535fd76beb6d831e5529d0733a5e175fb8a74b",
+        "configuration": {
+          "format": "collaboration.method_spec.v1",
+          "implementation_status": "implemented",
+          "method": "aorchestra",
+          "protocol_ref": "baseline_protocol.yaml",
+          "source": {
+            "repository": "https://github.com/FoundationAgents/AOrchestra",
+            "revision": "14a1a2051d6b03c479b706f8f555a60b8419e3b5",
+            "directory": "third_party/baselines/AOrchestra"
+          },
+          "adapter_entrypoint": "baseline.aorchestra.tasks:AOrchestra",
+          "variant": "homogeneous_backbone_shared_world",
+          "llm": {
+            "base_url": "https://api.deepseek.com",
+            "model_name": "deepseek-flash",
+            "api_key": null,
+            "api_key_env": "MAC_BENCH_LLM_API_KEY",
+            "timeout_seconds": 180,
+            "max_retries": 0,
+            "thinking": "disabled"
+          },
+          "model_bindings": {
+            "main_agent": "deepseek-flash",
+            "sub_agents": "deepseek-flash",
+            "trajectory_summarizer": "deepseek-flash",
+            "memory_helpers": "deepseek-flash",
+            "allow_model_selection_outside_experiment": false
+          },
+          "execution": {
+            "preserve": [
+              "MainAgent",
+              "DelegateTaskTool",
+              "ReActAgent",
+              "delegation_history"
+            ],
+            "workspace": "shared_episode_world",
+            "delegation_local_state": [
+              "instruction",
+              "observation",
+              "step_counter",
+              "done",
+              "memory"
+            ],
+            "delegate_reset_resets_world": false,
+            "worker_step_reporting": "actual_history_length_and_environment_limit",
+            "worker_memory": "delegation_aware_rolling_summary_10_records_keep_3",
+            "add_concurrent_delegation": false,
+            "control_tools": [
+              "delegate_task",
+              "submit",
+              "finish"
+            ],
+            "environment_tools_source": "task.view.tools",
+            "engineering_branch": "terminalbench",
+            "operational_branch": "gaia_with_live_application_task_translation"
+          },
+          "upstream_limits": {
+            "main_attempts": 3000,
+            "sub_agent_steps": 50,
+            "policy": "retain_as_initial_settings_and_tune_only_on_dev"
+          },
+          "prompts": {
+            "engineering": "upstream_terminalbench_with_shared_candidate_translation",
+            "operational": "upstream_gaia_with_application_task_translation",
+            "preserve_action_protocol": true,
+            "action_validation": "coordinator_and_worker_json_with_schema_and_bounded_retries"
+          },
+          "artifacts": {
+            "domain_prompts": "upstream_templates_with_explicit_environment_translations",
+            "resolved_model_bindings": "recorded_per_run"
+          },
+          "model_parameters": {
+            "temperature": 0.2,
+            "recovery_attempts": 2,
+            "recovery_max_tokens": 32768,
+            "max_tokens": 8192,
+            "recovery_instruction": "Return exactly one complete JSON action with action and params, then stop. Do not simulate observations or emit a sequence of future actions. Split large edits across later turns after receiving real tool results."
+          },
+          "seed": 0,
+          "_protocol": {
+            "format": "collaboration.baseline_protocol.v1",
+            "implementation_status": "implemented",
+            "model": {
+              "source": "experiment.model",
+              "homogeneous": true,
+              "gateway": "episode.recorded_client",
+              "parameters_source": "experiment.model_parameters",
+              "retries_source": "recorded_gateway_no_hidden_retries",
+              "count_provider_attempts": true
+            },
+            "budget": {
+              "source": "experiment.episode_budget",
+              "scope": "all_method_workers_and_helpers",
+              "charge_environment_calls": true,
+              "record_internal_control_calls_separately": true
+            },
+            "world": {
+              "provider": "modal",
+              "owner": "evaluation.task_handle",
+              "workspace_scope": "episode",
+              "shared_by_all_workers": true,
+              "reset_scope": "between_episodes_only",
+              "submission": "actual_final_candidate",
+              "private_grading": "after_method_workers_stop",
+              "test_private_feedback": false
+            },
+            "learning": {
+              "adaptation_split": "dev",
+              "freeze_before_test": true,
+              "test_cross_task_updates": false
+            },
+            "records": {
+              "retain_native_traces": true,
+              "model_call_tags": [
+                "agent_id",
+                "role",
+                "phase",
+                "logical_call_id",
+                "provider_attempt_id"
+              ],
+              "events": [
+                "agent_start",
+                "agent_end",
+                "delegate",
+                "message_send",
+                "message_receive",
+                "method_stop"
+              ],
+              "provenance": [
+                "source_revision",
+                "adapter_revision",
+                "resolved_config_hash",
+                "frozen_artifact_hash"
+              ]
+            }
+          },
+          "_spec_path": "$REPO/collaboration/evaluation/runs/main_48_ds_20261012_v2/configs/aorchestra.yaml",
+          "budget": {
+            "max_model_calls": 2000,
+            "max_env_actions": 6000,
+            "max_tool_calls": 6000,
+            "max_tokens": 10000000,
+            "max_wall_seconds": 14400,
+            "max_invalid_actions": 5,
+            "max_repeated_actions": 4
+          },
+          "assets": {
+            "prompts": "709a1644460ca434478c7bf493b9c2cc9f6d509a20b2c7550abc18e7cdfe7f1e"
+          },
+          "task_revision": "a3b2bf62595f05fae8dd31e41da2795adfd9ff56d81c9b2dee50a5dca992c303",
+          "resolved_llm": {
+            "base_url": "https://api.deepseek.com",
+            "model": "deepseek-flash",
+            "timeout_seconds": 180.0,
+            "max_retries": 0,
+            "thinking_mode": "disabled"
+          },
+          "source_tree_hash": "95d3eda40fbfeb2828cde3e8748ac4b7f29f55c8bfb535ba60893b8d66d10c62",
+          "adapter_hash": "ef9dde85957a6b14e64e4f0cc8d30f2a159c50d3a0cfdf5f51f704fa1c636ea5",
+          "bridge_hash": "35e33aafa8272e26e32f74401ec1a91447c3e7c16299be7c1bf8f1daa4028e7f"
+        }
+      },
+      "content_sha256": "e639ced5e23d738c8f28143522ee4c8b1e2a7d68faf5b035a6f52b905d765956",
+      "provenance": {
+        "member": "native/method.json",
+        "material_type": "identity",
+        "evidence_kind": "transformed",
+        "sha256": "f51068a61f26492241e1c50177918bb1110a7cbad97292c7f41ff93e01e4685a",
+        "source_refs": [
+          {
+            "source_sha256": "ce0539fc79429e472f6b900e5e089ac373c3f573381ceea59bdafe8df70166c9",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          {
+            "sanitize": {
+              "host_root_replacements": 1
+            }
+          },
+          "Use the published API key environment variable name."
+        ],
+        "prepared_source_sha256": "f51068a61f26492241e1c50177918bb1110a7cbad97292c7f41ff93e01e4685a"
+      }
+    }
+  ],
+  "availability": {},
+  "identity": {
+    "case_id": "01_market_aorchestra",
+    "title": "Market allocation and inspection",
+    "task_id": "op26_service_administration_006",
+    "method": "aorchestra",
+    "model": "deepseek-flash",
+    "primary_section": "section_4_3",
+    "cited_sections": [
+      "section_4_3",
+      "appendix_c_2"
+    ],
+    "paper_refs": [
+      "4-experiment.tex:73",
+      "7-appendix.tex:214",
+      "7-appendix.tex:229"
+    ],
+    "execution_revision": "a3b2bf62595f05fae8dd31e41da2795adfd9ff56d81c9b2dee50a5dca992c303",
+    "grading_revision": "a3b2bf62595f05fae8dd31e41da2795adfd9ff56d81c9b2dee50a5dca992c303",
+    "known_gaps": [],
+    "format": "mac_bench.paper_case.v1",
+    "original_instance_id": "op26_service_administration_006-c62a8e9b96be44e389d8e28055b02be3",
+    "historical_run": {
+      "status": "completed",
+      "budget": {
+        "max_model_calls": 2000,
+        "max_env_actions": 6000,
+        "max_tool_calls": 6000,
+        "max_tokens": 10000000,
+        "max_wall_seconds": 14400,
+        "max_invalid_actions": 5,
+        "max_repeated_actions": 4
+      },
+      "stop_reason": "budget:tokens",
+      "started_at_utc": "2026-10-12T20:15:44.982670+00:00",
+      "finished_at_utc": "2026-10-12T20:58:42.705829+00:00",
+      "elapsed_seconds": 2577.723174305982,
+      "input_tokens": 9679938,
+      "output_tokens": 327551,
+      "model_calls": 577,
+      "model_call_attempts": 577,
+      "tool_calls": 460,
+      "ps": 0.16666666666666666,
+      "rr": 0.0,
+      "score": 0.0,
+      "gc": 0.16666666666666666,
+      "method_provenance": {
+        "method": "aorchestra",
+        "variant": "homogeneous_backbone_shared_world",
+        "resolved_config_hash": "b39b6a513029d78020d80003e7535fd76beb6d831e5529d0733a5e175fb8a74b"
+      }
+    },
+    "cost": {
+      "availability": "not_recorded"
+    }
+  },
+  "contents": {
+    "01_task": "task.json",
+    "02_trajectory": "trajectory.json.gz",
+    "03_final_state": "final_state.json",
+    "04_evaluation": "evaluation.json",
+    "05_run": "run.json"
+  },
+  "resource_directory": "resource/",
+  "paper_display": {
+    "included": false,
+    "anchors": []
+  }
+}

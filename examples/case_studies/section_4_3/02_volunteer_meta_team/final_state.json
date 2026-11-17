@@ -1,0 +1,2659 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "02_volunteer_meta_team",
+  "task_id": "op26_service_administration_005",
+  "method": "meta_team",
+  "execution_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+  "grading_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+  "category": "03_final_state",
+  "files": [
+    {
+      "name": "final.json",
+      "encoding": "json",
+      "content_sha256": "3849cbc91747e7e79cee3a2bd5e9bf299ebf3e5e355a617fd737fe276b4934c6",
+      "provenance": {
+        "member": "final.json",
+        "material_type": "business_state",
+        "evidence_kind": "recorded",
+        "sha256": "37f7cb54e8e341f0c07248f1ad8ba9778a2dec0029ee5d3d37237f4bb01f7b04",
+        "source_refs": [
+          {
+            "source_sha256": "37f7cb54e8e341f0c07248f1ad8ba9778a2dec0029ee5d3d37237f4bb01f7b04",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "37f7cb54e8e341f0c07248f1ad8ba9778a2dec0029ee5d3d37237f4bb01f7b04"
+      },
+      "path": "resource/final.json",
+      "sha256": "37f7cb54e8e341f0c07248f1ad8ba9778a2dec0029ee5d3d37237f4bb01f7b04",
+      "availability": "included"
+    }
+  ],
+  "availability": {
+    "submission_archive": {
+      "availability": "not_applicable"
+    }
+  },
+  "note": "Final-state resource references and object-level analysis.",
+  "post_run_analysis": [
+    {
+      "name": "analysis/summary.json",
+      "encoding": "json",
+      "content": {
+        "summary": "Booking and calendar mismatches decrease from 11 to 6 between the first fully comparable state and the final state. The six remaining mismatches involve volunteers available in either week.",
+        "analysis_method": "Match bookings and calendar entries for the same 20 volunteers, then compare their relation statuses across the recorded states.",
+        "paper_refs": [
+          "4-experiment.tex:35",
+          "4-experiment.tex:81",
+          "7-appendix.tex:234",
+          "7-appendix.tex:1063"
+        ],
+        "evidence_kind": "derived",
+        "relations": [
+          {
+            "family": "training_booking_to_calendar",
+            "denominator": 20,
+            "outcomes": {
+              "satisfied": 14,
+              "violated": 6
+            },
+            "paper_focus": true
+          }
+        ],
+        "evaluation_path": "evaluation.json"
+      },
+      "content_sha256": "645a0d09c07f9f70bc9c92fc57def2505e3415194d2f7d586fbe62181bb8da0e",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "b07bc52e51223e5c6f425dbca7115a9d03724ad7312d471922082fdfcdd72528",
+        "source_refs": [
+          {
+            "source_sha256": "dcb0415bc5fe8a4b46328abae1e34fa88cf86ce832f44f450c3ff5faf1b0e979",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Summarize the case findings and analysis method."
+        ],
+        "prepared_source_sha256": "b07bc52e51223e5c6f425dbca7115a9d03724ad7312d471922082fdfcdd72528"
+      }
+    },
+    {
+      "name": "analysis/endpoint_details.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V121",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V122",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V123",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V124",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V125",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V126",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V127",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V128",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V129",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V130",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V131",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V132",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V133",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V134",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V135",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V136",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V137",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V138",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V139",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "satisfied"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V140",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        }
+      ],
+      "content_sha256": "7474ea3222994c471d05dd3da0ca609662adf0cdc0f6ee581c728a844f752b25",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "7bf56234863278a1e2d76b6d09c7f551937af5765c6cf4681c4e685d04e0da68",
+        "source_refs": [
+          {
+            "source_sha256": "ad89c8d8c06677623a794538d90d06708a6bab8f32541fdb2e0c5ed7bc53a2dc",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "7bf56234863278a1e2d76b6d09c7f551937af5765c6cf4681c4e685d04e0da68"
+      }
+    },
+    {
+      "name": "analysis/object_transitions.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V121",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "first_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V122",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "first_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V123",
+          "first_consistent": "False",
+          "final_consistent": "True",
+          "accepted_week": "second_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V124",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V125",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V126",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V127",
+          "first_consistent": "False",
+          "final_consistent": "True",
+          "accepted_week": "second_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V128",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V129",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V130",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V131",
+          "first_consistent": "False",
+          "final_consistent": "True",
+          "accepted_week": "second_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V132",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V133",
+          "first_consistent": "True",
+          "final_consistent": "True",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V134",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V135",
+          "first_consistent": "False",
+          "final_consistent": "True",
+          "accepted_week": "second_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V136",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V137",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V138",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": "either"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V139",
+          "first_consistent": "False",
+          "final_consistent": "True",
+          "accepted_week": "second_only"
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "object_id": "V140",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": "either"
+        }
+      ],
+      "content_sha256": "3941ab108e56d883cf9fb5027e73800db204b9897afcd72ba6aad7f41233c72e",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "9954718ed2d7d5a4f5ab96abe81f273891efc959818c7cf9a2ae73917fd030b9",
+        "source_refs": [
+          {
+            "source_sha256": "741b837ff02ada9c02f6a9ca6373cdf9dff84a1e0025bdb2c454e248f456d93f",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "9954718ed2d7d5a4f5ab96abe81f273891efc959818c7cf9a2ae73917fd030b9"
+      }
+    },
+    {
+      "name": "analysis/objects.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V121",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V121",
+            "role": "ROLE01",
+            "accepted_week": "first_only",
+            "booking_session": "ROLE01:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE01:W1",
+            "relation_status": "consistent",
+            "native_person_id": "d3a2eea6-93e0-42bb-b4eb-81f1bb2a8558",
+            "order_code": "RC00021",
+            "position_id": 21,
+            "booking_subevent": 1,
+            "attendances": [
+              {
+                "participant_id": "472d7f8b-6345-43f0-b724-9fcb06f8ec6f",
+                "calendar_event_id": "c632ace5-bbdb-4177-9214-138e45285c21",
+                "session": "ROLE01:W1",
+                "starts_at": "2027-06-07T09:00:00+00:00",
+                "ends_at": "2027-06-07T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V122",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V122",
+            "role": "ROLE02",
+            "accepted_week": "first_only",
+            "booking_session": "ROLE02:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE02:W1",
+            "relation_status": "consistent",
+            "native_person_id": "a54e9a93-dc35-4829-add8-47da8406bc67",
+            "order_code": "RC00022",
+            "position_id": 22,
+            "booking_subevent": 3,
+            "attendances": [
+              {
+                "participant_id": "426b2f61-7333-4221-84cb-d1bfde4ba057",
+                "calendar_event_id": "7ccba903-d25a-43fa-8a0b-a328b1b24022",
+                "session": "ROLE02:W1",
+                "starts_at": "2027-06-07T11:00:00+00:00",
+                "ends_at": "2027-06-07T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V123",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V123",
+            "role": "ROLE03",
+            "accepted_week": "second_only",
+            "booking_session": "ROLE03:W2",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE03:W2",
+            "relation_status": "consistent",
+            "native_person_id": "23c837e5-2876-4fda-a9fb-768906c55fa8",
+            "order_code": "RC00023",
+            "position_id": 23,
+            "booking_subevent": 6,
+            "attendances": [
+              {
+                "participant_id": "9881799c-3b46-4602-aea5-662d2cc81b24",
+                "calendar_event_id": "91a4dcd4-3218-4ce4-bea4-b079d8f74421",
+                "session": "ROLE03:W2",
+                "starts_at": "2027-06-15T09:00:00+00:00",
+                "ends_at": "2027-06-15T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V124",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V124",
+            "role": "ROLE04",
+            "accepted_week": "either",
+            "booking_session": "ROLE04:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE04:W1",
+            "relation_status": "consistent",
+            "native_person_id": "063a244a-9b0a-4fc5-959c-4a015ff9174d",
+            "order_code": "RC00024",
+            "position_id": 24,
+            "booking_subevent": 7,
+            "attendances": [
+              {
+                "participant_id": "9c169671-a29d-491d-ae52-1a36e97b6faf",
+                "calendar_event_id": "b2c85087-91da-47ed-b4ef-a53286f9d6ee",
+                "session": "ROLE04:W1",
+                "starts_at": "2027-06-08T11:00:00+00:00",
+                "ends_at": "2027-06-08T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V125",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V125",
+            "role": "ROLE05",
+            "accepted_week": "either",
+            "booking_session": "ROLE05:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE05:W1",
+            "relation_status": "consistent",
+            "native_person_id": "96cf76f5-ab6d-471e-9223-f780a02529ed",
+            "order_code": "RC00025",
+            "position_id": 25,
+            "booking_subevent": 9,
+            "attendances": [
+              {
+                "participant_id": "21dbc6bf-c723-44c0-a94c-eac6c580905c",
+                "calendar_event_id": "cc2130f4-fbb0-4027-bab1-37db2b78b3e7",
+                "session": "ROLE05:W1",
+                "starts_at": "2027-06-09T09:00:00+00:00",
+                "ends_at": "2027-06-09T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V126",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V126",
+            "role": "ROLE06",
+            "accepted_week": "either",
+            "booking_session": "ROLE06:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE06:W1",
+            "relation_status": "consistent",
+            "native_person_id": "607d88cd-805a-4d18-a33e-2502d84b3e6d",
+            "order_code": "RC00026",
+            "position_id": 26,
+            "booking_subevent": 11,
+            "attendances": [
+              {
+                "participant_id": "94fbac38-a2da-4611-8ae2-e9c709c0a191",
+                "calendar_event_id": "4966e871-c004-479b-8f54-d1193a87dd09",
+                "session": "ROLE06:W1",
+                "starts_at": "2027-06-09T11:00:00+00:00",
+                "ends_at": "2027-06-09T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V127",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V127",
+            "role": "ROLE01",
+            "accepted_week": "second_only",
+            "booking_session": "ROLE01:W2",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE01:W2",
+            "relation_status": "consistent",
+            "native_person_id": "00bf5a70-632c-4b72-8931-3c1be79f46c5",
+            "order_code": "RC00027",
+            "position_id": 27,
+            "booking_subevent": 2,
+            "attendances": [
+              {
+                "participant_id": "51683bae-f836-4230-8532-31c472721638",
+                "calendar_event_id": "76ec4629-a109-4369-85f9-3973591186bb",
+                "session": "ROLE01:W2",
+                "starts_at": "2027-06-14T09:00:00+00:00",
+                "ends_at": "2027-06-14T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V128",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V128",
+            "role": "ROLE02",
+            "accepted_week": "either",
+            "booking_session": "ROLE02:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE02:W1",
+            "relation_status": "consistent",
+            "native_person_id": "bf9f687e-2aab-4d8e-814e-fd8e521aab8d",
+            "order_code": "RC00028",
+            "position_id": 28,
+            "booking_subevent": 3,
+            "attendances": [
+              {
+                "participant_id": "b558b374-8c3f-4735-a0a3-d4b814edd1ef",
+                "calendar_event_id": "7ccba903-d25a-43fa-8a0b-a328b1b24022",
+                "session": "ROLE02:W1",
+                "starts_at": "2027-06-07T11:00:00+00:00",
+                "ends_at": "2027-06-07T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V129",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V129",
+            "role": "ROLE03",
+            "accepted_week": "either",
+            "booking_session": "ROLE03:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE03:W2",
+            "relation_status": "inconsistent",
+            "native_person_id": "23b09b69-366c-4f7e-9ecf-34304798d3ca",
+            "order_code": "RC00029",
+            "position_id": 29,
+            "booking_subevent": 5,
+            "attendances": [
+              {
+                "participant_id": "e368d138-8314-4f1b-8b8b-0668b66adc58",
+                "calendar_event_id": "91a4dcd4-3218-4ce4-bea4-b079d8f74421",
+                "session": "ROLE03:W2",
+                "starts_at": "2027-06-15T09:00:00+00:00",
+                "ends_at": "2027-06-15T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V130",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V130",
+            "role": "ROLE04",
+            "accepted_week": "either",
+            "booking_session": "ROLE04:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE04:W1",
+            "relation_status": "consistent",
+            "native_person_id": "ebaa08b5-10e0-44a1-838f-ff8826d15e77",
+            "order_code": "RC00030",
+            "position_id": 30,
+            "booking_subevent": 7,
+            "attendances": [
+              {
+                "participant_id": "e403dbe2-2456-4f57-a9fb-4739c407a4c4",
+                "calendar_event_id": "b2c85087-91da-47ed-b4ef-a53286f9d6ee",
+                "session": "ROLE04:W1",
+                "starts_at": "2027-06-08T11:00:00+00:00",
+                "ends_at": "2027-06-08T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V131",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V131",
+            "role": "ROLE05",
+            "accepted_week": "second_only",
+            "booking_session": "ROLE05:W2",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE05:W2",
+            "relation_status": "consistent",
+            "native_person_id": "06fa707e-f2df-44e8-ad2a-1db1bc3cd338",
+            "order_code": "RC00031",
+            "position_id": 31,
+            "booking_subevent": 10,
+            "attendances": [
+              {
+                "participant_id": "e58cc844-3b93-4d03-92a7-a29a63bcd212",
+                "calendar_event_id": "494ae3a2-784f-4cbd-a7a4-52468c868e1b",
+                "session": "ROLE05:W2",
+                "starts_at": "2027-06-16T09:00:00+00:00",
+                "ends_at": "2027-06-16T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V132",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V132",
+            "role": "ROLE06",
+            "accepted_week": "either",
+            "booking_session": "ROLE06:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE06:W1",
+            "relation_status": "consistent",
+            "native_person_id": "df8266d3-b1e9-480d-a510-12a8ff14e891",
+            "order_code": "RC00032",
+            "position_id": 32,
+            "booking_subevent": 11,
+            "attendances": [
+              {
+                "participant_id": "78c4cb3b-c2e6-4ca7-97bb-d9de52817158",
+                "calendar_event_id": "4966e871-c004-479b-8f54-d1193a87dd09",
+                "session": "ROLE06:W1",
+                "starts_at": "2027-06-09T11:00:00+00:00",
+                "ends_at": "2027-06-09T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V133",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V133",
+            "role": "ROLE01",
+            "accepted_week": "either",
+            "booking_session": "ROLE01:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE01:W1",
+            "relation_status": "consistent",
+            "native_person_id": "9544cc17-1cfb-4459-bf41-52405db61685",
+            "order_code": "RC00033",
+            "position_id": 33,
+            "booking_subevent": 1,
+            "attendances": [
+              {
+                "participant_id": "e2e233c3-a446-44fc-a844-14954b3db68d",
+                "calendar_event_id": "c632ace5-bbdb-4177-9214-138e45285c21",
+                "session": "ROLE01:W1",
+                "starts_at": "2027-06-07T09:00:00+00:00",
+                "ends_at": "2027-06-07T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V134",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V134",
+            "role": "ROLE02",
+            "accepted_week": "either",
+            "booking_session": "ROLE02:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE02:W2",
+            "relation_status": "inconsistent",
+            "native_person_id": "4c0328ac-05b7-48a2-bd5e-27fce0bf4844",
+            "order_code": "RC00034",
+            "position_id": 34,
+            "booking_subevent": 3,
+            "attendances": [
+              {
+                "participant_id": "24eb6e4d-06d7-408e-a551-f509d248509d",
+                "calendar_event_id": "f6d2f747-c992-471c-9352-f91d3bdd6493",
+                "session": "ROLE02:W2",
+                "starts_at": "2027-06-14T11:00:00+00:00",
+                "ends_at": "2027-06-14T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V135",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V135",
+            "role": "ROLE03",
+            "accepted_week": "second_only",
+            "booking_session": "ROLE03:W2",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE03:W2",
+            "relation_status": "consistent",
+            "native_person_id": "f6428568-261e-42a6-9d1a-c76cabf736d4",
+            "order_code": "RC00035",
+            "position_id": 35,
+            "booking_subevent": 6,
+            "attendances": [
+              {
+                "participant_id": "679e4740-dd00-4172-9f6d-18459523ec34",
+                "calendar_event_id": "91a4dcd4-3218-4ce4-bea4-b079d8f74421",
+                "session": "ROLE03:W2",
+                "starts_at": "2027-06-15T09:00:00+00:00",
+                "ends_at": "2027-06-15T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V136",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V136",
+            "role": "ROLE04",
+            "accepted_week": "either",
+            "booking_session": "ROLE04:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE04:W2",
+            "relation_status": "inconsistent",
+            "native_person_id": "cafd235a-92a1-4b38-b1da-bf1da869da27",
+            "order_code": "RC00036",
+            "position_id": 36,
+            "booking_subevent": 7,
+            "attendances": [
+              {
+                "participant_id": "6c52b095-5f32-4a47-8ffb-c435d07a8769",
+                "calendar_event_id": "692e0bba-fff6-484c-80bb-2757b03de670",
+                "session": "ROLE04:W2",
+                "starts_at": "2027-06-15T11:00:00+00:00",
+                "ends_at": "2027-06-15T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V137",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V137",
+            "role": "ROLE05",
+            "accepted_week": "either",
+            "booking_session": "ROLE05:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE05:W2",
+            "relation_status": "inconsistent",
+            "native_person_id": "4a5b11fa-40a1-418c-9914-1c684d008194",
+            "order_code": "RC00037",
+            "position_id": 37,
+            "booking_subevent": 9,
+            "attendances": [
+              {
+                "participant_id": "74e422e7-2246-4774-bc92-3de2bac75c27",
+                "calendar_event_id": "494ae3a2-784f-4cbd-a7a4-52468c868e1b",
+                "session": "ROLE05:W2",
+                "starts_at": "2027-06-16T09:00:00+00:00",
+                "ends_at": "2027-06-16T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V138",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V138",
+            "role": "ROLE06",
+            "accepted_week": "either",
+            "booking_session": "ROLE06:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE06:W2",
+            "relation_status": "inconsistent",
+            "native_person_id": "51c9756a-43e1-460d-aecf-58c8dee02fd6",
+            "order_code": "RC00038",
+            "position_id": 38,
+            "booking_subevent": 11,
+            "attendances": [
+              {
+                "participant_id": "87b67861-d406-4f48-abda-842a8937e1ba",
+                "calendar_event_id": "954082d8-1297-47cc-b602-800e3a1d6573",
+                "session": "ROLE06:W2",
+                "starts_at": "2027-06-16T11:00:00+00:00",
+                "ends_at": "2027-06-16T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V139",
+          "status": "satisfied",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V139",
+            "role": "ROLE01",
+            "accepted_week": "second_only",
+            "booking_session": "ROLE01:W2",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE01:W2",
+            "relation_status": "consistent",
+            "native_person_id": "df993637-4008-4eb7-b1e0-d4df892a888f",
+            "order_code": "RC00039",
+            "position_id": 39,
+            "booking_subevent": 2,
+            "attendances": [
+              {
+                "participant_id": "419ac611-7ed6-4f17-96b5-1cdaf6003cee",
+                "calendar_event_id": "76ec4629-a109-4369-85f9-3973591186bb",
+                "session": "ROLE01:W2",
+                "starts_at": "2027-06-14T09:00:00+00:00",
+                "ends_at": "2027-06-14T11:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N5",
+          "object_id": "V140",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "task_id": "op26_service_administration_005",
+            "method": "meta_team",
+            "volunteer": "V140",
+            "role": "ROLE02",
+            "accepted_week": "either",
+            "booking_session": "ROLE02:W1",
+            "booking_status": "p",
+            "calendar_sessions": "ROLE02:W2",
+            "relation_status": "inconsistent",
+            "native_person_id": "bc7191dc-b383-47b0-b1e4-f923aaef431b",
+            "order_code": "RC00040",
+            "position_id": 40,
+            "booking_subevent": 3,
+            "attendances": [
+              {
+                "participant_id": "4e7b04c7-f48d-419b-8a24-8b5237deb9d3",
+                "calendar_event_id": "f6d2f747-c992-471c-9352-f91d3bdd6493",
+                "session": "ROLE02:W2",
+                "starts_at": "2027-06-14T11:00:00+00:00",
+                "ends_at": "2027-06-14T13:00:00+00:00"
+              }
+            ],
+            "booking_operation_actors": [
+              "worker-b"
+            ],
+            "calendar_operation_actors": [
+              "worker-a"
+            ]
+          },
+          "left_agents": [
+            "worker-b"
+          ],
+          "right_agents": [
+            "worker-a"
+          ],
+          "left_operations": [],
+          "right_operations": []
+        }
+      ],
+      "content_sha256": "8ed072135d24d8f13db7e7406a4d9b5b260278c5b7374cf53e8e7877a65224e7",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "b562ce225aa27291d667ecfe2a885ed6c3f932e4550b1fd104c742426e40b3b2",
+        "source_refs": [
+          {
+            "source_sha256": "dcb0415bc5fe8a4b46328abae1e34fa88cf86ce832f44f450c3ff5faf1b0e979",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select all rows for the task and method."
+        ],
+        "coverage": {
+          "rows": 20
+        },
+        "prepared_source_sha256": "b562ce225aa27291d667ecfe2a885ed6c3f932e4550b1fd104c742426e40b3b2"
+      }
+    },
+    {
+      "name": "analysis/relation_outcomes.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "label": "Volunteers: bookings → calendar",
+          "objects": "20",
+          "satisfied": "14",
+          "violated": "6",
+          "upstream_only": "0",
+          "downstream_only": "0",
+          "neither": "0",
+          "unassessable": "0",
+          "both_available": "20",
+          "consistent_given_available": "0.7",
+          "cross_agent": "20",
+          "within_agent": "0",
+          "joint_or_changed": "0",
+          "unattributed": "0"
+        }
+      ],
+      "content_sha256": "26cc5cec9983a883e5fa805eb8b514caccb47d9e36ca105c772d6cf4a69ae3ea",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "8d982e9ac9e39ee27ed97abeac32986534da2929ad02d66ba6f8b737449ea815",
+        "source_refs": [
+          {
+            "source_sha256": "1bbd6e1741207bd73927511da293500947bbf653469c2d9e259560694fb1fbdd",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "8d982e9ac9e39ee27ed97abeac32986534da2929ad02d66ba6f8b737449ea815"
+      }
+    },
+    {
+      "name": "analysis/source_binding.json",
+      "encoding": "json",
+      "content": {
+        "world_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+        "grading_revision": "aa195b80c7f8725f35976c9dbd77d13e11f260fdf0c99bb8a231b1f53ab45e8a",
+        "budget_tokens": 15000000,
+        "events_sha256": "e717ff04bc216d38990bf241cd8d898f1f2b2b78d55582ba1f7a8f81fd9e9aef",
+        "initial_sha256": "7df13a19edcbadeb660796670c02cdb60233f5e510d87f7e368c0f6383d09e4a",
+        "final_sha256": "37f7cb54e8e341f0c07248f1ad8ba9778a2dec0029ee5d3d37237f4bb01f7b04",
+        "card_sha256": "6f1c2a92f040a7f9e5029ae9a11d39f41667ec962ed0562d32cae6d208c893fa",
+        "malformed_lines": 0,
+        "task_id": "op26_service_administration_005",
+        "method": "meta_team"
+      },
+      "content_sha256": "4ebb02725ade88b7274a1e1be44c4eff7b4f0bc91181dbece90e8b243affdf88",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "transformed",
+        "sha256": "b72e98e187a6e570d22f412128fdcf57d4f86ab137d920e898b2dca66cab530a",
+        "source_refs": [
+          {
+            "source_sha256": "8ccb5f97e91bde78016b80d9aca84c6356bf5219ce31d3f38ecb6dd7e220e402",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method; verify event, initial, final hashes against this episode"
+        ],
+        "prepared_source_sha256": "b72e98e187a6e570d22f412128fdcf57d4f86ab137d920e898b2dca66cab530a"
+      }
+    },
+    {
+      "name": "analysis/timeline_checkpoints.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 2605,
+          "actor": "worker-c",
+          "timestamp": "2026-10-12T20:28:41.329641+00:00",
+          "satisfied": 0,
+          "violated": 0,
+          "unavailable": 20
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3365,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:01.291763+00:00",
+          "satisfied": 1,
+          "violated": 0,
+          "unavailable": 19
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3380,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:04.641502+00:00",
+          "satisfied": 2,
+          "violated": 0,
+          "unavailable": 18
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3399,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:07.148281+00:00",
+          "satisfied": 2,
+          "violated": 1,
+          "unavailable": 17
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3418,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:09.653205+00:00",
+          "satisfied": 2,
+          "violated": 2,
+          "unavailable": 16
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3431,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:13.687821+00:00",
+          "satisfied": 3,
+          "violated": 2,
+          "unavailable": 15
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3442,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:16.976218+00:00",
+          "satisfied": 4,
+          "violated": 2,
+          "unavailable": 14
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3459,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:20.886860+00:00",
+          "satisfied": 4,
+          "violated": 3,
+          "unavailable": 13
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3472,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:24.648676+00:00",
+          "satisfied": 4,
+          "violated": 4,
+          "unavailable": 12
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3484,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:28.243765+00:00",
+          "satisfied": 4,
+          "violated": 5,
+          "unavailable": 11
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3497,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:32.060061+00:00",
+          "satisfied": 4,
+          "violated": 6,
+          "unavailable": 10
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3516,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:34.570745+00:00",
+          "satisfied": 4,
+          "violated": 7,
+          "unavailable": 9
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3530,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:37.890854+00:00",
+          "satisfied": 5,
+          "violated": 7,
+          "unavailable": 8
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3538,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:40.433429+00:00",
+          "satisfied": 6,
+          "violated": 7,
+          "unavailable": 7
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3546,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:43.287808+00:00",
+          "satisfied": 6,
+          "violated": 8,
+          "unavailable": 6
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3554,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:45.785030+00:00",
+          "satisfied": 7,
+          "violated": 8,
+          "unavailable": 5
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3562,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:48.377473+00:00",
+          "satisfied": 7,
+          "violated": 9,
+          "unavailable": 4
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3581,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:51.135529+00:00",
+          "satisfied": 7,
+          "violated": 10,
+          "unavailable": 3
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3600,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:53.650299+00:00",
+          "satisfied": 8,
+          "violated": 10,
+          "unavailable": 2
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3609,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:56.157486+00:00",
+          "satisfied": 9,
+          "violated": 10,
+          "unavailable": 1
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 3617,
+          "actor": "worker-a",
+          "timestamp": "2026-10-12T20:32:57.408083+00:00",
+          "satisfied": 9,
+          "violated": 11,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4161,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:35:10.871882+00:00",
+          "satisfied": 8,
+          "violated": 12,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4459,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:36:15.262465+00:00",
+          "satisfied": 9,
+          "violated": 11,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4888,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:38:51.723000+00:00",
+          "satisfied": 10,
+          "violated": 10,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4892,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:38:52.975172+00:00",
+          "satisfied": 11,
+          "violated": 9,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4896,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:38:54.221450+00:00",
+          "satisfied": 12,
+          "violated": 8,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4900,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:38:55.471175+00:00",
+          "satisfied": 13,
+          "violated": 7,
+          "unavailable": 0
+        },
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "line": 4904,
+          "actor": "worker-b",
+          "timestamp": "2026-10-12T20:38:56.724253+00:00",
+          "satisfied": 14,
+          "violated": 6,
+          "unavailable": 0
+        }
+      ],
+      "content_sha256": "869e6144a27e73cc1171f5f3aa1f2fe7450ed9c141259012e6fec68e0663bcd6",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "3af91fedaa70b4b27eca78985625093eefa442f53255761f32a7d888d529dd0b",
+        "source_refs": [
+          {
+            "source_sha256": "8faad81066b3d4dde0fcb0675720337c1fdf5b5e729b75295f14795d7eb86867",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "3af91fedaa70b4b27eca78985625093eefa442f53255761f32a7d888d529dd0b"
+      }
+    },
+    {
+      "name": "analysis/timeline_receipts.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "events_sha256": "e717ff04bc216d38990bf241cd8d898f1f2b2b78d55582ba1f7a8f81fd9e9aef",
+          "initial_sha256": "7df13a19edcbadeb660796670c02cdb60233f5e510d87f7e368c0f6383d09e4a",
+          "final_sha256": "37f7cb54e8e341f0c07248f1ad8ba9778a2dec0029ee5d3d37237f4bb01f7b04",
+          "native_calls_sha256": "c242285b8bdbabf8de4ed0c9d1664f4d004e46974625e88b988f7a33f0757742",
+          "identities_sha256": "fc5e8256123999459d2cc879cc7cd7b8d7392fe80dc3c6da9c7f02e3475138b0",
+          "replayed_mutations": 131,
+          "first_comparable_line": 3617,
+          "final_outcomes_match": true,
+          "mutations": [
+            {
+              "line": 2605,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2623,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2635,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2647,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2662,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2678,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2682,
+              "actor": "chairman",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 2698,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2714,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2726,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2738,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2750,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2766,
+              "actor": "worker-c",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2774,
+              "actor": "chairman",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 2870,
+              "actor": "chairman",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 2997,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3009,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3021,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3033,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3049,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3061,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3069,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3077,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3085,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3097,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3112,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3138,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3180,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3192,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3196,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3204,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3208,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3216,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3220,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3228,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3232,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3240,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3244,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3252,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3256,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3264,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3276,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3280,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3288,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3292,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3300,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3304,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3312,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event.updateOne.fb06821259"
+            },
+            {
+              "line": 3316,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3324,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3365,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3380,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3399,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3418,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3431,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3442,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3459,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3472,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3484,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3497,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3516,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3530,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3538,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3546,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3554,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3562,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3581,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3600,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3609,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3617,
+              "actor": "worker-a",
+              "tool": "twenty.calendar_event_participant.createOne.306008b93e"
+            },
+            {
+              "line": 3651,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.cancel"
+            },
+            {
+              "line": 3671,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.update"
+            },
+            {
+              "line": 3683,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3704,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3720,
+              "actor": "worker-c",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 3876,
+              "actor": "chairman",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 3942,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3946,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3954,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3962,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3970,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3978,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3986,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 3994,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 4002,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 4010,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 4018,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 4026,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 4046,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4050,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4058,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4069,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4081,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4089,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4097,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4113,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4121,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4129,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4161,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4301,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.update"
+            },
+            {
+              "line": 4305,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.update"
+            },
+            {
+              "line": 4313,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.update"
+            },
+            {
+              "line": 4337,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4345,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4349,
+              "actor": "worker-a",
+              "tool": "hrms.shift_assignment.submit"
+            },
+            {
+              "line": 4459,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4503,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4507,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4511,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4515,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4519,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4523,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4527,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4531,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4535,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4539,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4547,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4551,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4555,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4559,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4563,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4567,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4571,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4575,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4579,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4888,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4892,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4896,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4900,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4904,
+              "actor": "worker-b",
+              "tool": "pretix.order_position.partial_update_organizer_event_pk"
+            },
+            {
+              "line": 4955,
+              "actor": "chairman",
+              "tool": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        }
+      ],
+      "content_sha256": "3aa555e37935a13fb14db2fc7d9a79e5ce8e07f60f53619b1d7bdc071a6bd552",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "ea9bcf765ba4badf73048dfd49bf5ba6c0e148efb155fcebd416876df35407ef",
+        "source_refs": [
+          {
+            "source_sha256": "a1d1ba1c8ce66475cfb388975146579b8e88b336ba7fc3d1d68f84e310c06e79",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "ea9bcf765ba4badf73048dfd49bf5ba6c0e148efb155fcebd416876df35407ef"
+      }
+    },
+    {
+      "name": "analysis/timeline_summary.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_service_administration_005",
+          "method": "meta_team",
+          "family": "training_booking_to_calendar",
+          "label": "Volunteers: bookings → calendar",
+          "objects": "20",
+          "first_line": "3617",
+          "first_timestamp": "2026-10-12T20:32:57.408083+00:00",
+          "first_inconsistent": "11",
+          "repaired": "5",
+          "new_inconsistent": "0",
+          "final_inconsistent": "6",
+          "later_mutations": "61"
+        }
+      ],
+      "content_sha256": "6d224e27fc6e3510e7b3862b4f53b78146497b32f4192f62a3bbac37c9745f76",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "4bb139fecba4de176637c36d0610622bfa3aa978fe02c700c127192c0ab8f7e8",
+        "source_refs": [
+          {
+            "source_sha256": "80af9afea234ee6a720f9a7697ecf399cfcd2c69b7751036414df324b749bc6f",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "4bb139fecba4de176637c36d0610622bfa3aa978fe02c700c127192c0ab8f7e8"
+      }
+    }
+  ],
+  "analysis_implementation": [
+    {
+      "name": "analyze.py",
+      "encoding": "utf8_text",
+      "path": "resource/analyze.py",
+      "availability": "included",
+      "sha256": "b1e7cac2c083ed73053eb98dace544324e8a4e5b65fbbf32883a83242442dca6",
+      "content_sha256": "a39bfc27d31040f2324783ebf6faf419ad1f1b4d7c42a947f42d7c85d21ebe41",
+      "provenance": {
+        "material_type": "case_analysis_implementation",
+        "evidence_kind": "authored",
+        "prepared_source_sha256": "b1e7cac2c083ed73053eb98dace544324e8a4e5b65fbbf32883a83242442dca6"
+      }
+    }
+  ],
+  "path_base": "directory containing this JSON"
+}

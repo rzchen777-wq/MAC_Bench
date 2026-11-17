@@ -1,0 +1,944 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "07_exhibition_superagent",
+  "task_id": "op26_project_content_operations_002",
+  "method": "superagent",
+  "execution_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+  "grading_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+  "category": "05_run",
+  "files": [
+    {
+      "name": "result.json",
+      "encoding": "json",
+      "content": {
+        "format": "collaboration.episode.v2",
+        "task_id": "op26_project_content_operations_002",
+        "world_id": "op26_project_content_operations_002",
+        "world_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+        "scenario_family": "project_content_operations",
+        "category": "project_content_operations",
+        "split": "test",
+        "phase": "test",
+        "baseline": "superagent",
+        "instance_id": "op26_project_content_operations_002-937a5a4650c244dca363f337e8eac3df",
+        "status": "completed",
+        "closed": true,
+        "model": "deepseek-flash",
+        "started_at_utc": "2026-11-05T12:08:40.498912+00:00",
+        "initial_state_matches": true,
+        "budget": {
+          "max_model_calls": 3000,
+          "max_env_actions": 9000,
+          "max_tool_calls": 9000,
+          "max_tokens": 15000000,
+          "max_wall_seconds": 7200,
+          "max_invalid_actions": 5,
+          "max_repeated_actions": 4
+        },
+        "stop_reason": "budget:tokens",
+        "evaluation_status": "failed",
+        "task_complete": false,
+        "task_success": false,
+        "score": 0.0,
+        "gc": 0.42857142857142855,
+        "ps": 0.42857142857142855,
+        "rr": 0.0,
+        "model_calls": 143,
+        "model_call_attempts": 143,
+        "tool_calls": 258,
+        "input_tokens": 15174099,
+        "output_tokens": 46776,
+        "token_limit_exceeded": true,
+        "wall_limit_exceeded": false,
+        "agents_used": [
+          "116fc7e9-124a-417e-8dd2-1a353054ad00",
+          "superagent-router",
+          "worker-6d585352-f792-4f6d-a91e-424bb5df1a00"
+        ],
+        "active_agents_peak": 2,
+        "agents_active_at_return": 0,
+        "internal_control_calls": 5,
+        "method_provenance": {
+          "method": "superagent",
+          "variant": "homogeneous_backbone_shared_world",
+          "resolved_config_hash": "7fb6374993fb5da194a70835bda26be1e8caf9dc5753a9b6fda14041f69e9edf"
+        },
+        "elapsed_seconds": 1109.8761262027547,
+        "finished_at_utc": "2026-11-05T12:27:10.375017+00:00"
+      },
+      "content_sha256": "9f2df7b79550beb746f83ecd26fe6ad01a7d18b1ac262338f053f747133bf4f9",
+      "provenance": {
+        "member": "result.json",
+        "material_type": "identity",
+        "evidence_kind": "recorded",
+        "sha256": "7807db4ece69a838834c46d424b8de4a03b25ce633f3130b774ab9ab521bedce",
+        "source_refs": [
+          {
+            "source_sha256": "7807db4ece69a838834c46d424b8de4a03b25ce633f3130b774ab9ab521bedce",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "7807db4ece69a838834c46d424b8de4a03b25ce633f3130b774ab9ab521bedce"
+      }
+    },
+    {
+      "name": "native/episode.json",
+      "encoding": "json",
+      "content": {
+        "task": {
+          "taskId": "op26_project_content_operations_002",
+          "workspace": "/work/project",
+          "instruction": "Complete the task in public/task.txt. Start by reading it with read_resource(resource=\"public/task.txt\"). The task requirements and supporting files remain available throughout the episode. Read public/environment.md for record-directory and tool conventions.",
+          "interactionInstructions": "# Role and Goal\nComplete the user's task by making the required changes in the live business applications.\nUse the supplied application tools to read and change business state. The shared workspace contains the public task materials and is available for scripts and notes. These files describe the initial task; live application state is accessed through the application tools.\n\n# Task Materials\nRead public/task.txt in full before making changes. Follow next_offset to continue an incomplete read.\nUse list_resources to find supporting files. Use query_resource to look up IDs in public JSON,\nand search_resource to locate passages in public text files. Consult the ID mapping as needed. Read public/tool_tutorial.md for a worked tool-use example. Prefer public/records.json for readable initial locators; public/environment.md explains identifier namespaces and query examples.\n\n# Application Tools\nDiscover applications with list_apps and operations with list_tools.\nBefore using an unfamiliar operation, read describe_tool. Copy operation names exactly,\nincluding suffixes, and follow the documented input schema.\nIdentify records by their native IDs; names alone may be ambiguous.\nFor call_tool, use a new request_id for each new action or fresh read.\nReuse an ID only to recover the receipt for that same logical call.\n\n# Results and Verification\nInspect operation results and read back current application records to verify changes.\nAn accepted or unknown receipt does not establish completion.\nUse read_result or query_result to inspect a saved large result without executing the operation again.\nPublic files and saved receipts are reference material, not live application state.\nA saved receipt and its aggregates cover only that response; retrieve additional application\npages through fresh application reads.\n\n# Completion\nCheck the resulting application state before reporting completion.\nSummarize completed work and any unresolved requirements.\nA completion report does not change application state.\n\n# Structured records and appointments\nFor a JSON business register use records.note.create/read/update (or records.task.*\nfor a task). Supply title and a content object directly; the tool serializes it to\nbodyV2.markdown. Public recording requirements still define the fields, titles,\nbusiness/native identifier meanings and required record links. This is a general\nJSON interface, not a task-specific field checker or business approval.\n\ncalendar.appointment.create/read/update maintains one explicitly supplied event,\nits selected visible calendar and the participants you supply. It does not select\na schedule, reserve a venue, submit staffing, change bookings or send confirmations.\nUpdate adds/updates supplied relationships and preserves omitted relationships.\nUse native tools for removals and specialized calendar operations.\n\nRead operation cards. Partial/unknown outcomes include confirmed IDs and native\nstep receipts. Inspect live state and repair an existing object with update; do\nnot repeat create with a new request ID. Old IDs return saved receipts, not live\nobservations. Original native operations remain available.\n\nPretix query contains declared parameters; misspelled/unknown names are rejected\nbefore execution. raw_query is an explicit escape hatch for unverified native\nextensions, whose filter effect the server may ignore. Saved pagination returns\nnext_query and, when necessary, next_raw_query separately.\n\nUse the business dates and timezones in the task and source documents, with\nexplicit dates/timestamps in operations. Native audit clocks (createdAt/modified)\nare execution timestamps, not the task's business date. Background HR scheduling\nis paused; container OS time is not frozen. Appointment times require a timezone.\n\n# Editing a large register\n\nFor an existing JSON register, discover `records.note.read_rows`\nand `records.note.patch_rows` (or the corresponding `records.task.*` tools).\nSupply its native `record_id`, the public row-key field, and `array_path`, a JSON\nPointer to the actual array. For example, the volunteer credentials register uses\n`array_path=\"/volunteers\"` and `key_field=\"id\"`; a financial register can use\n`array_path=\"/results\"` and `key_field=\"business_id\"`. The default `/rows` applies\nonly to formats that actually use `rows`. Do not rename fields to fit the tool.\nRead just the needed `row_ids`, or page through rows using `next_cursor`.\n\nTo edit, pass the returned `content_version` as `expected_version` and explicitly\nprovide `updates=[{\"key\":\"<existing key>\",\"set\":{\"<field>\":\"<value>\"}}]`.\nOnly the supplied top-level fields in those rows change. Nested objects and arrays\nare replaced when supplied. Other rows, other content fields, the title and native\nrelationships are preserved. To build a new register, create the required public\ntitle and the required structure, for example `content={\"volunteers\":[]}`, then\nuse explicit `insert_rows` batches with `array_path=\"/volunteers\"`. Use\n`delete_ids` only when the task authorizes removing register rows; it never cancels\nor deletes a booking or calendar event.\n\nKeys must be unique; missing or overlapping edits reject the whole batch before\nwriting. A stale version also rejects without writing. Read fresh rows, reconcile\nthe latest content and retry with a new request ID. Agent calls through this world\nservice are serialized, but this does not promise a transaction against external\napplication writers. Unknown or partial write outcomes still require inspecting\nreceipts and live state before issuing another write. Replaying a request returns\nits old receipt, not a live read. These helpers do not decide business outcomes,\nfill required fields or execute the calendar, HRMS or financial work claimed by\nregister rows. Original whole-document and native tools remain available.\n\n\n# Data Processing\nUse compute for SQL over public JSON and your saved observations. Read public/data_guide.md for source tables, output schemas and result references. No shell is available. Derived data does not change application state.\n"
+        },
+        "stateDirectory": "$REPO/outputs/evaluation/superagent_main/deepseek_test6_20261105/op26_project_content_operations_002/attempts/838bd66f7fed468c99fd33a8a14a52ac/episode/native/harness",
+        "worldURL": "http://127.0.0.1:44633/world",
+        "tools": [
+          {
+            "name": "list_resources",
+            "description": "List public task documents and supporting files, with their sizes. No file contents.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "read_resource",
+            "description": "Read a public file returned by list_resources. Text uses offset (characters) and length (default 8000, maximum 12000); continue from next_offset. JSON uses path (JSON Pointer), cursor and limit; follow returned paths/next_cursor for exact values. Files are read-only task materials, not current application state.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "resource": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "offset": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "length": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 12000
+                },
+                "path": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "string"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "resource"
+              ],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "query_resource",
+            "description": "Find/project/aggregate records in a public JSON file without reading it all. Query a JSON object/array at path (JSON Pointer). keys selects exact object keys or array indices; query matches a literal substring in keys/values, case-insensitively. where combines predicates with AND; predicate paths and fields are relative to each row. fields maps output labels to JSON Pointers (e.g. {\"id\":\"/identity/id\"}); omit fields for small row previews and recovery paths. sort orders by a scalar field. aggregates [{name,op,path}] compute over ALL matched rows before pagination; count needs no path, other operations require a numeric field. Missing/non-numeric values are reported. Results include total_matched, exact row paths and next_cursor; repeat identical arguments with cursor to continue in the same tool. Read and query cursors are not interchangeable; changing any options requires restarting without cursor. Large field values return recovery paths instead of full contents.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "resource": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "path": {
+                  "type": "string"
+                },
+                "keys": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 1000,
+                  "uniqueItems": true
+                },
+                "query": {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                "fields": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "maxProperties": 30
+                },
+                "where": {
+                  "type": "array",
+                  "maxItems": 20,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "path": {
+                        "type": "string"
+                      },
+                      "op": {
+                        "enum": [
+                          "eq",
+                          "in",
+                          "contains",
+                          "gt",
+                          "gte",
+                          "lt",
+                          "lte",
+                          "exists"
+                        ]
+                      },
+                      "value": {}
+                    },
+                    "required": [
+                      "path",
+                      "op",
+                      "value"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "sort": {
+                  "type": "object",
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "descending": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "path"
+                  ],
+                  "additionalProperties": false
+                },
+                "aggregates": {
+                  "type": "array",
+                  "maxItems": 20,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 80
+                      },
+                      "op": {
+                        "enum": [
+                          "count",
+                          "sum",
+                          "min",
+                          "max",
+                          "mean"
+                        ]
+                      },
+                      "path": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "op"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "cursor": {
+                  "type": "string"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "resource"
+              ],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "search_resource",
+            "description": "Find literal text in a public text file, case-insensitively. Returns bounded excerpts with exact offsets for read_resource. query is literal text, not a regex. Repeat the same query/context/limit with next_cursor to continue. For JSON records use query_resource instead.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "resource": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "query": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "context": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 1000
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                },
+                "cursor": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "resource",
+                "query"
+              ],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "list_apps",
+            "description": "List applications accessible to your fixed world and role.",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "list_tools",
+            "description": "Find available business operations, including typed record forms where configured. query matches all words in tool names/descriptions, case-insensitively; camelCase and underscores are treated as word boundaries. Use an entity name such as task or shift assignment; no semantic/synonym search. Page with next_cursor; omit query to list all operations. Copy returned tool names exactly, including suffixes.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "app": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "query": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "entity": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "read_only": {
+                  "type": "boolean"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "describe_tool",
+            "description": "Read an operation card with expanded request structure, a fictional call template, projection paths and lifecycle rules. section=input also returns expanded input when path is omitted. Follow explicit details links for deferred constraints; raw_input preserves the exact original schema. path is a JSON Pointer. Use next_cursor to continue the same path/limit.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "tool_name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "section": {
+                  "enum": [
+                    "usage",
+                    "input",
+                    "raw_input",
+                    "fields",
+                    "output",
+                    "lifecycle",
+                    "errors",
+                    "examples"
+                  ]
+                },
+                "path": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "tool_name"
+              ],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "call_tool",
+            "description": "Execute one registered operation. Supply either arguments or arguments_ref={result_ref,path}, a JSON Pointer selecting a complete argument object from your saved compute/tool receipt. The resolved object is checked against the same input schema; no authority is added. Twenty filter/id/data and optional fields are siblings. Use a new request_id for each different call or fresh read; reuse it only to recover the same receipt. accepted/unknown do not establish completion. A record form may return partial with record_id and native step receipts: inspect live state; do not repeat create. Large results supply result_ref for read_result.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "tool_name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "arguments": {
+                  "type": "object"
+                },
+                "arguments_ref": {
+                  "type": "object",
+                  "properties": {
+                    "result_ref": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "path": {
+                      "type": "string",
+                      "default": "/data"
+                    }
+                  },
+                  "required": [
+                    "result_ref"
+                  ],
+                  "additionalProperties": false
+                },
+                "request_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                }
+              },
+              "required": [
+                "tool_name",
+                "request_id"
+              ],
+              "additionalProperties": false,
+              "oneOf": [
+                {
+                  "required": [
+                    "arguments"
+                  ],
+                  "not": {
+                    "required": [
+                      "arguments_ref"
+                    ]
+                  }
+                },
+                {
+                  "required": [
+                    "arguments_ref"
+                  ],
+                  "not": {
+                    "required": [
+                      "arguments"
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "compute",
+            "description": "Run a bounded read-only SQLite SELECT/CTE over named input tables. Each source selects a public JSON resource, your saved result_ref, or literal rows; path is a JSON Pointer, decode_json parses an explicitly selected JSON string. Array objects become rows with their exact field names; nested objects/arrays are JSON strings usable with json_extract/json_each. Use JOIN, GROUP BY, DISTINCT, arithmetic, round and SQLite JSON functions. Pass values through parameters (SQL ?). output=rows returns data.rows; output=json_value decodes one JSON-text cell into data.value, useful for building tool arguments with json_object/json_group_array. Results are saved receipts: pass their reference to call_tool.arguments_ref or another compute source. No files, network, native database, task solution, grading or application writes are available. Public facts are initial evidence; saved results are observations, never automatically live state. Input/output limits: 50,000 rows and 10 MB each, at most 40 sources; complex queries stop on budget. Inspect full large results with read_result/query_result. No business choice is inferred.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "sources": {
+                  "type": "object",
+                  "minProperties": 0,
+                  "maxProperties": 40,
+                  "propertyNames": {
+                    "pattern": "^[A-Za-z][A-Za-z0-9_]{0,39}$"
+                  },
+                  "additionalProperties": {
+                    "type": "object",
+                    "properties": {
+                      "resource": {
+                        "type": "string"
+                      },
+                      "result_ref": {
+                        "type": "string"
+                      },
+                      "path": {
+                        "type": "string"
+                      },
+                      "rows": {
+                        "type": "array",
+                        "maxItems": 50000
+                      },
+                      "decode_json": {
+                        "type": "boolean"
+                      }
+                    },
+                    "required": [],
+                    "additionalProperties": false,
+                    "oneOf": [
+                      {
+                        "required": [
+                          "resource"
+                        ]
+                      },
+                      {
+                        "required": [
+                          "result_ref"
+                        ]
+                      },
+                      {
+                        "required": [
+                          "rows"
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "sql": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 40000
+                },
+                "parameters": {
+                  "type": "array",
+                  "maxItems": 1000,
+                  "items": {
+                    "type": [
+                      "string",
+                      "number",
+                      "integer",
+                      "null",
+                      "boolean"
+                    ]
+                  }
+                },
+                "output": {
+                  "enum": [
+                    "rows",
+                    "json_value"
+                  ],
+                  "default": "rows"
+                },
+                "request_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                }
+              },
+              "required": [
+                "sources",
+                "sql",
+                "request_id"
+              ],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "read_result",
+            "description": "Read your saved tool result without re-executing it. result_ref comes from call_tool; path is a JSON Pointer (default /data). Follow returned paths and next_cursor to read exact nested values or long strings. Saved data is historical: use a fresh native read to check current state.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "result_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "path": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "result_ref"
+              ],
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "query_result",
+            "description": "Query a saved call_tool receipt, not live state; no app operation is repeated. Default path=/data. Native pagination is separate: aggregates cover only this saved receipt. Query a JSON object/array at path (JSON Pointer). keys selects exact object keys or array indices; query matches a literal substring in keys/values, case-insensitively. where combines predicates with AND; predicate paths and fields are relative to each row. fields maps output labels to JSON Pointers (e.g. {\"id\":\"/identity/id\"}); omit fields for small row previews and recovery paths. sort orders by a scalar field. aggregates [{name,op,path}] compute over ALL matched rows before pagination; count needs no path, other operations require a numeric field. Missing/non-numeric values are reported. Results include total_matched, exact row paths and next_cursor; repeat identical arguments with cursor to continue in the same tool. Read and query cursors are not interchangeable; changing any options requires restarting without cursor. Large field values return recovery paths instead of full contents.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "result_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "path": {
+                  "type": "string"
+                },
+                "keys": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 1000,
+                  "uniqueItems": true
+                },
+                "query": {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                "fields": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "maxProperties": 30
+                },
+                "where": {
+                  "type": "array",
+                  "maxItems": 20,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "path": {
+                        "type": "string"
+                      },
+                      "op": {
+                        "enum": [
+                          "eq",
+                          "in",
+                          "contains",
+                          "gt",
+                          "gte",
+                          "lt",
+                          "lte",
+                          "exists"
+                        ]
+                      },
+                      "value": {}
+                    },
+                    "required": [
+                      "path",
+                      "op",
+                      "value"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "sort": {
+                  "type": "object",
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "descending": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "path"
+                  ],
+                  "additionalProperties": false
+                },
+                "aggregates": {
+                  "type": "array",
+                  "maxItems": 20,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 80
+                      },
+                      "op": {
+                        "enum": [
+                          "count",
+                          "sum",
+                          "min",
+                          "max",
+                          "mean"
+                        ]
+                      },
+                      "path": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "name",
+                      "op"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "cursor": {
+                  "type": "string"
+                },
+                "limit": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "result_ref"
+              ],
+              "additionalProperties": false
+            }
+          }
+        ],
+        "model": "deepseek-flash",
+        "modelURL": "http://127.0.0.1:36609",
+        "thinking": "disabled",
+        "maxTokens": 32768,
+        "contextWindow": 1000000,
+        "backgroundMs": 1800000
+      },
+      "content_sha256": "340e7112f856f8e1f129ba22dbba28e2cd5046bd9065b822fefe0d283aee7552",
+      "provenance": {
+        "member": "native/episode.json",
+        "material_type": "identity",
+        "evidence_kind": "transformed",
+        "sha256": "a768266ea41d96583ab28efedf102a919400832569b7f7db56961c8c068cea3b",
+        "source_refs": [
+          {
+            "source_sha256": "006ea0343bcc35624326d67b797de8081f74340acb8cb56726926bbf1462fae5",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          {
+            "sanitize": {
+              "host_root_replacements": 1
+            }
+          }
+        ],
+        "prepared_source_sha256": "a768266ea41d96583ab28efedf102a919400832569b7f7db56961c8c068cea3b"
+      }
+    },
+    {
+      "name": "native/method.json",
+      "encoding": "json",
+      "content": {
+        "method": "superagent",
+        "variant": "homogeneous_backbone_shared_world",
+        "resolved_config_hash": "7fb6374993fb5da194a70835bda26be1e8caf9dc5753a9b6fda14041f69e9edf",
+        "configuration": {
+          "format": "collaboration.method_spec.v1",
+          "implementation_status": "implemented",
+          "method": "superagent",
+          "protocol_ref": "configs/evaluation/baseline_protocol.yaml",
+          "adapter_entrypoint": "mac_bench.baselines.superagent.tasks:Superagent",
+          "variant": "homogeneous_backbone_shared_world",
+          "llm": {
+            "base_url": null,
+            "model_name": null,
+            "api_key": null,
+            "api_key_env": "MAC_BENCH_LLM_API_KEY",
+            "timeout_seconds": 180,
+            "max_retries": 0,
+            "thinking": "disabled"
+          },
+          "model_bindings": {
+            "router": "deepseek-flash",
+            "workers": "deepseek-flash",
+            "subagents": "deepseek-flash",
+            "compaction": "deepseek-flash"
+          },
+          "execution": {
+            "workspace": "shared_episode_world",
+            "background_grace_seconds": 1800
+          },
+          "model_parameters": {
+            "max_tokens": 32768
+          },
+          "_protocol": {
+            "format": "collaboration.baseline_protocol.v1",
+            "implementation_status": "implemented",
+            "model": {
+              "source": "experiment.model",
+              "homogeneous": true,
+              "gateway": "episode.recorded_client",
+              "parameters_source": "experiment.model_parameters",
+              "retries_source": "recorded_gateway_no_hidden_retries",
+              "count_provider_attempts": true
+            },
+            "budget": {
+              "source": "experiment.episode_budget",
+              "scope": "all_method_workers_and_helpers",
+              "charge_environment_calls": true,
+              "record_internal_control_calls_separately": true
+            },
+            "world": {
+              "provider": "modal",
+              "owner": "evaluation.task_handle",
+              "workspace_scope": "episode",
+              "shared_by_all_workers": true,
+              "reset_scope": "between_episodes_only",
+              "submission": "actual_final_candidate",
+              "private_grading": "after_method_workers_stop",
+              "test_private_feedback": false
+            },
+            "learning": {
+              "adaptation_split": "dev",
+              "freeze_before_test": true,
+              "test_cross_task_updates": false
+            },
+            "records": {
+              "retain_native_traces": true,
+              "model_call_tags": [
+                "agent_id",
+                "role",
+                "phase",
+                "logical_call_id",
+                "provider_attempt_id"
+              ],
+              "events": [
+                "agent_start",
+                "agent_end",
+                "delegate",
+                "message_send",
+                "message_receive",
+                "method_stop"
+              ],
+              "provenance": [
+                "source_revision",
+                "adapter_revision",
+                "resolved_config_hash",
+                "frozen_artifact_hash"
+              ]
+            }
+          },
+          "_spec_path": "$REPO/configs/baselines/superagent.yaml",
+          "budget": {
+            "max_model_calls": 3000,
+            "max_env_actions": 9000,
+            "max_tool_calls": 9000,
+            "max_tokens": 15000000,
+            "max_wall_seconds": 7200,
+            "max_invalid_actions": 5,
+            "max_repeated_actions": 4
+          },
+          "assets": {
+            "dispatch": "router_assigns_async_workers",
+            "workspace": "shared_episode_world"
+          },
+          "task_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+          "resolved_llm": {
+            "base_url": "https://api.deepseek.com",
+            "model": "deepseek-flash",
+            "timeout_seconds": 180.0,
+            "max_retries": 0,
+            "thinking_mode": "disabled"
+          },
+          "adapter_hash": "020f1948c102832b694a46abeacb45921c53d88fc5aa2f1238af6f871f76327e",
+          "bridge_hash": "ae9785e7aea2252efd585893f8667e9fd6f1f45bdba2f79e4ee85b49256e7ad1"
+        }
+      },
+      "content_sha256": "e78d7036786d180272420bcf35ba1240c0711aad4e6200402bafed396f83d47c",
+      "provenance": {
+        "member": "native/method.json",
+        "material_type": "identity",
+        "evidence_kind": "transformed",
+        "sha256": "2aab0bad609001582b8501a3839a68120fba4bbcf2783f508bf15fcde4d0def4",
+        "source_refs": [
+          {
+            "source_sha256": "d4399bafdfbb3b830dfc71ac06b30a9b6575641683fef8aebf4130c86d63afe4",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          {
+            "sanitize": {
+              "host_root_replacements": 1
+            }
+          },
+          "Use the published API key environment variable name."
+        ],
+        "prepared_source_sha256": "2aab0bad609001582b8501a3839a68120fba4bbcf2783f508bf15fcde4d0def4"
+      }
+    }
+  ],
+  "availability": {},
+  "identity": {
+    "case_id": "07_exhibition_superagent",
+    "title": "Conflicting plan handoff in exhibition relocation",
+    "task_id": "op26_project_content_operations_002",
+    "method": "superagent",
+    "model": "deepseek-flash",
+    "primary_section": "appendix_h",
+    "cited_sections": [
+      "appendix_c_2",
+      "appendix_h"
+    ],
+    "paper_refs": [
+      "7-appendix.tex:211",
+      "7-appendix.tex:1098",
+      "7-appendix.tex:1153"
+    ],
+    "execution_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+    "grading_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+    "known_gaps": [
+      "Task package for the recorded execution revision: not located."
+    ],
+    "format": "mac_bench.paper_case.v1",
+    "original_instance_id": "op26_project_content_operations_002-937a5a4650c244dca363f337e8eac3df",
+    "historical_run": {
+      "status": "completed",
+      "budget": {
+        "max_model_calls": 3000,
+        "max_env_actions": 9000,
+        "max_tool_calls": 9000,
+        "max_tokens": 15000000,
+        "max_wall_seconds": 7200,
+        "max_invalid_actions": 5,
+        "max_repeated_actions": 4
+      },
+      "stop_reason": "budget:tokens",
+      "started_at_utc": "2026-11-05T12:08:40.498912+00:00",
+      "finished_at_utc": "2026-11-05T12:27:10.375017+00:00",
+      "elapsed_seconds": 1109.8761262027547,
+      "input_tokens": 15174099,
+      "output_tokens": 46776,
+      "model_calls": 143,
+      "model_call_attempts": 143,
+      "tool_calls": 258,
+      "ps": 0.42857142857142855,
+      "rr": 0.0,
+      "score": 0.0,
+      "gc": 0.42857142857142855,
+      "method_provenance": {
+        "method": "superagent",
+        "variant": "homogeneous_backbone_shared_world",
+        "resolved_config_hash": "7fb6374993fb5da194a70835bda26be1e8caf9dc5753a9b6fda14041f69e9edf"
+      }
+    },
+    "cost": {
+      "availability": "not_recorded"
+    }
+  },
+  "contents": {
+    "01_task": "task.json",
+    "02_trajectory": "trajectory.json.gz",
+    "03_final_state": "final_state.json",
+    "04_evaluation": "evaluation.json",
+    "05_run": "run.json"
+  },
+  "resource_directory": "resource/",
+  "paper_display": {
+    "included": true,
+    "anchors": [
+      "tab:case-superagent-exhibition"
+    ]
+  }
+}

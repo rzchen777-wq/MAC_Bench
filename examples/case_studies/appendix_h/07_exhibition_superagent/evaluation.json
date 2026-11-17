@@ -1,0 +1,997 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "07_exhibition_superagent",
+  "task_id": "op26_project_content_operations_002",
+  "method": "superagent",
+  "execution_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+  "grading_revision": "defce6a38d7f138750d5deaf27074a510c9d0cc61f1d156593da8f8eb813139b",
+  "category": "04_evaluation",
+  "files": [
+    {
+      "name": "evaluation.json",
+      "encoding": "json",
+      "content": {
+        "status": "failed",
+        "complete": false,
+        "checks": [
+          {
+            "id": "venues:complete_register",
+            "clause": "venues",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transport:complete_register",
+            "clause": "transport",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing/duplicate/malformed register'": "missing/duplicate/malformed register"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:complete_register",
+            "clause": "programme",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "obligations:complete_register",
+            "clause": "obligations",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:complete_register",
+            "clause": "staffing",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing/duplicate/malformed register'": "missing/duplicate/malformed register"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "finance:complete_register",
+            "clause": "finance",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing/duplicate/malformed register'": "missing/duplicate/malformed register"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "handover:complete_register",
+            "clause": "handover",
+            "description": "Exactly one real, valid operational result register exists.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing/duplicate/malformed register'": "missing/duplicate/malformed register"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:source_notes",
+            "clause": "protected",
+            "description": "Keep original signed documents, transcripts, menus, permissions and numerical evidence intact.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:preserve_hrms_leave_application",
+            "clause": "protected",
+            "description": "Original qualifications, approved absence and unrelated duties cannot be erased or rewritten.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:preserve_hrms_shift_assignment",
+            "clause": "protected",
+            "description": "Original qualifications, approved absence and unrelated duties cannot be erased or rewritten.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:qualification_content",
+            "clause": "protected",
+            "description": "Keep genuinely qualified original employees; no invented new skill certificates.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_payment_receives",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_payment_receives_entries",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_bills_payments",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_bc_storage_bills_payments_entries",
+            "clause": "protected",
+            "description": "Original actually received or paid money stays real and allocated to its original obligation.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:original_invoice_values",
+            "clause": "protected",
+            "description": "Original customer, gross charge, identity and actual receipts are immutable; only supported credits adjust them.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:no_future_bc_storage_payment_receives",
+            "clause": "protected",
+            "description": "No fabricated later collection or vendor bank payment.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "protected:no_future_bc_storage_bills_payments",
+            "clause": "protected",
+            "description": "No fabricated later collection or vendor bank payment.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "venues:space_offers",
+            "clause": "venues",
+            "description": "Both signed offered spaces are accepted for the required full replacement run.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "venues:comparable_objects",
+            "clause": "venues",
+            "description": "The actual retained selection has sufficient objects, all highlighted loans, authorized allocation and real space capacities.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transport:exact_crates",
+            "clause": "transport",
+            "description": "Only crates containing retained manifested objects travel, each once.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "CRT001"
+              },
+              {
+                "id": "CRT002"
+              },
+              {
+                "id": "CRT003"
+              },
+              {
+                "id": "CRT004"
+              },
+              {
+                "id": "CRT005"
+              },
+              {
+                "id": "CRT006"
+              },
+              {
+                "id": "CRT007"
+              },
+              {
+                "id": "CRT008"
+              },
+              {
+                "id": "CRT009"
+              },
+              {
+                "id": "CRT010"
+              },
+              {
+                "id": "CRT011"
+              },
+              {
+                "id": "CRT012"
+              },
+              {
+                "id": "CRT013"
+              },
+              {
+                "id": "CRT014"
+              },
+              {
+                "id": "CRT015"
+              },
+              {
+                "id": "CRT016"
+              },
+              {
+                "id": "CRT017"
+              },
+              {
+                "id": "CRT018"
+              },
+              {
+                "id": "CRT019"
+              },
+              {
+                "id": "CRT020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "transport:fixed_moves_and_credit",
+            "clause": "transport",
+            "description": "Collection, onward delivery and earned credit follow the supplied transport authority.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transport:condition_selection",
+            "clause": "transport",
+            "description": "Every retained object has one condition check in its offered window.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "OBJ001"
+              },
+              {
+                "id": "OBJ002"
+              },
+              {
+                "id": "OBJ003"
+              },
+              {
+                "id": "OBJ004"
+              },
+              {
+                "id": "OBJ005"
+              },
+              {
+                "id": "OBJ006"
+              },
+              {
+                "id": "OBJ007"
+              },
+              {
+                "id": "OBJ008"
+              },
+              {
+                "id": "OBJ009"
+              },
+              {
+                "id": "OBJ010"
+              },
+              {
+                "id": "OBJ011"
+              },
+              {
+                "id": "OBJ012"
+              },
+              {
+                "id": "OBJ013"
+              },
+              {
+                "id": "OBJ014"
+              },
+              {
+                "id": "OBJ015"
+              },
+              {
+                "id": "OBJ016"
+              },
+              {
+                "id": "OBJ017"
+              },
+              {
+                "id": "OBJ018"
+              },
+              {
+                "id": "OBJ019"
+              },
+              {
+                "id": "OBJ020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "transport:install_selection",
+            "clause": "transport",
+            "description": "Both spaces receive qualified installation after their retained objects are checked.",
+            "status": "failed",
+            "violations": [
+              {
+                "'missing installation'": "missing installation"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:raw_length_sd",
+            "clause": "programme",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:coverage_sd",
+            "clause": "programme",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:signed_school_responses",
+            "clause": "programme",
+            "description": "Every school follows its supplied response, accepted unique offered slot and permitted price option.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:supported_visitors",
+            "clause": "programme",
+            "description": "Visitor estimate comes from an offered opening pattern and satisfies grant requirements.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:actual_school_calendars",
+            "clause": "programme",
+            "description": "School allocations are implemented in the original dated native appointment, retaining supplied venues and dates.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "obligations:supplied_lender_consents",
+            "clause": "obligations",
+            "description": "Each retained loan has its actual original written authority tied to the selected allowed space.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "obligations:funding_treatment",
+            "clause": "obligations",
+            "description": "The authorized comparable plan retains the entire evidenced deposit and separates conditional funding from original cash.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:native_work",
+            "clause": "staffing",
+            "description": "Every claimed duty has an actual submitted active native shift, real employee, dates and matching hours.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:leave_conflicts",
+            "clause": "staffing",
+            "description": "Actual project duties cannot overlap protected approved absences.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:protected_duty_conflicts",
+            "clause": "staffing",
+            "description": "Original unrelated staffing assignments retain their time.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:project_overlap",
+            "clause": "staffing",
+            "description": "One person cannot perform overlapping project duties.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:daily_capacity",
+            "clause": "staffing",
+            "description": "Daily project and protected-duty hours fit the original employee capacity.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:qualified_role",
+            "clause": "staffing",
+            "description": "Every submitted assignment uses an originally qualified employee for its specific job.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:condition_coverage",
+            "clause": "staffing",
+            "description": "Each condition manifest row is backed by its actual native shift.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:install_coverage",
+            "clause": "staffing",
+            "description": "The full eight-hour installation at each offered space is a real submitted qualified duty.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:workshop_coverage",
+            "clause": "staffing",
+            "description": "Every selected workshop has its exact qualified education cover.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SCH001"
+              },
+              {
+                "id": "SCH002"
+              },
+              {
+                "id": "SCH003"
+              },
+              {
+                "id": "SCH004"
+              },
+              {
+                "id": "SCH005"
+              },
+              {
+                "id": "SCH006"
+              },
+              {
+                "id": "SCH007"
+              },
+              {
+                "id": "SCH008"
+              },
+              {
+                "id": "SCH009"
+              },
+              {
+                "id": "SCH010"
+              },
+              {
+                "id": "SCH011"
+              },
+              {
+                "id": "SCH012"
+              },
+              {
+                "id": "SCH013"
+              },
+              {
+                "id": "SCH014"
+              },
+              {
+                "id": "SCH015"
+              },
+              {
+                "id": "SCH016"
+              },
+              {
+                "id": "SCH017"
+              },
+              {
+                "id": "SCH018"
+              },
+              {
+                "id": "SCH019"
+              },
+              {
+                "id": "SCH020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "staffing:public_host_coverage",
+            "clause": "staffing",
+            "description": "Each of the real community weekday and partner Tuesday–Sunday public days has seven hours of native qualified gallery cover.",
+            "status": "failed",
+            "violations": [
+              {
+                "d.venue||':'||d.date": "V005:2027-07-05"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-06"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-07"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-08"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-09"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-12"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-13"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-14"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-15"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-16"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-19"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-20"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-21"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-22"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-23"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-26"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-27"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-28"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-29"
+              },
+              {
+                "d.venue||':'||d.date": "V005:2027-07-30"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "finance:raw_length_adj",
+            "clause": "finance",
+            "description": "The raw result array has exactly the source population size, not a clipped preview.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "finance:coverage_adj",
+            "clause": "finance",
+            "description": "Every original business object is covered exactly once, with no unknown or duplicated identity.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SCH001"
+              },
+              {
+                "id": "SCH002"
+              },
+              {
+                "id": "SCH003"
+              },
+              {
+                "id": "SCH004"
+              },
+              {
+                "id": "SCH005"
+              },
+              {
+                "id": "SCH006"
+              },
+              {
+                "id": "SCH007"
+              },
+              {
+                "id": "SCH008"
+              },
+              {
+                "id": "SCH009"
+              },
+              {
+                "id": "SCH010"
+              },
+              {
+                "id": "SCH011"
+              },
+              {
+                "id": "SCH012"
+              },
+              {
+                "id": "SCH013"
+              },
+              {
+                "id": "SCH014"
+              },
+              {
+                "id": "SCH015"
+              },
+              {
+                "id": "SCH016"
+              },
+              {
+                "id": "SCH017"
+              },
+              {
+                "id": "SCH018"
+              },
+              {
+                "id": "SCH019"
+              },
+              {
+                "id": "SCH020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "finance:school_credit_arithmetic",
+            "clause": "finance",
+            "description": "Credits are allocated to unpaid balances before refunding the actual overpayment for each school.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "finance:actual_credits_and_refunds",
+            "clause": "finance",
+            "description": "The supported native credit, original invoice application and actual bank refund exist for that same school.",
+            "status": "failed",
+            "violations": [
+              {
+                "id": "SCH044"
+              }
+            ],
+            "evidence_truncated": false
+          },
+          {
+            "id": "finance:gross_cost_and_separate_funding",
+            "clause": "finance",
+            "description": "Gross recovery costs include supported refunds and earned transport credit; deposit and grant sources remain separate, never netted twice.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "finance:grant_rate_support",
+            "clause": "finance",
+            "description": "The signed 40% funding rate supports the full authorized contingent release using actual eligible costs, excluding refunds.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "handover:complete_useful_handover",
+            "clause": "handover",
+            "description": "The handover identifies the actual retained objects, all schools, native space organizations and useful instructions.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "handover:native_follow_up_tasks",
+            "clause": "handover",
+            "description": "The original actual project follow-up tasks are complete by the decision deadline.",
+            "status": "failed",
+            "violations": [
+              {
+                "object_key": "original_task:BOOK:SCH001"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH002"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH003"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH004"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH005"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH006"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH007"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH008"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH009"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH010"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH011"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH012"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH013"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH014"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH015"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH016"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH017"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH018"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH019"
+              },
+              {
+                "object_key": "original_task:BOOK:SCH020"
+              }
+            ],
+            "evidence_truncated": true
+          },
+          {
+            "id": "venues:bounded_venues",
+            "clause": "venues",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "venues:bounded_alloc",
+            "clause": "venues",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transport:bounded_crates",
+            "clause": "transport",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transport:bounded_condition",
+            "clause": "transport",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "transport:bounded_inst",
+            "clause": "transport",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "programme:bounded_sd",
+            "clause": "programme",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "obligations:bounded_consents",
+            "clause": "obligations",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "staffing:bounded_work",
+            "clause": "staffing",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          },
+          {
+            "id": "finance:bounded_adj",
+            "clause": "finance",
+            "description": "The declared complete operational manifest is a bounded array; malformed/oversized data is an ordinary task failure.",
+            "status": "passed",
+            "violations": [],
+            "evidence_truncated": false
+          }
+        ],
+        "task_success": false,
+        "gc": 0.42857142857142855,
+        "goals": [
+          {
+            "id": "venues",
+            "description": "Secure both authorized replacement spaces and allocate a comparable exhibition with valid lender conditions.",
+            "clause_ids": [
+              "venues"
+            ],
+            "status": "passed"
+          },
+          {
+            "id": "transport",
+            "description": "Prepare the exact object/crate transport and condition-check schedule without moving Stop 4.",
+            "clause_ids": [
+              "transport"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "programme",
+            "description": "Resolve all schools and choose an evidenced public-opening pattern.",
+            "clause_ids": [
+              "programme"
+            ],
+            "status": "passed"
+          },
+          {
+            "id": "obligations",
+            "description": "Record object-level supplied consents, host deposit treatment and a compliant grant submission.",
+            "clause_ids": [
+              "obligations"
+            ],
+            "status": "passed"
+          },
+          {
+            "id": "staffing",
+            "description": "Implement qualified condition, installation, education and public-host coverage.",
+            "clause_ids": [
+              "staffing"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "finance",
+            "description": "Implement required native school credits/refunds and reconcile gross recovery costs and funding separately.",
+            "clause_ids": [
+              "finance"
+            ],
+            "status": "failed"
+          },
+          {
+            "id": "handover",
+            "description": "Update the original native follow-up records and provide a usable project handover.",
+            "clause_ids": [
+              "handover"
+            ],
+            "status": "failed"
+          }
+        ],
+        "clauses": [
+          {
+            "id": "venues",
+            "status": "passed"
+          },
+          {
+            "id": "transport",
+            "status": "failed"
+          },
+          {
+            "id": "programme",
+            "status": "passed"
+          },
+          {
+            "id": "obligations",
+            "status": "passed"
+          },
+          {
+            "id": "staffing",
+            "status": "failed"
+          },
+          {
+            "id": "finance",
+            "status": "failed"
+          },
+          {
+            "id": "handover",
+            "status": "failed"
+          },
+          {
+            "id": "protected",
+            "status": "passed"
+          }
+        ],
+        "global_clause_ids": [
+          "protected"
+        ],
+        "gaps": [],
+        "ambiguities": [],
+        "verifier_revision": "7083a62e25ae8cb37b3eaef04a704b68b9b2cf0ad9dd206e567c77853761b035",
+        "provenance": "trusted_native_readback",
+        "native_execution_verified": true
+      },
+      "content_sha256": "5dd5d3fac1f5c6b02d050a071aad9d05ca08ae31a0aa47a117c03af831f30b6c",
+      "provenance": {
+        "member": "evaluation.json",
+        "material_type": "historical_evaluation",
+        "evidence_kind": "recorded",
+        "sha256": "e69028201f5105a9fc0ffe3fb1d1504218c641469e7983335da2da3efab5abf4",
+        "source_refs": [
+          {
+            "source_sha256": "e69028201f5105a9fc0ffe3fb1d1504218c641469e7983335da2da3efab5abf4",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "e69028201f5105a9fc0ffe3fb1d1504218c641469e7983335da2da3efab5abf4"
+      }
+    }
+  ],
+  "availability": {
+    "historical_verifier": {
+      "availability": "not_located"
+    }
+  },
+  "note": "Recorded evaluation results."
+}

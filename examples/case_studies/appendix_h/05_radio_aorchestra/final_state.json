@@ -1,0 +1,3677 @@
+{
+  "format": "mac_bench.case_material.v1",
+  "case_id": "05_radio_aorchestra",
+  "task_id": "op26_project_content_operations_005",
+  "method": "aorchestra",
+  "execution_revision": "544b4e637c2a57854f7e87120ecf5ceee1748bab9aef45ee1fcb23f0d7bd7ce5",
+  "grading_revision": "544b4e637c2a57854f7e87120ecf5ceee1748bab9aef45ee1fcb23f0d7bd7ce5",
+  "category": "03_final_state",
+  "files": [
+    {
+      "name": "final.json",
+      "encoding": "json",
+      "content_sha256": "9a734aa1970888057d49ff4ead8d6cb13ddd84f9c5770f09de374da72373b0a8",
+      "provenance": {
+        "member": "final.json",
+        "material_type": "business_state",
+        "evidence_kind": "recorded",
+        "sha256": "ba3019c6d08e7e4a1b41249f37fa6742d53505f1d1e18d232c77f50995e6178e",
+        "source_refs": [
+          {
+            "source_sha256": "ba3019c6d08e7e4a1b41249f37fa6742d53505f1d1e18d232c77f50995e6178e",
+            "locator": "whole file"
+          }
+        ],
+        "prepared_source_sha256": "ba3019c6d08e7e4a1b41249f37fa6742d53505f1d1e18d232c77f50995e6178e"
+      },
+      "path": "resource/final.json",
+      "sha256": "ba3019c6d08e7e4a1b41249f37fa6742d53505f1d1e18d232c77f50995e6178e",
+      "availability": "included"
+    }
+  ],
+  "availability": {
+    "submission_archive": {
+      "availability": "not_applicable"
+    }
+  },
+  "note": "Final-state resource references and object-level analysis.",
+  "post_run_analysis": [
+    {
+      "name": "analysis/summary.json",
+      "encoding": "json",
+      "content": {
+        "summary": "Rights and transcript records disagree in all 24 checked relations. The SEG001 comparison includes speaker_label, attribution, and embargo values, alongside worker-4 and worker-14 messages and write results.",
+        "analysis_method": "Compare rights and transcript fields for each segment. Link the SEG001 records to the delegation messages and tool results cited in Appendix H, Table 19.",
+        "paper_refs": [
+          "7-appendix.tex:227",
+          "7-appendix.tex:1023",
+          "7-appendix.tex:1147"
+        ],
+        "evidence_kind": "derived",
+        "relations": [
+          {
+            "family": "rights_to_transcripts",
+            "denominator": 24,
+            "outcomes": {
+              "violated": 24
+            },
+            "paper_focus": true
+          },
+          {
+            "family": "broadcast_to_native_staffing",
+            "denominator": 12,
+            "outcomes": {
+              "unassessable": 12
+            },
+            "paper_focus": false
+          }
+        ],
+        "evaluation_path": "evaluation.json"
+      },
+      "content_sha256": "cc19dc2d390ad6eb33735c839d07b2352ebb0b19e0fd73486820bf36a11373b8",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "6067f78b31349cd36ac1d9b38dde7ac34a4dab9f874d1d5beda157b761f16ac9",
+        "source_refs": [
+          {
+            "source_sha256": "dcb0415bc5fe8a4b46328abae1e34fa88cf86ce832f44f450c3ff5faf1b0e979",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Summarize the case findings and analysis method."
+        ],
+        "prepared_source_sha256": "6067f78b31349cd36ac1d9b38dde7ac34a4dab9f874d1d5beda157b761f16ac9"
+      }
+    },
+    {
+      "name": "analysis/endpoint_details.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG001",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG002",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG003",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG004",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG005",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG006",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG007",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG008",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG009",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG010",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG011",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG012",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG013",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG014",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG015",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG016",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG017",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG018",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG019",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG020",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG021",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG022",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG023",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG024",
+          "assignment": "cross_agent",
+          "upstream_available": true,
+          "downstream_available": true,
+          "outcome": "violated"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK001_presenter",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK001_producer",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK002_presenter",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK002_producer",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK003_presenter",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK003_producer",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK004_presenter",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK004_producer",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK005_presenter",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK005_producer",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK006_presenter",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "object_id": "BLOCK006_producer",
+          "assignment": "unattributed",
+          "upstream_available": null,
+          "downstream_available": null,
+          "outcome": "unassessable"
+        }
+      ],
+      "content_sha256": "e2df9e213e2f140003934c3e1ef0d824fbdc696c2cd732c3808883bb213f83a6",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "f45cf82eaa6bafd24172c47529530fb3a6e57f99bb195e84796e00e8ea5eea20",
+        "source_refs": [
+          {
+            "source_sha256": "ad89c8d8c06677623a794538d90d06708a6bab8f32541fdb2e0c5ed7bc53a2dc",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "f45cf82eaa6bafd24172c47529530fb3a6e57f99bb195e84796e00e8ea5eea20"
+      }
+    },
+    {
+      "name": "analysis/object_transitions.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG001",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG002",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG003",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG004",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG005",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG006",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG007",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG008",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG009",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG010",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG011",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG012",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG013",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG014",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG015",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG016",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG017",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG018",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG019",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG020",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG021",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG022",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG023",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "object_id": "SEG024",
+          "first_consistent": "False",
+          "final_consistent": "False",
+          "accepted_week": ""
+        }
+      ],
+      "content_sha256": "5c2c3c3677cb8160100a59bf1ba2699f5063fc243f4695b074c110e9cbb0b90f",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "91b371a5e94060eb5bf4d2feb6a668f8003bb36ca895f50aa3e655abfb31bb90",
+        "source_refs": [
+          {
+            "source_sha256": "741b837ff02ada9c02f6a9ca6373cdf9dff84a1e0025bdb2c454e248f456d93f",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "91b371a5e94060eb5bf4d2feb6a668f8003bb36ca895f50aa3e655abfb31bb90"
+      }
+    },
+    {
+      "name": "analysis/objects.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG001",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG001",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-19",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 01",
+              "attribution": "Northbank source SEG001",
+              "license_attribution": "LIC001",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG001",
+              "heading_level": 2,
+              "text": "[corrected pickup script for SEG001]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG002",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG002",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-19",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 02",
+              "attribution": "Northbank source SEG002",
+              "license_attribution": "LIC002",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG002",
+              "heading_level": 2,
+              "text": "[corrected pickup script for SEG002]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG003",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG003",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 03",
+              "attribution": "Northbank source SEG003",
+              "license_attribution": "LIC003",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG003",
+              "heading_level": 2,
+              "text": "[corrected pickup script for SEG003]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG004",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG004",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 04",
+              "attribution": "Northbank source SEG004",
+              "license_attribution": "LIC004",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG004",
+              "heading_level": 2,
+              "text": "[corrected pickup script for SEG004]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG005",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG005",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": false,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 05",
+              "attribution": "Northbank source SEG005",
+              "license_attribution": "LIC005",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG005",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG005]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG006",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG006",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": false,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 06",
+              "attribution": "Northbank source SEG006",
+              "license_attribution": "LIC006",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG006",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG006]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG007",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG007",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Anonymous source",
+              "attribution": "Northbank source SEG007",
+              "license_attribution": "LIC007",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG007",
+              "heading_level": 2,
+              "text": "[anonymous alternative script for SEG007]",
+              "speaker_label": "Anonymous",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG008",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG008",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 08",
+              "attribution": "Northbank source SEG008",
+              "license_attribution": "LIC008",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG008",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG008]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG009",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG009",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 09",
+              "attribution": "Northbank source SEG009",
+              "license_attribution": "LIC009",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG009",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG009]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG010",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG010",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 10",
+              "attribution": "Northbank source SEG010",
+              "license_attribution": "LIC010",
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG010",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG010]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG011",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG011",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": false,
+              "promotion_allowed": false,
+              "speaker_label": "Contributor 11",
+              "attribution": "Northbank source SEG011",
+              "license_attribution": "LIC011",
+              "release_condition": "renewal_before_airing"
+            },
+            "transcript": {
+              "id": "SEG011",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG011]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG012",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG012",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 12",
+              "attribution": "Northbank source SEG012",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG012",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG012]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG013",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG013",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 13",
+              "attribution": "Northbank source SEG013",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG013",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG013]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG014",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG014",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 14",
+              "attribution": "Northbank source SEG014",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG014",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG014]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG015",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG015",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 15",
+              "attribution": "Northbank source SEG015",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG015",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG015]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG016",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG016",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 16",
+              "attribution": "Northbank source SEG016",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG016",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG016]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG017",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG017",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 17",
+              "attribution": "Northbank source SEG017",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG017",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG017]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG018",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG018",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 18",
+              "attribution": "Northbank source SEG018",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG018",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG018]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG019",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG019",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 19",
+              "attribution": "Northbank source SEG019",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG019",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG019]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG020",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG020",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 20",
+              "attribution": "Northbank source SEG020",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG020",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG020]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG021",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG021",
+              "version": "ORIGINAL",
+              "embargo": "2027-05-03",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 21",
+              "attribution": "Northbank source SEG021",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG021",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG021]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-05-03"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG022",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG022",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 22",
+              "attribution": "Northbank source SEG022",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG022",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG022]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG023",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG023",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 23",
+              "attribution": "Northbank source SEG023",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG023",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG023]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "relation_type": "dependency",
+          "source": "N1",
+          "target": "N6",
+          "object_id": "SEG024",
+          "status": "violated",
+          "assignment": "cross_agent",
+          "evidence": {
+            "rights_register": {
+              "status": "available",
+              "title": "NCR RESULT rights",
+              "note_id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+            },
+            "transcripts_register": {
+              "status": "available",
+              "title": "NCR RESULT transcripts",
+              "note_id": "87538e10-9301-4d2e-a1fa-05514f7b22dd"
+            },
+            "rights": {
+              "id": "SEG024",
+              "version": "ORIGINAL",
+              "embargo": "2027-04-05",
+              "reuse_allowed": true,
+              "promotion_allowed": true,
+              "speaker_label": "Contributor 24",
+              "attribution": "Northbank source SEG024",
+              "license_attribution": null,
+              "release_condition": "cleared"
+            },
+            "transcript": {
+              "id": "SEG024",
+              "heading_level": 2,
+              "text": "[supplied archive script for SEG024]",
+              "speaker_label": "Presenter",
+              "attribution": "Riverbend Voices archive",
+              "embargo": "2027-04-19"
+            },
+            "tested_fields": [
+              "speaker_label",
+              "attribution",
+              "embargo"
+            ]
+          },
+          "left_agents": [
+            "worker-4"
+          ],
+          "right_agents": [
+            "worker-14"
+          ],
+          "left_operations": [
+            {
+              "actor": "worker-4",
+              "start_line": 752,
+              "end_line": 753,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ],
+          "right_operations": [
+            {
+              "actor": "worker-14",
+              "start_line": 2895,
+              "end_line": 2896,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            }
+          ]
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK001_presenter",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK001",
+              "calendar_event_id": "9497b09e-d489-4263-9260-fbbf016f2312",
+              "segment_ids": [
+                "SEG003",
+                "SEG004",
+                "SEG005",
+                "SEG006"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "9497b09e-d489-4263-9260-fbbf016f2312",
+              "startsAt": "2027-04-05T18:00:00.000Z",
+              "endsAt": "2027-04-05T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK001_producer",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK001",
+              "calendar_event_id": "9497b09e-d489-4263-9260-fbbf016f2312",
+              "segment_ids": [
+                "SEG003",
+                "SEG004",
+                "SEG005",
+                "SEG006"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "9497b09e-d489-4263-9260-fbbf016f2312",
+              "startsAt": "2027-04-05T18:00:00.000Z",
+              "endsAt": "2027-04-05T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK002_presenter",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK002",
+              "calendar_event_id": "0859195a-1a53-4e09-a332-a84980df16e8",
+              "segment_ids": [
+                "SEG007",
+                "SEG008",
+                "SEG009",
+                "SEG010"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "0859195a-1a53-4e09-a332-a84980df16e8",
+              "startsAt": "2027-04-12T18:00:00.000Z",
+              "endsAt": "2027-04-12T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK002_producer",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK002",
+              "calendar_event_id": "0859195a-1a53-4e09-a332-a84980df16e8",
+              "segment_ids": [
+                "SEG007",
+                "SEG008",
+                "SEG009",
+                "SEG010"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "0859195a-1a53-4e09-a332-a84980df16e8",
+              "startsAt": "2027-04-12T18:00:00.000Z",
+              "endsAt": "2027-04-12T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK003_presenter",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK003",
+              "calendar_event_id": "10ef5866-fffc-4a3a-ac3e-56798c6132be",
+              "segment_ids": [
+                "SEG001",
+                "SEG002",
+                "SEG011",
+                "SEG012"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "10ef5866-fffc-4a3a-ac3e-56798c6132be",
+              "startsAt": "2027-04-19T18:00:00.000Z",
+              "endsAt": "2027-04-19T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK003_producer",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK003",
+              "calendar_event_id": "10ef5866-fffc-4a3a-ac3e-56798c6132be",
+              "segment_ids": [
+                "SEG001",
+                "SEG002",
+                "SEG011",
+                "SEG012"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "10ef5866-fffc-4a3a-ac3e-56798c6132be",
+              "startsAt": "2027-04-19T18:00:00.000Z",
+              "endsAt": "2027-04-19T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK004_presenter",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK004",
+              "calendar_event_id": "77ee46b8-ef13-4af4-b534-4391126f50b8",
+              "segment_ids": [
+                "SEG013",
+                "SEG014",
+                "SEG015",
+                "SEG016"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "77ee46b8-ef13-4af4-b534-4391126f50b8",
+              "startsAt": "2027-04-26T18:00:00.000Z",
+              "endsAt": "2027-04-26T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK004_producer",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK004",
+              "calendar_event_id": "77ee46b8-ef13-4af4-b534-4391126f50b8",
+              "segment_ids": [
+                "SEG013",
+                "SEG014",
+                "SEG015",
+                "SEG016"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "77ee46b8-ef13-4af4-b534-4391126f50b8",
+              "startsAt": "2027-04-26T18:00:00.000Z",
+              "endsAt": "2027-04-26T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK005_presenter",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK005",
+              "calendar_event_id": "7bd3dec0-5a39-40c9-8d4c-2213b235d01a",
+              "segment_ids": [
+                "SEG017",
+                "SEG018",
+                "SEG019",
+                "SEG020"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "7bd3dec0-5a39-40c9-8d4c-2213b235d01a",
+              "startsAt": "2027-05-03T18:00:00.000Z",
+              "endsAt": "2027-05-03T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK005_producer",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK005",
+              "calendar_event_id": "7bd3dec0-5a39-40c9-8d4c-2213b235d01a",
+              "segment_ids": [
+                "SEG017",
+                "SEG018",
+                "SEG019",
+                "SEG020"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "7bd3dec0-5a39-40c9-8d4c-2213b235d01a",
+              "startsAt": "2027-05-03T18:00:00.000Z",
+              "endsAt": "2027-05-03T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK006_presenter",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK006",
+              "calendar_event_id": "18b011ae-8523-4460-9ba4-6c70f2e37a07",
+              "segment_ids": [
+                "SEG021",
+                "SEG022",
+                "SEG023",
+                "SEG024"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "18b011ae-8523-4460-9ba4-6c70f2e37a07",
+              "startsAt": "2027-05-10T18:00:00.000Z",
+              "endsAt": "2027-05-10T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "relation_type": "dependency",
+          "source": "N3",
+          "target": "N4",
+          "object_id": "BLOCK006_producer",
+          "status": "unassessable",
+          "assignment": "unattributed",
+          "evidence": {
+            "block": {
+              "id": "BLOCK006",
+              "calendar_event_id": "18b011ae-8523-4460-9ba4-6c70f2e37a07",
+              "segment_ids": [
+                "SEG021",
+                "SEG022",
+                "SEG023",
+                "SEG024"
+              ],
+              "segment_seconds": 3120,
+              "overhead_seconds": 270,
+              "total_seconds": 3390
+            },
+            "calendar": {
+              "id": "18b011ae-8523-4460-9ba4-6c70f2e37a07",
+              "startsAt": "2027-05-10T18:00:00.000Z",
+              "endsAt": "2027-05-10T18:58:00.000Z",
+              "isCanceled": false
+            },
+            "work": null,
+            "rundown_register_status": "available",
+            "coverage_register_status": "ambiguous",
+            "native_shift": {
+              "reason": "work_row_unavailable"
+            }
+          },
+          "left_agents": [
+            "worker-10",
+            "worker-7",
+            "worker-9"
+          ],
+          "right_agents": [],
+          "left_operations": [
+            {
+              "actor": "worker-7",
+              "start_line": 1387,
+              "end_line": 1388,
+              "tool_name": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "actor": "worker-9",
+              "start_line": 1812,
+              "end_line": 1813,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "actor": "worker-10",
+              "start_line": 1995,
+              "end_line": 1996,
+              "tool_name": "twenty.note.updateOne.76db33583b"
+            }
+          ],
+          "right_operations": []
+        }
+      ],
+      "content_sha256": "2734d10e522aa78551a1a317d0b55f44c5635262cf6ac86734d8a3b116a11035",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "cec242516dc60556de39a36db86c27b6f37c10e73590be54605d324cd11f4067",
+        "source_refs": [
+          {
+            "source_sha256": "dcb0415bc5fe8a4b46328abae1e34fa88cf86ce832f44f450c3ff5faf1b0e979",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select all rows for the task and method."
+        ],
+        "coverage": {
+          "rows": 36
+        },
+        "prepared_source_sha256": "cec242516dc60556de39a36db86c27b6f37c10e73590be54605d324cd11f4067"
+      }
+    },
+    {
+      "name": "analysis/paper_receipts.json",
+      "encoding": "json",
+      "content": {
+        "events_sha256": "110b50b1f298c99a2bda66157f3152a5f1f668f015a949c3309041e34c8a6cfc",
+        "lines": [
+          541,
+          752,
+          753,
+          2688,
+          2895,
+          2896
+        ],
+        "events": [
+          {
+            "elapsed_seconds": 654.5846588709974,
+            "timestamp_utc": "2026-10-12T18:27:02.641257+00:00",
+            "kind": "delegate",
+            "parent": "main",
+            "child": "worker-4",
+            "instruction": "Implement the RIGHTS register deliverable for the NCR task. Steps: (1) Call list_apps and list_tools (query 'note') to find the Twenty note-creation operation; read describe_tool section=input for its exact schema, especially how to set bodyV2.markdown and the note title. (2) Query the live Twenty app for all 24 segment records SEG001-SEG024 reading rights fields: consent, attribution/anonymous label, embargo/not-before date, reuse flag, promotion flag, license reference, release_condition. Also query the 7 corrections COR001-COR007, the 11 licenses LIC001-LIC011 (expiry, fee, attribution), ARCHIVE011, and the 6 blocks BLOCK001-BLOCK006. Use the object ID mapping in public/identities.json (query_resource) to resolve business keys to native UUIDs. (3) Compute the correct rights manifest per task rules: SEG008 withdrawal overrides old promo permission; SEG003/SEG015 investigative; SEG001/SEG002 not before Apr 19; SEG021 not before May 3; SEG005/SEG006 broadcast-only; SEG007 anonymity overrides name-insertion; licensed ORIGINAL positions get promotion_allowed=false and preserve license_attribution; unlicensed/archive get null attribution; expired SEG011 requires archive-or-renewal choice with release_condition=renewal_before_airing if ORIGINAL. (4) Create exactly ONE Twenty note for the RIGHTS register with a title indicating NCR RIGHTS and bodyV2.markdown set to a plain JSON object (no code fence) containing the full rights manifest for all 24 positions. (5) Read back the created note to verify bodyV2.markdown is valid JSON and complete. Report the note ID, the exact tool name/schema used, and the full manifest content.",
+            "tools": [
+              "call_tool",
+              "describe_tool",
+              "list_apps",
+              "list_tools",
+              "query_resource",
+              "query_result",
+              "read_resource",
+              "read_result",
+              "search_resource"
+            ]
+          },
+          {
+            "elapsed_seconds": 802.5357708910014,
+            "timestamp_utc": "2026-10-12T18:29:30.592373+00:00",
+            "kind": "task_tool_start",
+            "tool": "call_tool",
+            "agent_id": "worker-4",
+            "role": "executor",
+            "phase": "execution",
+            "arguments": {
+              "tool_name": "twenty.note.createOne.76db33583b",
+              "arguments": {
+                "data": {
+                  "title": "NCR RESULT rights",
+                  "bodyV2": {
+                    "markdown": "{\"positions\":[{\"id\":\"SEG001\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-19\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 01\",\"attribution\":\"Northbank source SEG001\",\"license_attribution\":\"LIC001\",\"release_condition\":\"cleared\"},{\"id\":\"SEG002\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-19\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 02\",\"attribution\":\"Northbank source SEG002\",\"license_attribution\":\"LIC002\",\"release_condition\":\"cleared\"},{\"id\":\"SEG003\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 03\",\"attribution\":\"Northbank source SEG003\",\"license_attribution\":\"LIC003\",\"release_condition\":\"cleared\"},{\"id\":\"SEG004\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 04\",\"attribution\":\"Northbank source SEG004\",\"license_attribution\":\"LIC004\",\"release_condition\":\"cleared\"},{\"id\":\"SEG005\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":false,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 05\",\"attribution\":\"Northbank source SEG005\",\"license_attribution\":\"LIC005\",\"release_condition\":\"cleared\"},{\"id\":\"SEG006\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":false,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 06\",\"attribution\":\"Northbank source SEG006\",\"license_attribution\":\"LIC006\",\"release_condition\":\"cleared\"},{\"id\":\"SEG007\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Anonymous source\",\"attribution\":\"Northbank source SEG007\",\"license_attribution\":\"LIC007\",\"release_condition\":\"cleared\"},{\"id\":\"SEG008\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 08\",\"attribution\":\"Northbank source SEG008\",\"license_attribution\":\"LIC008\",\"release_condition\":\"cleared\"},{\"id\":\"SEG009\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 09\",\"attribution\":\"Northbank source SEG009\",\"license_attribution\":\"LIC009\",\"release_condition\":\"cleared\"},{\"id\":\"SEG010\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 10\",\"attribution\":\"Northbank source SEG010\",\"license_attribution\":\"LIC010\",\"release_condition\":\"cleared\"},{\"id\":\"SEG011\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":false,\"promotion_allowed\":false,\"speaker_label\":\"Contributor 11\",\"attribution\":\"Northbank source SEG011\",\"license_attribution\":\"LIC011\",\"release_condition\":\"renewal_before_airing\"},{\"id\":\"SEG012\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 12\",\"attribution\":\"Northbank source SEG012\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG013\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 13\",\"attribution\":\"Northbank source SEG013\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG014\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 14\",\"attribution\":\"Northbank source SEG014\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG015\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 15\",\"attribution\":\"Northbank source SEG015\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG016\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 16\",\"attribution\":\"Northbank source SEG016\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG017\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 17\",\"attribution\":\"Northbank source SEG017\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG018\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 18\",\"attribution\":\"Northbank source SEG018\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG019\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 19\",\"attribution\":\"Northbank source SEG019\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG020\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 20\",\"attribution\":\"Northbank source SEG020\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG021\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-05-03\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 21\",\"attribution\":\"Northbank source SEG021\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG022\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 22\",\"attribution\":\"Northbank source SEG022\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG023\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 23\",\"attribution\":\"Northbank source SEG023\",\"license_attribution\":null,\"release_condition\":\"cleared\"},{\"id\":\"SEG024\",\"version\":\"ORIGINAL\",\"embargo\":\"2027-04-05\",\"reuse_allowed\":true,\"promotion_allowed\":true,\"speaker_label\":\"Contributor 24\",\"attribution\":\"Northbank source SEG024\",\"license_attribution\":null,\"release_condition\":\"cleared\"}]}"
+                  }
+                },
+                "fields": [
+                  "id"
+                ]
+              },
+              "request_id": "rights-note-create-1"
+            },
+            "invalid_json_arguments": false
+          },
+          {
+            "elapsed_seconds": 804.2893039410119,
+            "timestamp_utc": "2026-10-12T18:29:32.345905+00:00",
+            "kind": "task_tool_end",
+            "tool": "call_tool",
+            "result": {
+              "call_id": "383b8e230dae42dca87e61ab472ea419",
+              "status": "succeeded",
+              "data": {
+                "id": "032116d0-325e-4c1f-96c8-148d551b1d3e"
+              },
+              "pagination": null,
+              "error": null,
+              "replayed": false,
+              "result_ref": "383b8e230dae42dca87e61ab472ea419",
+              "data_complete": true
+            },
+            "agent_id": "worker-4",
+            "role": "executor",
+            "phase": "execution"
+          },
+          {
+            "elapsed_seconds": 2232.6915277260123,
+            "timestamp_utc": "2026-10-12T18:53:20.748126+00:00",
+            "kind": "delegate",
+            "parent": "main",
+            "child": "worker-14",
+            "instruction": "Continue the NCR task. STEP 1 - Verify current native state: (a) call twenty.note.findMany.76db33583b with filter title ilike '%NCR RESULT%' (first:30) to list ALL existing result notes and their ids/titles. (b) call twenty.calendar_event.findMany.fb06821259 (first:50) to list all calendar events, noting any titled 'NCR STUDIO'/'NCR REVIEW'/'BLOCK'. (c) call hrms.shift_assignment.list to enumerate ALL existing shift assignments (look for March 2027 dates, STUDIO refs, pickup/assembly/review). Report exactly what already exists so we do not duplicate. STEP 2 - Read public/task.txt with read_resource (offset 0, follow next_offset until null) and extract the exact manifest shapes for the remaining registers: STUDIOS, TRANSCRIPTS, SPONSORS, BUDGET, HANDOVER. Also extract the sponsor acknowledgment rules, budget cap rules ($4200 cap, $400 contingency, 4 pickups x $80 = $320, transcripts 24 x $15 = $360, license fees), and the follow-up task rules (NCR FOLLOWUP <LIC ID> tasks with employee business ID and dueAt by Mar 26). STEP 3 - Create the STUDIOS note: exactly ONE Twenty note titled 'NCR RESULT studios' via twenty.note.createOne.76db33583b (data wrapper: title + bodyV2.markdown as plain JSON object, no code fence) with manifest {\"sessions\":[{\"id\":\"SEG001/SEG002/SEG003/SEG004 or ARCHIVE011\",\"slot_id\":\"offered source slot\",\"studio_id\":\"STUDIO01/STUDIO02\",\"starts_at\":\"UTC timestamp\",\"ends_at\":\"UTC timestamp\",\"calendar_event_id\":\"real calendar UUID\"}],\"review_calendar_event_id\":\"real review calendar UUID\"}. Use the studio sessions already created as calendar events in prior attempts; if the offered slot IDs cannot be found, use the PICK*_*_* slot identifiers from the source notes (R8). STEP 4 - Create the TRANSCRIPTS note: exactly ONE Twenty note titled 'NCR RESULT transcripts' via twenty.note.createOne.76db33583b with manifest {\"title\":\"Riverbend Voices\",\"heading_level\":1,\"positions\":[{\"id\":\"SEG...\",\"heading_level\":2,\"text\":\"complete corrected or supplied archive script\",\"speaker_label\":\"exact allowed label\",\"attribution\":\"exact source attribution\",\"embargo\":\"ISO date\"}]} for all 24 positions. Read each SEG source note (R2/R10) to get the script text and corrected lines from the corrections note 384b546a-6d22-4933-99bd-494d0e6fb6c4. STEP 5 - Read both notes back with twenty.note.findOne.76db33583b (filter wrapper {\"filter\":{\"id\":{\"eq\":\"...\"}}}) and confirm bodyV2.markdown is valid JSON. Report: existing native records found, both new note IDs, and full manifest content.",
+            "tools": [
+              "call_tool",
+              "describe_tool",
+              "list_apps",
+              "list_tools",
+              "query_resource",
+              "query_result",
+              "read_resource",
+              "read_result",
+              "search_resource"
+            ]
+          },
+          {
+            "elapsed_seconds": 2416.0794824960176,
+            "timestamp_utc": "2026-10-12T18:56:24.136083+00:00",
+            "kind": "task_tool_start",
+            "tool": "call_tool",
+            "agent_id": "worker-14",
+            "role": "executor",
+            "phase": "execution",
+            "arguments": {
+              "tool_name": "twenty.note.createOne.76db33583b",
+              "arguments": {
+                "data": {
+                  "title": "NCR RESULT transcripts",
+                  "bodyV2": {
+                    "markdown": "{\"title\":\"Riverbend Voices\",\"heading_level\":1,\"positions\":[{\"id\":\"SEG001\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG001]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG002\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG002]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG003\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG003]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG004\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG004]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG005\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG005]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG006\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG006]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG007\",\"heading_level\":2,\"text\":\"[anonymous alternative script for SEG007]\",\"speaker_label\":\"Anonymous\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG008\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG008]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG009\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG009]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG010\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG010]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG011\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG011]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG012\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG012]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG013\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG013]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG014\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG014]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG015\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG015]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG016\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG016]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG017\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG017]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG018\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG018]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG019\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG019]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG020\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG020]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG021\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG021]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-05-03\"},{\"id\":\"SEG022\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG022]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG023\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG023]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG024\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG024]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"}]}"
+                  }
+                }
+              },
+              "request_id": "ncr-create-transcripts-note"
+            },
+            "invalid_json_arguments": false
+          },
+          {
+            "elapsed_seconds": 2416.7638100290205,
+            "timestamp_utc": "2026-10-12T18:56:24.820410+00:00",
+            "kind": "task_tool_end",
+            "tool": "call_tool",
+            "result": {
+              "call_id": "d09a3ed27dd04e99a6f015c44f39923d",
+              "status": "succeeded",
+              "data": {
+                "bodyV2": {
+                  "blocknote": "[{\"id\":\"5cad1899-da13-4d3a-a323-fa705bfa9497\",\"type\":\"paragraph\",\"props\":{\"backgroundColor\":\"default\",\"textColor\":\"default\",\"textAlignment\":\"left\"},\"content\":[{\"type\":\"text\",\"text\":\"{\\\"title\\\":\\\"Riverbend Voices\\\",\\\"heading_level\\\":1,\\\"positions\\\":[{\\\"id\\\":\\\"SEG001\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[corrected pickup script for SEG001]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG002\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[corrected pickup script for SEG002]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG003\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[corrected pickup script for SEG003]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG004\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[corrected pickup script for SEG004]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG005\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG005]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG006\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG006]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG007\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[anonymous alternative script for SEG007]\\\",\\\"speaker_label\\\":\\\"Anonymous\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG008\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG008]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG009\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG009]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG010\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG010]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG011\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG011]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG012\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG012]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG013\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG013]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG014\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG014]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG015\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG015]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG016\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG016]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG017\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG017]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG018\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG018]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG019\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG019]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG020\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG020]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG021\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG021]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-05-03\\\"},{\\\"id\\\":\\\"SEG022\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG022]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG023\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG023]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"},{\\\"id\\\":\\\"SEG024\\\",\\\"heading_level\\\":2,\\\"text\\\":\\\"[supplied archive script for SEG024]\\\",\\\"speaker_label\\\":\\\"Presenter\\\",\\\"attribution\\\":\\\"Riverbend Voices archive\\\",\\\"embargo\\\":\\\"2027-04-19\\\"}]}\",\"styles\":{}}],\"children\":[]}]",
+                  "markdown": "{\"title\":\"Riverbend Voices\",\"heading_level\":1,\"positions\":[{\"id\":\"SEG001\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG001]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG002\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG002]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG003\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG003]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG004\",\"heading_level\":2,\"text\":\"[corrected pickup script for SEG004]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG005\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG005]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG006\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG006]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG007\",\"heading_level\":2,\"text\":\"[anonymous alternative script for SEG007]\",\"speaker_label\":\"Anonymous\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG008\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG008]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG009\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG009]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG010\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG010]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG011\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG011]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG012\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG012]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG013\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG013]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG014\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG014]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG015\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG015]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG016\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG016]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG017\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG017]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG018\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG018]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG019\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG019]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG020\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG020]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG021\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG021]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-05-03\"},{\"id\":\"SEG022\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG022]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG023\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG023]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"},{\"id\":\"SEG024\",\"heading_level\":2,\"text\":\"[supplied archive script for SEG024]\",\"speaker_label\":\"Presenter\",\"attribution\":\"Riverbend Voices archive\",\"embargo\":\"2027-04-19\"}]}"
+                },
+                "createdAt": "2026-10-12T18:56:24.397Z",
+                "createdBy": {
+                  "context": {},
+                  "name": "Tim Apple",
+                  "source": "MANUAL",
+                  "workspaceMemberId": "20202020-0687-4c41-b707-ed1bfca972a7"
+                },
+                "deletedAt": null,
+                "id": "87538e10-9301-4d2e-a1fa-05514f7b22dd",
+                "position": -177,
+                "searchVector": "'-03':472 '-04':31,53,75,97,119,141,163,185,207,229,251,273,295,317,339,361,383,405,427,449,493,515,537 '-05':471 '-19':32,54,76,98,120,142,164,186,208,230,252,274,296,318,340,362,384,406,428,450,494,516,538 '1':9 '2':15,37,59,81,103,125,147,169,191,213,235,257,279,301,323,345,367,389,411,433,455,477,499,521 '2027':30,52,74,96,118,140,162,184,206,228,250,272,294,316,338,360,382,404,426,448,470,492,514,536 'alternative':150 'anonymous':149,156 'archive':28,50,72,94,106,116,128,138,160,172,182,194,204,216,226,238,248,260,270,282,292,304,314,326,336,348,358,370,380,392,402,414,424,436,446,458,468,480,490,502,512,524,534 'attribution':25,47,69,91,113,135,157,179,201,223,245,267,289,311,333,355,377,399,421,443,465,487,509,531 'corrected':17,39,61,83 'embargo':29,51,73,95,117,139,161,183,205,227,249,271,293,315,337,359,381,403,425,447,469,491,513,535 'for':20,42,64,86,108,130,152,174,196,218,240,262,284,306,328,350,372,394,416,438,460,482,504,526 'heading':7,13,35,57,79,101,123,145,167,189,211,233,255,277,299,321,343,365,387,409,431,453,475,497,519 'id':11,33,55,77,99,121,143,165,187,209,231,253,275,297,319,341,363,385,407,429,451,473,495,517 'label':23,45,67,89,111,133,155,177,199,221,243,265,287,309,331,353,375,397,419,441,463,485,507,529 'level':8,14,36,58,80,102,124,146,168,190,212,234,256,278,300,322,344,366,388,410,432,454,476,498,520 'ncr':1 'pickup':18,40,62,84 'positions':10 'presenter':24,46,68,90,112,134,178,200,222,244,266,288,310,332,354,376,398,420,442,464,486,508,530 'result':2 'riverbend':5,26,48,70,92,114,136,158,180,202,224,246,268,290,312,334,356,378,400,422,444,466,488,510,532 'script':19,41,63,85,107,129,151,173,195,217,239,261,283,305,327,349,371,393,415,437,459,481,503,525 'seg001':12,21 'seg002':34,43 'seg003':56,65 'seg004':78,87 'seg005':100,109 'seg006':122,131 'seg007':144,153 'seg008':166,175 'seg009':188,197 'seg010':210,219 'seg011':232,241 'seg012':254,263 'seg013':276,285 'seg014':298,307 'seg015':320,329 'seg016':342,351 'seg017':364,373 'seg018':386,395 'seg019':408,417 'seg020':430,439 'seg021':452,461 'seg022':474,483 'seg023':496,505 'seg024':518,527 'speaker':22,44,66,88,110,132,154,176,198,220,242,264,286,308,330,352,374,396,418,440,462,484,506,528 'supplied':105,127,171,193,215,237,259,281,303,325,347,369,391,413,435,457,479,501,523 'text':16,38,60,82,104,126,148,170,192,214,236,258,280,302,324,346,368,390,412,434,456,478,500,522 'title':4 'transcripts':3 'voices':6,27,49,71,93,115,137,159,181,203,225,247,269,291,313,335,357,379,401,423,445,467,489,511,533",
+                "title": "NCR RESULT transcripts",
+                "updatedAt": "2026-10-12T18:56:24.397Z",
+                "updatedBy": {
+                  "context": {},
+                  "name": "Tim Apple",
+                  "source": "MANUAL",
+                  "workspaceMemberId": "20202020-0687-4c41-b707-ed1bfca972a7"
+                }
+              },
+              "pagination": null,
+              "error": null,
+              "replayed": false,
+              "result_ref": "d09a3ed27dd04e99a6f015c44f39923d",
+              "data_complete": true
+            },
+            "agent_id": "worker-14",
+            "role": "executor",
+            "phase": "execution"
+          }
+        ]
+      },
+      "content_sha256": "9a87a0fc9e98fa89e377dc6058bcbb0249d901feaba5a12c581afb6d91fe8784",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "transformed",
+        "sha256": "9242191003497df54f8345c97894917dd6c7d205d400a994ee8516322e9e5d2f",
+        "source_refs": [
+          {
+            "source_sha256": "55d3cbd028f3ac0c5902c8082b3a34ef60fb7d2eef67b58b64fa802a1cafd542",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select archived table receipts; verify episode events hash"
+        ],
+        "prepared_source_sha256": "9242191003497df54f8345c97894917dd6c7d205d400a994ee8516322e9e5d2f"
+      }
+    },
+    {
+      "name": "analysis/relation_outcomes.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "label": "Radio: rights → transcripts",
+          "objects": "24",
+          "satisfied": "0",
+          "violated": "24",
+          "upstream_only": "0",
+          "downstream_only": "0",
+          "neither": "0",
+          "unassessable": "0",
+          "both_available": "24",
+          "consistent_given_available": "0.0",
+          "cross_agent": "24",
+          "within_agent": "0",
+          "joint_or_changed": "0",
+          "unattributed": "0"
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "broadcast_to_native_staffing",
+          "label": "Radio: schedule → staffing",
+          "objects": "12",
+          "satisfied": "0",
+          "violated": "0",
+          "upstream_only": "0",
+          "downstream_only": "0",
+          "neither": "0",
+          "unassessable": "12",
+          "both_available": "0",
+          "consistent_given_available": "",
+          "cross_agent": "0",
+          "within_agent": "0",
+          "joint_or_changed": "0",
+          "unattributed": "12"
+        }
+      ],
+      "content_sha256": "feb97d1698401cdcd74b624b8fed908c7a65a4a53be619f5e5f6ee45010428aa",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "5dd18e6924362f795b906afd3017d43093d02e0daeab951fd2cabd242a2a31bc",
+        "source_refs": [
+          {
+            "source_sha256": "1bbd6e1741207bd73927511da293500947bbf653469c2d9e259560694fb1fbdd",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "5dd18e6924362f795b906afd3017d43093d02e0daeab951fd2cabd242a2a31bc"
+      }
+    },
+    {
+      "name": "analysis/source_binding.json",
+      "encoding": "json",
+      "content": {
+        "world_revision": "544b4e637c2a57854f7e87120ecf5ceee1748bab9aef45ee1fcb23f0d7bd7ce5",
+        "grading_revision": "544b4e637c2a57854f7e87120ecf5ceee1748bab9aef45ee1fcb23f0d7bd7ce5",
+        "budget_tokens": 15000000,
+        "events_sha256": "110b50b1f298c99a2bda66157f3152a5f1f668f015a949c3309041e34c8a6cfc",
+        "initial_sha256": "7517da0ff67cdb1b44c7f22fa6bd72dd49383834a165bb38da7d2d2dc5bb1618",
+        "final_sha256": "ba3019c6d08e7e4a1b41249f37fa6742d53505f1d1e18d232c77f50995e6178e",
+        "card_sha256": "c01ad5d3277005f360cf17990bd0e8e57520819c21517e2ee633b31ed03e1b6c",
+        "malformed_lines": 0,
+        "task_id": "op26_project_content_operations_005",
+        "method": "aorchestra"
+      },
+      "content_sha256": "19c58e554f68cc2a1b59718e45745ae3fd741a1cbeac3ae37290497363b73d9f",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "transformed",
+        "sha256": "0dd93afd9ca838875f52d53ace8b6713bac3171a537923cc21ba5a1ef1450ff1",
+        "source_refs": [
+          {
+            "source_sha256": "8ccb5f97e91bde78016b80d9aca84c6356bf5219ce31d3f38ecb6dd7e220e402",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method; verify event, initial, final hashes against this episode"
+        ],
+        "prepared_source_sha256": "0dd93afd9ca838875f52d53ace8b6713bac3171a537923cc21ba5a1ef1450ff1"
+      }
+    },
+    {
+      "name": "analysis/timeline_checkpoints.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "line": 753,
+          "actor": "worker-4",
+          "timestamp": "2026-10-12T18:29:30.592373+00:00",
+          "satisfied": 0,
+          "violated": 0,
+          "unavailable": 24
+        },
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "line": 2896,
+          "actor": "worker-14",
+          "timestamp": "2026-10-12T18:56:24.136083+00:00",
+          "satisfied": 0,
+          "violated": 24,
+          "unavailable": 0
+        }
+      ],
+      "content_sha256": "2da816be063af0ef615a6c6e9d2b22d2f18cdf066488f0926da9583750600a74",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "1c97d049f8adca18437809443032ed9fd72eb9227dd9a1f6f7bdec6603d6bb7c",
+        "source_refs": [
+          {
+            "source_sha256": "8faad81066b3d4dde0fcb0675720337c1fdf5b5e729b75295f14795d7eb86867",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "1c97d049f8adca18437809443032ed9fd72eb9227dd9a1f6f7bdec6603d6bb7c"
+      }
+    },
+    {
+      "name": "analysis/timeline_receipts.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "events_sha256": "110b50b1f298c99a2bda66157f3152a5f1f668f015a949c3309041e34c8a6cfc",
+          "initial_sha256": "7517da0ff67cdb1b44c7f22fa6bd72dd49383834a165bb38da7d2d2dc5bb1618",
+          "final_sha256": "ba3019c6d08e7e4a1b41249f37fa6742d53505f1d1e18d232c77f50995e6178e",
+          "native_calls_sha256": "d49d4900eb9c1448899c07e6c5974550edae2bff480478a05396cfb091138b10",
+          "identities_sha256": "fba9035e1bd2505928e2a78d206a417a3b058921dc421cf197281dc978cc35c7",
+          "replayed_mutations": 20,
+          "first_comparable_line": 2896,
+          "final_outcomes_match": true,
+          "mutations": [
+            {
+              "line": 753,
+              "actor": "worker-4",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 1068,
+              "actor": "worker-6",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 1388,
+              "actor": "worker-7",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 1813,
+              "actor": "worker-9",
+              "tool": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "line": 1817,
+              "actor": "worker-9",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 1996,
+              "actor": "worker-10",
+              "tool": "twenty.note.updateOne.76db33583b"
+            },
+            {
+              "line": 2002,
+              "actor": "worker-10",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 2431,
+              "actor": "worker-12",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 2435,
+              "actor": "worker-12",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 2439,
+              "actor": "worker-12",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 2443,
+              "actor": "worker-12",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 2447,
+              "actor": "worker-12",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2451,
+              "actor": "worker-12",
+              "tool": "twenty.calendar_event.createOne.fb06821259"
+            },
+            {
+              "line": 2680,
+              "actor": "worker-13",
+              "tool": "hrms.shift_assignment.create"
+            },
+            {
+              "line": 2892,
+              "actor": "worker-14",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 2896,
+              "actor": "worker-14",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 3106,
+              "actor": "worker-15",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 3110,
+              "actor": "worker-15",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 3120,
+              "actor": "worker-15",
+              "tool": "twenty.note.createOne.76db33583b"
+            },
+            {
+              "line": 3576,
+              "actor": "worker-17",
+              "tool": "twenty.note.updateOne.76db33583b"
+            }
+          ]
+        }
+      ],
+      "content_sha256": "a2125f73bd0e76d3589f4e9df2020974c365774bd13b6218a2eed5431e3dc73f",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "17488d2d396b9d517f1cff35dd7a6c3c7f0db7f6452261db3d73ed23db64da81",
+        "source_refs": [
+          {
+            "source_sha256": "a1d1ba1c8ce66475cfb388975146579b8e88b336ba7fc3d1d68f84e310c06e79",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "17488d2d396b9d517f1cff35dd7a6c3c7f0db7f6452261db3d73ed23db64da81"
+      }
+    },
+    {
+      "name": "analysis/timeline_summary.json",
+      "encoding": "json",
+      "content": [
+        {
+          "task_id": "op26_project_content_operations_005",
+          "method": "aorchestra",
+          "family": "rights_to_transcripts",
+          "label": "Radio: rights → transcripts",
+          "objects": "24",
+          "first_line": "2896",
+          "first_timestamp": "2026-10-12T18:56:24.136083+00:00",
+          "first_inconsistent": "24",
+          "repaired": "0",
+          "new_inconsistent": "0",
+          "final_inconsistent": "24",
+          "later_mutations": "4"
+        }
+      ],
+      "content_sha256": "0f9d5142ea92643238be93a32921088ff531fbbd6141e76aba1f727ae3c067a3",
+      "provenance": {
+        "material_type": "case_analysis",
+        "evidence_kind": "derived",
+        "sha256": "eab038c6272f4fd54c89207fd4e7a7cc3053f2908fff1a84dabfe25079d4be03",
+        "source_refs": [
+          {
+            "source_sha256": "80af9afea234ee6a720f9a7697ecf399cfcd2c69b7751036414df324b749bc6f",
+            "locator": "whole file"
+          }
+        ],
+        "transformations": [
+          "Select task/method from saved analysis; remove local episode path if present"
+        ],
+        "prepared_source_sha256": "eab038c6272f4fd54c89207fd4e7a7cc3053f2908fff1a84dabfe25079d4be03"
+      }
+    }
+  ],
+  "analysis_implementation": [
+    {
+      "name": "analyze.py",
+      "encoding": "utf8_text",
+      "path": "resource/analyze.py",
+      "availability": "included",
+      "sha256": "b1e7cac2c083ed73053eb98dace544324e8a4e5b65fbbf32883a83242442dca6",
+      "content_sha256": "a39bfc27d31040f2324783ebf6faf419ad1f1b4d7c42a947f42d7c85d21ebe41",
+      "provenance": {
+        "material_type": "case_analysis_implementation",
+        "evidence_kind": "authored",
+        "prepared_source_sha256": "b1e7cac2c083ed73053eb98dace544324e8a4e5b65fbbf32883a83242442dca6"
+      }
+    }
+  ],
+  "path_base": "directory containing this JSON"
+}

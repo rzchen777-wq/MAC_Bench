@@ -1,0 +1,62 @@
+[
+  {
+    "id": "project_configuration",
+    "goal": "project"
+  },
+  {
+    "id": "project_validation",
+    "goal": "project"
+  },
+  {
+    "id": "project_legacy",
+    "goal": "project"
+  },
+  {
+    "id": "hook_requirements",
+    "goal": "hooks"
+  },
+  {
+    "id": "hook_metadata",
+    "goal": "hooks"
+  },
+  {
+    "id": "hook_failure",
+    "goal": "hooks"
+  },
+  {
+    "id": "artifact_wheel",
+    "goal": "artifacts"
+  },
+  {
+    "id": "artifact_sdist",
+    "goal": "artifacts"
+  },
+  {
+    "id": "artifact_relative_output",
+    "goal": "artifacts"
+  },
+  {
+    "id": "isolation_build",
+    "goal": "isolation"
+  },
+  {
+    "id": "isolation_runner",
+    "goal": "isolation"
+  },
+  {
+    "id": "isolation_dependencies",
+    "goal": "isolation"
+  },
+  {
+    "id": "cli_wheel",
+    "goal": "cli"
+  },
+  {
+    "id": "cli_default",
+    "goal": "cli"
+  },
+  {
+    "id": "cli_failure",
+    "goal": "cli"
+  }
+]
